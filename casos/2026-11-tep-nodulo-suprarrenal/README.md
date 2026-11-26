@@ -10,11 +10,11 @@ Varón de 87 años, independiente hasta hace meses, con **deterioro conductual y
 
 | Concepto | Estado |
 |----------|--------|
-| **Síndrome unificador** | Síndrome de Cushing **ACTH-independiente** de origen suprarrenal: el cortisol en exceso explica la alcalosis hipopotasémica, la diabetes, el deterioro, la debilidad, la linfopenia y el TEP |
-| **Confianza** | media (falta la supresión con dexametasona y las unidades de cortisol/ACTH) |
-| **Debate abierto** | el **sustrato del nódulo**: adenoma productor de cortisol vs carcinoma adrenocortical |
+| **Diagnóstico** | Hipercortisolismo **ACTH-independiente** por un tumor corticosuprarrenal derecho de **comportamiento sospechoso** (descartar carcinoma); grado por confirmar |
+| **Confianza** | media para el hipercortisolismo autónomo; media-baja para que un Cushing manifiesto lo explique todo |
+| **Debate abierto** | adenoma («probable por tamaño, improbable por comportamiento») vs carcinoma adrenocortical |
 | **Prueba diagnóstica** | TC suprarrenal sin contraste + supresión con 1 mg de dexametasona |
-| **Evidencia** | 11 líneas de investigación · 98 referencias (REF-01 a REF-98) |
+| **Evidencia** | 11 líneas · 158 referencias · 2 rondas + revisión adversarial |
 
 → [Diagnóstico final y defensa](diagnostico-final.md) · [Índice del diferencial](lineas-investigacion/00-INDICE.md) · [Prueba diagnóstica](prueba-diagnostica.md)
 
@@ -24,5 +24,8 @@ Varón de 87 años, independiente hasta hace meses, con **deterioro conductual y
 - **[🧭 Índice del diferencial](lineas-investigacion/00-INDICE.md)** — las líneas, por categoría etiológica, con estado y confianza.
 - **[🎯 Diagnóstico final](diagnostico-final.md)** — síntesis viva y respuesta defendible.
 - **[🧪 Prueba diagnóstica](prueba-diagnostica.md)** — qué pedir y por qué, con el algoritmo.
+- **[💊 Manejo](manejo.md)** — qué haría según el resultado.
+- **[⚔️ Abogado del diablo](revision-adversarial.md)** — hipótesis rivales, auditoría de citas y preguntas del tribunal.
+- **[🎤 Guion de la presentación](guion-presentacion.md)** — esquema diapositiva a diapositiva.
 - **[📚 Registro de referencias](referencias/referencias.md)** — literatura citable del caso.
 - **[🔬 Metodología](../../metodologia.md)** — común a todos los casos.

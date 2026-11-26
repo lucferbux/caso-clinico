@@ -9,9 +9,14 @@ window.CASOS = [
     fecha: 'Noviembre 2026',
     titulo: 'TEP bilateral y nódulo suprarrenal',
     resumen: 'Varón de 87 años con deterioro cognitivo rápido, alcalosis hipopotasémica y diabetes de novo; TEP + TVP y nódulo suprarrenal derecho de 3,3 cm nuevo.',
-    estado: 'en investigación',
+    estado: 'listo para defender',
     acento: '#7C3AED',
-    tabs: [{ ruta: 'prueba-diagnostica', titulo: 'Prueba diagnóstica', icono: '🧪' }]
+    tabs: [
+      { ruta: 'prueba-diagnostica', titulo: 'Prueba diagnóstica', icono: '🧪' },
+      { ruta: 'manejo', titulo: 'Manejo', icono: '💊' },
+      { ruta: 'revision-adversarial', titulo: 'Abogado del diablo', icono: '⚔️' },
+      { ruta: 'guion-presentacion', titulo: 'Guion', icono: '🎤' }
+    ]
   },
   {
     slug: '2026-06-hiponatremia-suprarrenal',

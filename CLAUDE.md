@@ -153,7 +153,7 @@ Cada entrada es un bloque `REF-NN`:
 - **Usado en:** [[NN-slug-de-la-linea]]
 ```
 
-Numeración correlativa (`REF-01`, `REF-02`, …). No duplicar: si un artículo ya existe, reutiliza su `REF-NN` y añade la línea a "Usado en".
+Numeración correlativa (`REF-01`, `REF-02`, …; con más de 99 referencias, tres dígitos en todo el caso: `REF-001`). No duplicar: si un artículo ya existe, reutiliza su `REF-NN` y añade la línea a "Usado en".
 
 ## Reglas de ficheros y enlaces
 

@@ -2,7 +2,11 @@
 
 > Una fila por línea de investigación, agrupadas por **categoría etiológica**. Estados: `abierta` → `en investigación` → `reforzada` / `debilitada` / `descartada`. Se sincroniza en cada ejecución de `/clinic-diagnose`.
 >
-> **Ronda 1 (2026-11-26):** 11 líneas abiertas e investigadas en paralelo, 98 referencias (REF-01 a REF-98). **Síndrome unificador candidato: hipercortisolismo ACTH-independiente de origen suprarrenal** ([[01-cushing-acth-independiente]]). **Debate abierto:** el sustrato del nódulo, adenoma ([[03-adenoma-productor-cortisol]]) frente a carcinoma ([[02-carcinoma-adrenocortical]]). Ver [diagnóstico final](../diagnostico-final.md) y [prueba diagnóstica](../prueba-diagnostica.md).
+> **Ronda 3 (2026-11-26) — convergido:** auditoría final de las citas del diagnóstico, el manejo y la prueba diagnóstica (14 hallazgos ampliados, 12 frases corregidas). El estrés agudo **puede** contribuir a la ACTH baja; el argumento fuerte es la cronología.
+>
+> **Ronda 2 (2026-11-26):** 158 referencias. Adenoma frente a carcinoma cuantificado (el adenoma es «probable por tamaño, improbable por comportamiento»), estrés agudo y unidades analizados, [revisión adversarial](../revision-adversarial.md) con auditoría de citas (3 corregidas) y plan de [manejo](../manejo.md).
+>
+> **Ronda 1 (2026-11-26):** 11 líneas abiertas e investigadas en paralelo. **Síndrome unificador candidato: hipercortisolismo ACTH-independiente de origen suprarrenal** ([[01-cushing-acth-independiente]]). **Debate abierto:** el sustrato del nódulo, adenoma ([[03-adenoma-productor-cortisol]]) frente a carcinoma ([[02-carcinoma-adrenocortical]]). Ver [diagnóstico final](../diagnostico-final.md) y [prueba diagnóstica](../prueba-diagnostica.md).
 
 ## Mapa del diferencial
 
@@ -46,8 +50,8 @@ _Verde: reforzada · azul: en investigación · ámbar: debilitada · rojo: desc
 
 | Nº | Línea | Estado | Confianza | Clave |
 |----|-------|--------|-----------|-------|
-| 03 | [Adenoma productor de cortisol](03-adenoma-productor-cortisol.md) | en investigación | media | Lo más probable por tamaño y frecuencia; encaja peor con la velocidad y la hipoK |
-| 02 | [Carcinoma adrenocortical](02-carcinoma-adrenocortical.md) | en investigación | baja-media | Lesión nueva y cuadro en meses; en contra, los 3,3 cm. No biopsiar |
+| 03 | [Adenoma productor de cortisol](03-adenoma-productor-cortisol.md) | en investigación | media | Probable por tamaño; improbable por comportamiento: crecimiento ≥2,3 mm/año y hipoK solo en ~8 % de los Cushing por adenoma |
+| 02 | [Carcinoma adrenocortical](02-carcinoma-adrenocortical.md) | en investigación | media-baja | HipoK en ~81 % de los Cushing por ACC, crecimiento y ritmo compatibles; en contra, los 3,3 cm. No biopsiar |
 | 05 | [Cushing ectópico (ACTH)](05-cushing-ectopico-acth.md) | debilitada | baja | ACTH 3,2 suprimida; repetirla con unidades para cerrarla |
 | 06 | [Metástasis, feocromocitoma y otras masas](06-metastasis-feocromocitoma-otras-masas.md) | debilitada | baja | Metanefrinas normales; ninguna lesión no cortical da hipercortisolismo |
 
@@ -67,7 +71,7 @@ _Verde: reforzada · azul: en investigación · ámbar: debilitada · rojo: desc
 
 | Nº | Línea | Estado | Confianza | Clave |
 |----|-------|--------|-----------|-------|
-| 10 | [Demencia rápidamente progresiva](10-demencia-rapidamente-progresiva.md) | debilitada | media | Como DFT: demasiado rápida y sin atrofia focal. La causa endocrina sigue a estudio |
+| 10 | [Demencia rápidamente progresiva](10-demencia-rapidamente-progresiva.md) | debilitada | media | DFT «probable» sin neuroimagen que la sostenga; estudio de demencia rápida incompleto (RM, LCR, EEG) |
 
 ### 🦠 Infecciosa
 
@@ -77,12 +81,12 @@ _Verde: reforzada · azul: en investigación · ámbar: debilitada · rojo: desc
 
 ### 🛡️ Autoinmune y 🧬 genética — sin línea propia
 
-- **Autoinmune:** la TSH 0,44 se explica mejor por la supresión que ejerce el cortisol, y la encefalitis autoinmune se aplaza hasta tener RM y LCR. Justificación en [[11-infeccion-granulomatosa-inmunosupresion]].
+- **Autoinmune:** la TSH 0,44 está dentro de la normalidad y no aporta `[razonamiento clínico — no verificado]`; la encefalitis autoinmune se aplaza hasta tener RM y LCR. Justificación en [[11-infeccion-granulomatosa-inmunosupresion]].
 - **Genética:** Liddle y exceso aparente de mineralocorticoides congénito, implausibles a los 87 años ([[04-exceso-mineralocorticoide-no-aldosteronico]]); síndromes suprarrenales hereditarios, rendimiento muy bajo con un nódulo unilateral ([[11-infeccion-granulomatosa-inmunosupresion]]).
 
 ## Datos del caso que condicionan todas las líneas
 
 > ⚠️ **Unidades:** cortisol, ACTH, aldosterona y renina vienen **sin unidades, hora ni condiciones de extracción** `[caso]`. Si la ACTH 3,2 fuera pmol/L (≈14,5 pg/mL) no estaría suprimida y se reabriría la línea 05. Si la renina 3,1 fuera actividad (ng/mL/h) no estaría baja. Hay que confirmarlo antes de la defensa.
 
-- La extracción pudo coincidir con el TEP: el estrés agudo también da cortisol alto con ACTH baja `[ref: REF-14]`. La **cronología** (hipoK y DM desde abril) es el contraargumento.
+- La extracción pudo coincidir con el TEP: el estrés agudo también da cortisol alto con ACTH baja `[ref: REF-014]`. La **cronología** (hipoK y DM desde abril) es el contraargumento.
 - El angio-TC era con contraste y el nódulo estaba solo parcialmente incluido: **no hay densidad sin contraste** `[caso]`.

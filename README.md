@@ -6,7 +6,7 @@
 
 | Nº | Caso | Presentación | Estado |
 |----|------|--------------|--------|
-| 2 | [**Noviembre 2026** — TEP bilateral y nódulo suprarrenal](casos/2026-11-tep-nodulo-suprarrenal/) | Varón de 87 años, deterioro cognitivo rápido, alcalosis hipopotasémica, TEP + TVP, nódulo suprarrenal de 3,3 cm | en investigación (ronda 1) |
+| 2 | [**Noviembre 2026** — TEP bilateral y nódulo suprarrenal](casos/2026-11-tep-nodulo-suprarrenal/) | Varón de 87 años, deterioro cognitivo rápido, alcalosis hipopotasémica, TEP + TVP, nódulo suprarrenal de 3,3 cm | listo para defender (3 rondas) |
 | 1 | [**Junio 2026** — Hiponatremia grave e insuficiencia suprarrenal](casos/2026-06-hiponatremia-suprarrenal/) | Varón de 32 años, vómitos crónicos, Na 114, Quantiferon + | cerrado |
 
 ## Cómo se trabaja un caso

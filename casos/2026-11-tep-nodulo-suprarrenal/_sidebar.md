@@ -2,6 +2,9 @@
 * [📋 El caso clínico](/casos/2026-11-tep-nodulo-suprarrenal/case-clinic.md)
 * [🎯 Diagnóstico final](/casos/2026-11-tep-nodulo-suprarrenal/diagnostico-final.md)
 * [🧪 Prueba diagnóstica](/casos/2026-11-tep-nodulo-suprarrenal/prueba-diagnostica.md)
+* [💊 Manejo](/casos/2026-11-tep-nodulo-suprarrenal/manejo.md)
+* [⚔️ Abogado del diablo](/casos/2026-11-tep-nodulo-suprarrenal/revision-adversarial.md)
+* [🎤 Guion de la presentación](/casos/2026-11-tep-nodulo-suprarrenal/guion-presentacion.md)
 
 * **🧭 Diferencial**
   * [Índice del diferencial](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/00-INDICE.md)

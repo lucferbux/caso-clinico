@@ -1,4 +1,4 @@
-# 🩺 Caso {{N}} · {{MES}} {{AÑO}} — {{TITULO}}
+# {{TITULO}}
 
 > {{RESUMEN_UNA_LINEA}} Razonamiento clínico multi-línea y adversarial con literatura citable (PMID/PMCID/DOI). **Cero alucinaciones.**
 

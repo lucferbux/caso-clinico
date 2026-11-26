@@ -1,19 +1,34 @@
-* [🏠 Todos los casos](/)
 * [🩺 Inicio del caso](/casos/2026-11-tep-nodulo-suprarrenal/)
 * [📋 El caso clínico](/casos/2026-11-tep-nodulo-suprarrenal/case-clinic.md)
 * [🎯 Diagnóstico final](/casos/2026-11-tep-nodulo-suprarrenal/diagnostico-final.md)
+* [🧪 Prueba diagnóstica](/casos/2026-11-tep-nodulo-suprarrenal/prueba-diagnostica.md)
 
 * **🧭 Diferencial**
   * [Índice del diferencial](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/00-INDICE.md)
 
-<!-- Las líneas se añaden aquí bajo su categoría:
-* **🦠 Infecciosa** · **🛡️ Autoinmune / autoinflamatoria** · **🎗️ Tumoral / neoplásica**
-* **⚗️ Metabólica / endocrina** · **🩸 Vascular / trombótica** · **💊 Farmacológica / iatrogénica**
-* **🧬 Genética / congénita** · **🧠 Funcional / otros**
-  * [NN · Título corto](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/NN-slug.md)
--->
+* **⚗️ Metabólica / endocrina**
+  * [01 · Cushing ACTH-independiente](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/01-cushing-acth-independiente.md)
+  * [04 · Exceso mineralocorticoide no aldosterónico](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/04-exceso-mineralocorticoide-no-aldosteronico.md)
+  * [07 · Hiperaldosteronismo primario](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/07-hiperaldosteronismo-primario.md)
+
+* **🎗️ Tumoral / neoplásica**
+  * [03 · Adenoma productor de cortisol](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/03-adenoma-productor-cortisol.md)
+  * [02 · Carcinoma adrenocortical](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/02-carcinoma-adrenocortical.md)
+  * [05 · Cushing ectópico (ACTH)](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/05-cushing-ectopico-acth.md)
+  * [06 · Metástasis / feocromocitoma / otras](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/06-metastasis-feocromocitoma-otras-masas.md)
+
+* **🩸 Vascular / trombótica**
+  * [09 · TEP e hipercoagulabilidad](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/09-tromboembolismo-hipercoagulabilidad.md)
+
+* **💊 Farmacológica / tóxica**
+  * [08 · Hipopotasemia farmacológica](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/08-hipopotasemia-farmacologica.md)
+
+* **🧠 Neurológica / funcional**
+  * [10 · Demencia rápidamente progresiva](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/10-demencia-rapidamente-progresiva.md)
+
+* **🦠 Infecciosa**
+  * [11 · Infección granulomatosa / inmunosupresión](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/11-infeccion-granulomatosa-inmunosupresion.md)
 
 * **📚 Evidencia y método**
   * [Registro de referencias](/casos/2026-11-tep-nodulo-suprarrenal/referencias/referencias.md)
   * [Metodología y búsqueda](/metodologia.md)
-  * [Plantilla de línea](/_templates/linea-investigacion.md)

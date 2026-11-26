@@ -1,4 +1,4 @@
-# 🩺 Caso 1 · Junio 2026 — Hiponatremia grave e insuficiencia suprarrenal
+# Hiponatremia grave e insuficiencia suprarrenal
 
 > Resolución y **defensa** de un caso clínico real del **Hospital General Universitario Gregorio Marañón** mediante **razonamiento clínico multi-línea y adversarial**: varias hipótesis en paralelo, agrupadas por **categoría etiológica**, cada una con sus puntos a favor y en contra e investigada con literatura citable. **Requisito: cero alucinaciones** — toda cita anclada a una fuente real (PMID/PMCID/DOI).
 

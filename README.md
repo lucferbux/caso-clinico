@@ -1,4 +1,4 @@
-# 🩺 Casos Clínicos — Razonamiento y defensa
+# Casos clínicos — razonamiento y defensa
 
 > Resolución y **defensa** de casos clínicos reales del **Hospital General Universitario Gregorio Marañón** mediante **razonamiento clínico multi-línea y adversarial**: varias hipótesis en paralelo, agrupadas por **categoría etiológica**, cada una con sus puntos a favor y en contra e investigada con literatura citable. **Requisito: cero alucinaciones** — toda cita anclada a una fuente real (PMID/PMCID/DOI).
 
@@ -6,7 +6,7 @@
 
 | Nº | Caso | Presentación | Estado |
 |----|------|--------------|--------|
-| 2 | [**Noviembre 2026** — TEP bilateral y nódulo suprarrenal](casos/2026-11-tep-nodulo-suprarrenal/) | Varón de 87 años, deterioro cognitivo rápido, alcalosis hipopotasémica, TEP + TVP, nódulo suprarrenal de 3,3 cm | en investigación |
+| 2 | [**Noviembre 2026** — TEP bilateral y nódulo suprarrenal](casos/2026-11-tep-nodulo-suprarrenal/) | Varón de 87 años, deterioro cognitivo rápido, alcalosis hipopotasémica, TEP + TVP, nódulo suprarrenal de 3,3 cm | en investigación (ronda 1) |
 | 1 | [**Junio 2026** — Hiponatremia grave e insuficiencia suprarrenal](casos/2026-06-hiponatremia-suprarrenal/) | Varón de 32 años, vómitos crónicos, Na 114, Quantiferon + | cerrado |
 
 ## Cómo se trabaja un caso

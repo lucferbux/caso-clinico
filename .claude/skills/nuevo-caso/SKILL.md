@@ -22,6 +22,6 @@ Preparas la carpeta de un caso clínico nuevo para que `/clinic-diagnose` pueda 
    - Las analíticas van en **tablas** (parámetro · valor · fecha si consta).
    - Termina con **«Hallazgos pivote»**: lista de los datos discriminantes, cada uno con `[caso]`, **sin interpretar el diagnóstico** (puedes agruparlos por sistema y decir por qué discriminan, marcando cualquier inferencia como `[razonamiento clínico — no verificado]`).
    - Y **«Pregunta del caso»**: qué se pide (p. ej. «Se solicita prueba diagnóstica»).
-5. **Portada de la web:** añade el caso a `README.md` (tabla «Casos») y a `_sidebar.md` de la raíz, el más reciente primero.
+5. **Portada de la web:** añade el caso ARRIBA en `casos.js` (selector, tarjetas y pestañas) y en la tabla «Casos» de `README.md`.
 6. **Comprobar:** `node scripts/check-links.mjs` (enlaces y referencias). Si tienes navegador, `npm run dev` y abre `http://localhost:3001/#/casos/<slug>/`.
 7. **Informar** al usuario: carpeta creada, dudas de transcripción, y proponer la primera ronda: `/clinic-diagnose <slug>`. **No hagas push sin preguntar.**

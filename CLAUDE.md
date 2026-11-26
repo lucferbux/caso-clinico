@@ -44,11 +44,13 @@ caso-clinico/
 ├── README.md                      # Portada web: listado de casos
 ├── metodologia.md                 # Metodología común (publicada en la web)
 ├── index.html                     # Web Docsify (no editar salvo para mejorar la web)
+├── casos.js                       # Lista de casos de la web (selector, tarjetas, pestañas)
 ├── _sidebar.md                    # Sidebar de la portada (lista de casos)
 ├── _templates/
 │   ├── linea-investigacion.md     # Plantilla de línea
 │   └── caso/                      # Esqueleto de un caso nuevo (lo copia /nuevo-caso)
 ├── .claude/skills/                # /clinic-diagnose, /nuevo-caso
+├── scripts/                       # check-links.mjs · fusionar-referencias.py
 ├── .github/workflows/pages.yml    # Build + despliegue a GitHub Pages
 └── casos/
     └── AAAA-MM-<slug>/            # UN CASO
@@ -66,6 +68,10 @@ caso-clinico/
 **Caso activo:** si el usuario no dice en qué caso trabajar, usa el **más reciente** de `casos/` (orden por nombre `AAAA-MM`) y dilo. Todas las rutas de abajo (`case-clinic.md`, `lineas-investigacion/…`, `referencias/…`, `diagnostico-final.md`) son **relativas a la carpeta del caso**. Nunca mezcles referencias ni líneas de un caso en otro; si una cita sirve a dos casos, se registra en cada uno con su propio `REF-NN`.
 
 **Casos cerrados:** los casos ya presentados no se tocan salvo que el usuario lo pida.
+
+**Investigación en paralelo:** para una ronda amplia se puede repartir el diferencial entre varios subagentes. Cada uno escribe sus líneas y sus citas en `referencias/_borrador-<LETRA>.md` con un **bloque de números propio** (A: REF-01…19, B: REF-20…39, …). Al terminar, `python3 scripts/fusionar-referencias.py casos/<caso>` fusiona, deduplica por PMID/DOI, renumera correlativo y reescribe las citas en todo el caso.
+
+**Diagramas:** la web renderiza bloques ` ```mermaid ` (flowchart, timeline…). Úsalos para cronología, mapa del diferencial y fisiopatología; solo con datos del caso o ya citados en el texto.
 
 ## Flujo de trabajo (de principio a fin)
 

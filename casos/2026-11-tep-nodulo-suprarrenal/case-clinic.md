@@ -4,6 +4,19 @@
 
 ---
 
+## Cronología
+
+```mermaid
+timeline
+  2016 : TC sin nódulo suprarrenal
+  2022 : Prótesis aórtica biológica
+  Abril 2026 : Independiente : Inicio de alteraciones conductuales y debilidad : Geriatría – «ansiedad» y DM2 de novo
+  Mayo 2026 : Neurología – «demencia rápidamente progresiva» : Alcalosis hipopotasémica : ITU – heparina profiláctica : Alta 19/05 a residencia – dependencia total
+  25–26 mayo 2026 : Caída con TCE : TEP bilateral + TVP : Nódulo suprarrenal derecho 3,3 cm : Cortisol 25,6 – ACTH 3,2
+```
+
+_Solo hechos del caso `[caso]`. Fechas tal como constan en el original._
+
 ## 1. Datos del paciente y motivo de consulta
 
 - **Varón de 87 años**, natural de **España**. Conductor de la EMT jubilado.

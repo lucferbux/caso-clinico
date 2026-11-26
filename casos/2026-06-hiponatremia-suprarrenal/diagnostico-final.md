@@ -8,6 +8,29 @@
 
 Varón de 32 años, de Paraguay, con cuadro emético crónico de meses (epigastralgia, distensión, náuseas, vómitos), antecedente de H. pylori no tratado, que reingresa por vómitos incoercibles. Destacan **hiponatremia grave hipoosmolar** (Na 114/122, osm 255), **tendencia a hipotensión** (95/65), **K alto-normal** (4.7–4.8), **urea elevada** (59) con función renal conservada, **suprarrenales pequeñas/hipodensas sin calcificaciones** en TAC, **Quantiferon positivo** y **cicatrices apicales con granuloma calcificado**. Acidosis metabólica leve (pH 7.33, HCO3 23, BE −2.9). `[caso]`
 
+### Mapa del razonamiento
+
+```mermaid
+flowchart TD
+  ETI["<b>Etiología a defender</b><br/>Adrenalitis tuberculosa"]:::lead
+  ALT["Diferencial principal<br/>Adrenalitis autoinmune"]:::alt
+  SIN["<b>Síndrome unificador</b><br/>Insuficiencia suprarrenal primaria<br/>déficit gluco- y mineralocorticoide"]:::core
+  ETI --> SIN
+  ALT -. "rival" .-> SIN
+  SIN --> NA["Hiponatremia hipoosmolar<br/>Na 114"]
+  SIN --> K["K alto-normal + acidosis<br/>firma mineralocorticoide"]
+  SIN --> TA["Tendencia hipotensiva<br/>TA 95/65 · urea alta"]
+  SIN --> GI["Cuadro digestivo crónico<br/>vómitos de meses"]
+  TB["Huella TB<br/>Quantiferon + · granuloma · cicatrices apicales"]:::clue --> ETI
+  EPI["Paraguay<br/>zona endémica"]:::clue --> ETI
+  classDef core fill:#E3F2EF,stroke:#0F766E,color:#0B3B3A,stroke-width:2px
+  classDef lead fill:#0F766E,stroke:#0B3B3A,color:#FFFFFF
+  classDef alt fill:#FEF3C7,stroke:#B45309,color:#78350F
+  classDef clue fill:#F3F1EC,stroke:#D6D0C4,color:#3B4A49
+```
+
+_Resumen visual de las secciones 1–2; cada dato y su cita están en el texto._
+
 ## 2. Diagnóstico a presentar (síndrome + etiología abierta)
 
 **Síndrome (sólido): insuficiencia suprarrenal primaria (enfermedad de Addison) con déficit gluco- y mineralocorticoide.** Es el **síndrome unificador**: explica en un solo mecanismo la hiponatremia hipoosmolar, el **potasio alto-normal con acidosis** (firma del déficit mineralocorticoide `[ref: REF-52]`), la tendencia hipotensiva, la urea elevada y el cuadro digestivo crónico. — Confianza **media-alta**, **sin confirmación bioquímica todavía** (falta cortisol/ACTH). Ver [[lineas-investigacion/01-insuficiencia-suprarrenal-primaria]].

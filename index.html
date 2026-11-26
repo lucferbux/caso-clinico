@@ -2,363 +2,385 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <title>🩺 Casos Clínicos — Razonamiento y defensa</title>
+  <title>Casos Clínicos — Razonamiento y defensa</title>
   <meta name="description" content="Razonamiento clínico multi-línea y adversarial: diferencial por categorías etiológicas, con literatura citable (PMID/PMCID/DOI).">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#0F766E">
+  <meta name="theme-color" content="#0B3B3A">
 
-  <!-- Favicon -->
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🩺</text></svg>">
 
-  <!-- Docsify Theme -->
+  <!-- Tipografía -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Tema base de Docsify (claro / oscuro según el sistema) -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify-themeable@0/dist/css/theme-simple.css">
+  <link rel="stylesheet" media="(prefers-color-scheme: dark)" href="https://cdn.jsdelivr.net/npm/docsify-themeable@0/dist/css/theme-simple-dark.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify-sidebar-collapse/dist/sidebar.min.css" />
 
   <style>
     /* ============================================================
-       DESIGN TOKENS — clinical teal palette
+       DESIGN TOKENS
        ============================================================ */
     :root {
-      --theme-color: #0F766E;
-      --sidebar-width: 300px;
-      --sidebar-nav-link-color--active: #0F766E;
-      --sidebar-nav-link-border-color--active: #0F766E;
+      --ink: #0F1F1E;
+      --ink-soft: #3B4A49;
+      --muted: #6B7A79;
+      --paper: #FBFAF7;
+      --surface: #FFFFFF;
+      --surface-2: #F3F1EC;
+      --line: #E6E2DA;
+      --line-strong: #D6D0C4;
 
-      --color-primary: #0F766E;
-      --color-primary-light: #CCFBF1;
-      --color-primary-dark: #115E59;
-      --color-success: #15803D;
-      --color-success-light: #DCFCE7;
-      --color-warning: #B45309;
-      --color-warning-light: #FEF3C7;
-      --color-danger: #B91C1C;
-      --color-danger-light: #FEE2E2;
-      --color-info: #0369A1;
-      --color-info-light: #E0F2FE;
-      --color-gray-50: #FAFAFA;
-      --color-gray-100: #F5F5F5;
-      --color-gray-200: #EEEEEE;
-      --color-gray-300: #E0E0E0;
-      --color-gray-400: #BDBDBD;
-      --color-gray-600: #757575;
-      --color-gray-800: #424242;
+      --brand: #0F766E;
+      --brand-strong: #0B3B3A;
+      --brand-soft: #E3F2EF;
+      --accent: #0F766E;            /* se sobrescribe por caso */
+      --accent-soft: #E3F2EF;
 
-      --space-xs: 0.25rem;
-      --space-sm: 0.5rem;
-      --space-md: 1rem;
-      --space-lg: 1.5rem;
-      --space-xl: 2rem;
-      --space-2xl: 3rem;
+      --ok: #15803D;   --ok-soft: #DCFCE7;   --ok-ink: #14532D;
+      --warn: #B45309; --warn-soft: #FEF3C7; --warn-ink: #78350F;
+      --bad: #B91C1C;  --bad-soft: #FEE2E2;  --bad-ink: #7F1D1D;
+      --info: #0369A1; --info-soft: #E0F2FE; --info-ink: #0C4A6E;
 
-      --radius-sm: 4px;
-      --radius-md: 8px;
-      --radius-lg: 12px;
+      --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      --font-serif: 'Source Serif 4', Georgia, serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
-      --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
-      --shadow-md: 0 4px 12px rgba(0,0,0,0.1);
-      --shadow-lg: 0 8px 24px rgba(0,0,0,0.12);
+      --radius-sm: 6px; --radius-md: 10px; --radius-lg: 16px;
+      --shadow-sm: 0 1px 2px rgba(15,31,30,.06);
+      --shadow-md: 0 6px 20px rgba(15,31,30,.08);
+      --shadow-lg: 0 14px 40px rgba(15,31,30,.12);
+
+      /* docsify-themeable */
+      --base-font-family: var(--font-sans);
+      --base-font-size: 15.5px;
+      --base-color: var(--ink);
+      --base-background-color: var(--paper);
+      --heading-font-family: var(--font-serif);
+      --heading-color: var(--ink);
+      --code-font-family: var(--font-mono);
+      --theme-color: var(--brand);
+      --link-color: var(--brand);
+      --sidebar-width: 290px;
+      --sidebar-background: var(--surface);
+      --sidebar-border-color: var(--line);
+      --sidebar-border-width: 0 1px 0 0;
+      --sidebar-nav-link-color: var(--ink-soft);
+      --sidebar-nav-link-color--active: var(--brand);
+      --sidebar-nav-link-border-color--active: var(--brand);
+      --sidebar-name-font-family: var(--font-serif);
+      --sidebar-name-color: var(--ink);
+      --search-input-background-color: var(--surface-2);
+      --search-input-border-color: var(--line);
+      --code-inline-background: var(--surface-2);
+      --code-inline-color: var(--ink-soft);
+      --blockquote-background: var(--surface);
     }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #E8EEED; --ink-soft: #C3CCCB; --muted: #8E9C9B;
+        --paper: #0E1514; --surface: #141D1C; --surface-2: #1B2625;
+        --line: #26302F; --line-strong: #34403F;
+        --brand: #2DD4BF; --brand-strong: #99F6E4; --brand-soft: #123331;
+        --accent-soft: #1B2B2A;
+        --ok-soft: #12301F; --ok-ink: #86EFAC;
+        --warn-soft: #33260F; --warn-ink: #FCD34D;
+        --bad-soft: #3A1616; --bad-ink: #FCA5A5;
+        --info-soft: #0F2A3A; --info-ink: #7DD3FC;
+        --shadow-sm: 0 1px 2px rgba(0,0,0,.4);
+        --shadow-md: 0 6px 20px rgba(0,0,0,.35);
+        --shadow-lg: 0 14px 40px rgba(0,0,0,.45);
+      }
+    }
+
+    body { background: var(--paper); color: var(--ink); -webkit-font-smoothing: antialiased; }
 
     /* ============================================================
        TYPOGRAPHY
        ============================================================ */
-    .markdown-section { line-height: 1.7; font-size: 15px; max-width: 920px; }
-
-    .markdown-section h1 {
-      font-weight: 700;
-      margin: var(--space-2xl) 0 var(--space-lg);
-      padding-bottom: var(--space-sm);
-      border-bottom: 3px solid var(--color-primary);
-    }
-    .markdown-section h2 {
-      font-weight: 600;
-      margin: var(--space-xl) 0 var(--space-md);
-      padding-bottom: var(--space-xs);
-      border-bottom: 1px solid var(--color-gray-200);
-    }
-    .markdown-section h3 { font-weight: 600; margin: var(--space-lg) 0 var(--space-sm); color: var(--color-gray-800); }
-    .markdown-section h4 { font-weight: 600; margin: var(--space-md) 0 var(--space-sm); color: var(--color-gray-600); font-size: 0.95em; }
+    .markdown-section { line-height: 1.72; max-width: 940px; padding-top: 1.5rem; }
+    .markdown-section h1, .markdown-section h2, .markdown-section h3 { font-family: var(--font-serif); letter-spacing: -0.01em; }
+    .markdown-section h1 { font-size: 2.05em; font-weight: 700; margin: 2.2rem 0 1.2rem; padding-bottom: .5rem; border-bottom: 1px solid var(--line); }
+    .markdown-section h2 { font-size: 1.45em; font-weight: 600; margin: 2.4rem 0 .9rem; padding-bottom: .3rem; border-bottom: 1px solid var(--line); }
+    .markdown-section h3 { font-size: 1.15em; font-weight: 600; margin: 1.6rem 0 .5rem; color: var(--ink); }
+    .markdown-section h4 { font-family: var(--font-sans); font-size: .82em; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+    .markdown-section strong { color: var(--ink); }
 
     .markdown-section blockquote {
-      border-left: 4px solid var(--color-primary);
-      background: var(--color-info-light);
-      margin: var(--space-md) 0;
-      padding: var(--space-md) var(--space-lg);
+      border-left: 3px solid var(--accent);
+      background: var(--surface);
+      box-shadow: var(--shadow-sm);
+      margin: 1.1rem 0; padding: .9rem 1.2rem;
       border-radius: 0 var(--radius-md) var(--radius-md) 0;
-      color: var(--color-gray-800);
+      color: var(--ink-soft);
     }
+    .markdown-section blockquote p { margin: .35rem 0; }
+    .markdown-section hr { border: none; height: 1px; background: var(--line); margin: 2.2rem 0; }
 
-    .markdown-section hr {
-      border: none; height: 1px;
-      background: linear-gradient(to right, transparent, var(--color-gray-300), transparent);
-      margin: var(--space-xl) 0;
-    }
+    .markdown-section code { font-family: var(--font-mono); font-size: .85em; padding: 2px 6px; border-radius: var(--radius-sm); }
+    .markdown-section pre { border-radius: var(--radius-md); border: 1px solid var(--line); }
 
-    .app-name-link { font-size: 1.4rem !important; }
+    .app-name-link { font-family: var(--font-serif); font-size: 1.3rem !important; font-weight: 700; }
 
     /* ============================================================
        TABLES
        ============================================================ */
-    .table-wrapper { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; margin: var(--space-md) 0; border-radius: var(--radius-md); }
-    .table-wrapper table { margin: 0; }
-
-    table {
-      width: 100%; border-collapse: separate; border-spacing: 0;
-      margin: var(--space-md) 0; border-radius: var(--radius-md);
-      overflow: hidden; box-shadow: var(--shadow-sm);
-      border: 1px solid var(--color-gray-200);
-    }
-    th, td { border: none; border-bottom: 1px solid var(--color-gray-200); padding: 10px 14px; text-align: left; }
-    th {
-      background-color: var(--color-gray-100); font-weight: 600; font-size: 0.85em;
-      text-transform: uppercase; letter-spacing: 0.03em; color: var(--color-gray-600);
-    }
-    tr:last-child td { border-bottom: none; }
-    tr:nth-child(even) { background-color: var(--color-gray-50); }
-    tbody tr { transition: background-color 0.15s ease; }
-    tbody tr:hover { background-color: var(--color-primary-light) !important; }
-    td strong { color: var(--color-gray-800); font-weight: 700; }
+    .table-wrapper { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1rem 0; border-radius: var(--radius-md); box-shadow: var(--shadow-sm); border: 1px solid var(--line); }
+    .table-wrapper table { margin: 0; border: none; box-shadow: none; }
+    .markdown-section table { width: 100%; border-collapse: separate; border-spacing: 0; display: table; background: var(--surface); }
+    .markdown-section th, .markdown-section td { border: none; border-bottom: 1px solid var(--line); padding: 10px 14px; text-align: left; vertical-align: top; }
+    .markdown-section th { background: var(--surface-2); font-family: var(--font-sans); font-weight: 600; font-size: .74em; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+    .markdown-section tr:last-child td { border-bottom: none; }
+    .markdown-section tbody tr:nth-child(even) { background: transparent; }
+    .markdown-section tbody tr:hover { background: var(--accent-soft) !important; }
 
     /* ============================================================
-       LINKS — internal vs external
+       LINKS
        ============================================================ */
-    .markdown-section a:not(.ref-link):not(.home-nav-card):not(.anchor):not(.sidebar-toggle):not(.pagination-item) {
-      text-decoration: none;
-      border-bottom: 1px solid var(--color-primary-light);
-      transition: border-color 0.15s ease;
+    .markdown-section a:not(.ref-link):not(.anchor):not(.case-card):not(.case-tab):not(.pagination-item) {
+      color: var(--brand); text-decoration: none; border-bottom: 1px solid color-mix(in srgb, var(--brand) 30%, transparent);
     }
-    .markdown-section a:not(.ref-link):not(.home-nav-card):not(.anchor):not(.sidebar-toggle):not(.pagination-item):hover {
-      border-bottom-color: var(--color-primary);
-    }
+    .markdown-section a:not(.ref-link):not(.anchor):not(.case-card):not(.case-tab):not(.pagination-item):hover { border-bottom-color: var(--brand); }
+    .markdown-section a.anchor { color: inherit; border: none; }
 
-    /* ============================================================
-       REFERENCE LINKS — the [ref: REF-NN] citation pills
-       ============================================================ */
-    .ref-tag { white-space: normal; }
+    .ref-tag { white-space: normal; color: var(--muted); }
     a.ref-link {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 0.8em;
-      font-weight: 700;
-      background: var(--color-primary-light);
-      color: var(--color-primary-dark) !important;
-      padding: 1px 6px;
-      margin: 0 1px;
-      border-radius: var(--radius-sm);
-      border-bottom: none !important;
-      white-space: nowrap;
-      text-decoration: none;
-      transition: background 0.15s ease, color 0.15s ease;
+      font-family: var(--font-mono); font-size: .74em; font-weight: 700;
+      background: var(--accent-soft); color: var(--accent) !important;
+      padding: 1px 6px; margin: 0 1px; border-radius: 5px; border: none !important;
+      white-space: nowrap; text-decoration: none; transition: background .15s, color .15s;
     }
-    a.ref-link:hover { background: var(--color-primary); color: #fff !important; }
-    a.ref-link::before { content: "↗"; font-size: 0.85em; margin-right: 2px; opacity: 0.55; }
-
+    a.ref-link:hover { background: var(--accent); color: #fff !important; }
     a.wiki-link { font-weight: 600; }
-
-    /* When you jump to a REF anchor, flash it so it's easy to spot */
-    .markdown-section .ref-target-highlight {
-      animation: refFlash 2.2s ease;
-      border-radius: var(--radius-sm);
-    }
-    @keyframes refFlash {
-      0%, 35% { background: var(--color-warning-light); box-shadow: 0 0 0 6px var(--color-warning-light); }
-      100% { background: transparent; box-shadow: 0 0 0 6px transparent; }
-    }
+    .markdown-section .ref-target-highlight { animation: refFlash 2.2s ease; border-radius: var(--radius-sm); }
+    @keyframes refFlash { 0%,35% { background: var(--warn-soft); box-shadow: 0 0 0 6px var(--warn-soft); } 100% { background: transparent; box-shadow: 0 0 0 6px transparent; } }
 
     /* ============================================================
-       CLINICAL STATE BADGES (índice tables)
+       BADGES (estados de línea)
        ============================================================ */
-    /* Modifier classes are prefixed `is-` to avoid colliding with
-       docsify-themeable's built-in callout classes (.tip/.warn/.note),
-       which would otherwise turn a badge into a bordered alert box. */
-    .clin-badge {
-      display: inline-block; padding: 2px 10px; border-radius: 20px;
-      font-size: 0.82em; font-weight: 700; line-height: 1.5; white-space: nowrap;
-      border: 1px solid transparent;
-    }
-    .clin-badge.is-ok   { background: var(--color-success-light); color: #166534; border-color: #A7F3D0; }
-    .clin-badge.is-warn { background: var(--color-warning-light); color: #92400E; border-color: #FDE68A; }
-    .clin-badge.is-bad  { background: var(--color-danger-light);  color: #991B1B; border-color: #FECACA; }
-    .clin-badge.is-info { background: var(--color-info-light);    color: #075985; border-color: #BAE6FD; }
+    .clin-badge { display: inline-flex; align-items: center; gap: 5px; padding: 2px 10px; border-radius: 999px; font-size: .78em; font-weight: 600; line-height: 1.6; white-space: nowrap; }
+    .clin-badge::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: currentColor; opacity: .8; }
+    .clin-badge.is-ok   { background: var(--ok-soft);   color: var(--ok-ink); }
+    .clin-badge.is-warn { background: var(--warn-soft); color: var(--warn-ink); }
+    .clin-badge.is-bad  { background: var(--bad-soft);  color: var(--bad-ink); }
+    .clin-badge.is-info { background: var(--info-soft); color: var(--info-ink); }
+
+    .markdown-section blockquote.blockquote-warning { border-left-color: var(--warn); background: var(--warn-soft); color: var(--warn-ink); }
+    .markdown-section blockquote.blockquote-critical { border-left-color: var(--bad); background: var(--bad-soft); color: var(--bad-ink); }
+
+    .markdown-section input[type="checkbox"] { appearance: none; -webkit-appearance: none; width: 16px; height: 16px; border: 2px solid var(--line-strong); border-radius: 4px; vertical-align: middle; margin-right: 4px; position: relative; }
+    .markdown-section input[type="checkbox"]:checked { background: var(--ok); border-color: var(--ok); }
+    .markdown-section input[type="checkbox"]:checked::after { content: '✓'; position: absolute; color: #fff; font-size: 11px; font-weight: 700; top: -1px; left: 1px; }
 
     /* ============================================================
-       ALERT BLOCKQUOTES
-       ============================================================ */
-    .markdown-section blockquote.blockquote-warning { border-left-color: var(--color-warning); background: var(--color-warning-light); }
-    .markdown-section blockquote.blockquote-critical { border-left-color: var(--color-danger); background: var(--color-danger-light); }
-
-    /* ============================================================
-       CHECKBOXES
-       ============================================================ */
-    .markdown-section input[type="checkbox"] {
-      appearance: none; -webkit-appearance: none;
-      width: 16px; height: 16px; border: 2px solid var(--color-gray-300);
-      border-radius: var(--radius-sm); vertical-align: middle;
-      margin-right: var(--space-xs); position: relative; cursor: default;
-    }
-    .markdown-section input[type="checkbox"]:checked { background: var(--color-success); border-color: var(--color-success); }
-    .markdown-section input[type="checkbox"]:checked::after {
-      content: '✓'; position: absolute; color: #fff; font-size: 11px; font-weight: 700; top: -1px; left: 1px;
-    }
-
-    .markdown-section code { padding: 2px 6px; border-radius: var(--radius-sm); }
-
-    /* ============================================================
-       HOMEPAGE HERO
+       HERO (portada y portada de caso)
        ============================================================ */
     .home-hero {
-      background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+      position: relative; overflow: hidden;
+      background:
+        radial-gradient(1200px 300px at 100% 0%, color-mix(in srgb, var(--accent) 55%, transparent), transparent 70%),
+        linear-gradient(135deg, #0B3B3A 0%, #0F1F1E 100%);
       color: #fff; border-radius: var(--radius-lg);
-      padding: var(--space-xl) var(--space-2xl); margin-bottom: var(--space-xl);
-      box-shadow: var(--shadow-md);
+      padding: 2.2rem 2.4rem 1.8rem; margin: 1rem 0 2rem; box-shadow: var(--shadow-lg);
     }
-    .home-hero h1 { color: #fff !important; border-bottom: none !important; margin: 0 0 var(--space-sm) !important; padding: 0 !important; font-size: 1.8em; }
-    .home-hero blockquote { background: rgba(255,255,255,0.10); border-left-color: rgba(255,255,255,0.5); color: rgba(255,255,255,0.92); }
-    .home-hero p { color: rgba(255,255,255,0.9); }
-    .home-hero a { color: #fff; border-bottom-color: rgba(255,255,255,0.5); }
-    .home-hero code { background: rgba(255,255,255,0.16); color: #fff; }
+    .home-hero::after {
+      content: ''; position: absolute; inset: 0; pointer-events: none; opacity: .09;
+      background-image: radial-gradient(#fff 1px, transparent 1px); background-size: 18px 18px;
+    }
+    .home-hero > * { position: relative; z-index: 1; }
+    .home-hero h1 { color: #fff !important; border: none !important; margin: 0 0 .6rem !important; padding: 0 !important; font-size: 2.1em; line-height: 1.2; }
+    .home-hero blockquote { background: rgba(255,255,255,.08); border-left-color: rgba(255,255,255,.45); color: rgba(255,255,255,.9); box-shadow: none; }
+    .home-hero p, .home-hero li { color: rgba(255,255,255,.88); }
+    .home-hero strong { color: #fff; }
+    .home-hero a { color: #fff !important; border-bottom-color: rgba(255,255,255,.5) !important; }
+    .home-hero code { background: rgba(255,255,255,.14); color: #fff; }
+    .hero-eyebrow { font-family: var(--font-mono); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; opacity: .75; margin-bottom: .4rem; }
 
     /* ============================================================
-       SEARCH
+       CASE CARDS (portada)
        ============================================================ */
-    .search .matching-post { border-bottom: 1px solid var(--color-gray-200); }
+    .case-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; margin: 1rem 0 2rem; }
+    a.case-card {
+      --c: var(--brand);
+      display: flex; flex-direction: column; gap: .5rem; text-decoration: none; color: var(--ink) !important;
+      background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg);
+      padding: 1.2rem 1.3rem 1.1rem; box-shadow: var(--shadow-sm); position: relative; overflow: hidden;
+      transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+    }
+    a.case-card::before { content: ''; position: absolute; left: 0; top: 0; right: 0; height: 4px; background: var(--c); }
+    a.case-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); border-color: color-mix(in srgb, var(--c) 40%, var(--line)); }
+    .case-card .cc-top { display: flex; justify-content: space-between; align-items: center; gap: .5rem; }
+    .case-card .cc-num { font-family: var(--font-mono); font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+    .case-card .cc-title { font-family: var(--font-serif); font-size: 1.25rem; font-weight: 600; line-height: 1.3; }
+    .case-card .cc-sum { font-size: .9rem; color: var(--ink-soft); line-height: 1.55; flex: 1; }
+    .case-card .cc-stats { display: flex; gap: 1rem; font-size: .8rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: .7rem; margin-top: .2rem; }
+    .case-card .cc-stats b { color: var(--ink); font-size: 1rem; font-family: var(--font-serif); margin-right: 3px; }
+    .status-chip { font-size: .72rem; font-weight: 600; padding: 2px 9px; border-radius: 999px; white-space: nowrap; }
+    .status-chip.is-open { background: var(--info-soft); color: var(--info-ink); }
+    .status-chip.is-closed { background: var(--surface-2); color: var(--muted); }
+
+    /* ============================================================
+       CASE BAR (cabecera + pestañas en cada página de un caso)
+       ============================================================ */
+    .case-bar {
+      position: sticky; top: 0; z-index: 20;
+      margin: -1.5rem -1rem 1.4rem; padding: .9rem 1rem 0;
+      background: color-mix(in srgb, var(--paper) 88%, transparent);
+      backdrop-filter: saturate(140%) blur(10px); -webkit-backdrop-filter: saturate(140%) blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .case-bar .cb-head { display: flex; align-items: baseline; gap: .7rem; flex-wrap: wrap; }
+    .case-bar .cb-num { font-family: var(--font-mono); font-size: .7rem; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+    .case-bar .cb-title { font-family: var(--font-serif); font-weight: 600; font-size: 1.05rem; color: var(--ink); }
+    .case-tabs { display: flex; gap: .2rem; overflow-x: auto; margin-top: .5rem; scrollbar-width: none; }
+    .case-tabs::-webkit-scrollbar { display: none; }
+    a.case-tab {
+      display: inline-flex; align-items: center; gap: .35rem; white-space: nowrap;
+      padding: .45rem .75rem .55rem; font-size: .86rem; font-weight: 500; color: var(--muted) !important;
+      text-decoration: none; border: none !important; border-bottom: 2px solid transparent !important;
+      transition: color .15s, border-color .15s;
+    }
+    a.case-tab:hover { color: var(--ink) !important; }
+    a.case-tab.is-active { color: var(--accent) !important; border-bottom-color: var(--accent) !important; font-weight: 600; }
+
+    /* ============================================================
+       STAT TILES (portada de caso)
+       ============================================================ */
+    .stat-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: .8rem; margin: 1rem 0 1.6rem; }
+    .stat { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: .9rem 1rem; box-shadow: var(--shadow-sm); }
+    .stat .s-val { font-family: var(--font-serif); font-size: 1.7rem; font-weight: 700; color: var(--ink); line-height: 1.1; }
+    .stat .s-lbl { font-size: .74rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-top: .2rem; }
+    .stat-bar { display: flex; height: 8px; border-radius: 999px; overflow: hidden; background: var(--surface-2); margin-top: .6rem; }
+    .stat-bar span { display: block; height: 100%; }
+
+    /* ============================================================
+       SIDEBAR: selector de caso
+       ============================================================ */
+    .sidebar { border-right: 1px solid var(--line); }
+    .sidebar .app-name { padding: 1.2rem 1rem .6rem; }
+    .case-switch { margin: .2rem 1rem 1rem; }
+    .case-switch .cs-label { font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 0 .4rem .2rem; font-weight: 600; }
+    .case-switch a {
+      display: flex; align-items: center; gap: .6rem; padding: .5rem .6rem; border-radius: var(--radius-md);
+      text-decoration: none; color: var(--ink-soft); font-size: .86rem; line-height: 1.3; border: 1px solid transparent;
+      transition: background .15s, border-color .15s;
+    }
+    .case-switch a:hover { background: var(--surface-2); }
+    .case-switch a.is-active { background: var(--surface-2); border-color: var(--line); color: var(--ink); font-weight: 600; }
+    .case-switch .cs-dot { flex: none; width: 26px; height: 26px; border-radius: 8px; display: grid; place-items: center; font-family: var(--font-mono); font-size: .75rem; font-weight: 700; color: #fff; }
+    .case-switch .cs-sub { display: block; font-size: .72rem; color: var(--muted); font-weight: 400; }
+    .sidebar-nav { padding-top: .2rem; }
+    .sidebar-nav li a { font-size: .88rem; }
+
+    /* ============================================================
+       MERMAID
+       ============================================================ */
+    .mermaid { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 1.2rem; margin: 1.2rem 0; box-shadow: var(--shadow-sm); text-align: center; overflow-x: auto; }
+    .mermaid svg { max-width: 100%; height: auto; }
+    .mermaid:not([data-processed]) { color: transparent; min-height: 80px; }
+
+    /* ============================================================
+       MISC
+       ============================================================ */
+    .search .matching-post { border-bottom: 1px solid var(--line); }
     .search input { border-radius: var(--radius-md) !important; }
+    .docsify-pagination-container { border-top: 1px solid var(--line) !important; margin-top: 3rem !important; }
+    .pagination-item-title { font-family: var(--font-serif); font-weight: 600 !important; color: var(--accent) !important; }
+    @media (min-width: 769px) { body:not(.close) .sidebar-toggle { opacity: .3; } body:not(.close) .sidebar-toggle:hover { opacity: 1; } }
 
-    @media (min-width: 769px) {
-      body:not(.close) .sidebar-toggle { opacity: 0.3; }
-      body:not(.close) .sidebar-toggle:hover { opacity: 1; }
-    }
-
-    /* ============================================================
-       PAGINATION
-       ============================================================ */
-    .docsify-pagination-container { border-top: 2px solid var(--color-gray-200) !important; margin-top: var(--space-2xl) !important; padding-top: var(--space-lg) !important; }
-    .pagination-item-title { font-weight: 600 !important; color: var(--color-primary) !important; }
-
-    /* ============================================================
-       MOBILE
-       ============================================================ */
     @media (max-width: 768px) {
-      .sidebar { padding-top: 10px; }
-      .markdown-section { padding: var(--space-md) !important; font-size: 14px; }
-      .markdown-section h1 { font-size: 1.5em; }
+      .markdown-section { padding: 1rem !important; font-size: 14.5px; }
+      .markdown-section h1 { font-size: 1.6em; }
       .markdown-section h2 { font-size: 1.25em; }
-      th, td { padding: 8px 10px; font-size: 0.9em; }
-
-      .markdown-section .table-wrapper table,
-      .markdown-section .table-wrapper thead,
-      .markdown-section .table-wrapper tbody,
-      .markdown-section .table-wrapper tr,
-      .markdown-section .table-wrapper th,
-      .markdown-section .table-wrapper td { display: revert !important; }
+      .markdown-section th, .markdown-section td { padding: 8px 10px; }
+      .markdown-section .table-wrapper table { display: table !important; }
       .markdown-section .table-wrapper thead { display: table-header-group !important; }
       .markdown-section .table-wrapper tbody { display: table-row-group !important; }
       .markdown-section .table-wrapper tr { display: table-row !important; }
-      .markdown-section .table-wrapper th,
-      .markdown-section .table-wrapper td { display: table-cell !important; padding: 8px 10px !important; text-align: left !important; float: none !important; width: auto !important; margin: 0 !important; }
-      .markdown-section .table-wrapper td::before,
-      .markdown-section .table-wrapper th::before { content: none !important; display: none !important; }
-      .home-hero { padding: var(--space-lg); }
-      .home-hero h1 { font-size: 1.4em; }
+      .markdown-section .table-wrapper th, .markdown-section .table-wrapper td { display: table-cell !important; float: none !important; width: auto !important; margin: 0 !important; }
+      .markdown-section .table-wrapper td::before, .markdown-section .table-wrapper th::before { content: none !important; display: none !important; }
+      .home-hero { padding: 1.4rem; }
+      .home-hero h1 { font-size: 1.5em; }
+      .case-bar { margin: -1rem -1rem 1rem; }
     }
-
     @media print {
-      .sidebar, .sidebar-toggle { display: none; }
+      .sidebar, .sidebar-toggle, .case-bar { display: none; }
       .content { margin-left: 0; }
     }
   </style>
 </head>
 <body>
-  <div id="app">Cargando los casos clínicos...</div>
+  <div id="app">Cargando los casos clínicos…</div>
 
+  <script src="casos.js"></script>
   <script>
+    var CASOS = window.CASOS || [];
+
+    function currentCase(vm) {
+      var path = (vm.route && vm.route.path) || '';
+      var m = path.match(/^\/casos\/([^\/]+)\//);
+      if (!m) return null;
+      for (var i = 0; i < CASOS.length; i++) if (CASOS[i].slug === m[1]) return CASOS[i];
+      return { slug: m[1], n: '?', fecha: '', titulo: m[1], estado: '', acento: '#0F766E', tabs: [] };
+    }
+
+    function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+
     // ================================================================
-    //  clinicLinksPlugin — makes citations & wiki-links clickable
-    //
-    //  Source markdown uses three conventions that vanilla Docsify
-    //  cannot resolve:
-    //    1. [ref: REF-52]  /  [ref: REF-29, REF-30, REF-31]   (labels)
-    //    2. [[referencias#REF-NN]]                            (wiki link to a ref)
-    //    3. [[01-slug]] / [[lineas-investigacion/00-INDICE]]  (wiki link to a línea)
-    //  This plugin:
-    //    - gives every "### [REF-NN] …" heading a stable id `ref-NN`,
-    //    - rewrites the three forms above into real <a> anchors,
-    //    - flashes the target reference when you arrive via ?id=ref-NN.
+    //  clinicLinksPlugin — citas y wiki-links clicables, por caso
+    //    [ref: REF-52] · [[referencias#REF-NN]] · [[01-slug]] · [[lineas-investigacion/00-INDICE]]
+    //  Se resuelven respecto al caso de la página (/casos/<slug>/).
     // ================================================================
     function clinicLinksPlugin(hook, vm) {
-
-      // Phase 1 — stable anchor id for each reference heading.
-      // "### [REF-12] Title"  ->  "### [REF-12] Title :id=ref-12"
       hook.beforeEach(function (content) {
-        return content.replace(
-          /^(#{1,6}[ \t]*\[REF-(\d+)\][^\n]*?)[ \t]*$/gim,
-          function (full, line, num) {
-            return /:id=/.test(line) ? line : line + ' :id=ref-' + num;
-          }
-        );
+        return content.replace(/^(#{1,6}[ \t]*\[REF-(\d+)\][^\n]*?)[ \t]*$/gim, function (full, line, num) {
+          return /:id=/.test(line) ? line : line + ' :id=ref-' + num;
+        });
       });
 
-      // Multi-caso: cada caso vive en /casos/<slug>/. Los enlaces se
-      // resuelven respecto al caso de la página actual.
       function caseBase() {
         var path = (vm.route && vm.route.path) || '';
         var m = path.match(/^\/casos\/[^\/]+\//);
-        return m ? m[0].replace(/^\//, '') : '';      // "casos/<slug>/" o ""
+        return m ? m[0].replace(/^\//, '') : '';
       }
-
       function refHref(num) { return '#/' + caseBase() + 'referencias/referencias?id=ref-' + num; }
-
-      function makeRefAnchor(label) {            // label like "REF-52"
+      function makeRefAnchor(label) {
         var num = (label.match(/\d+/) || [''])[0];
         var a = document.createElement('a');
-        a.className = 'ref-link';
-        a.href = refHref(num);
-        a.title = 'Ir a la referencia ' + label;
-        a.textContent = label;
+        a.className = 'ref-link'; a.href = refHref(num); a.title = 'Ir a la referencia ' + label; a.textContent = label;
         return a;
       }
-
       function makeWikiAnchor(inner) {
         inner = inner.trim();
         var rm = inner.match(/^referencias\s*#\s*REF-(\d+)$/i);
-        if (rm) {
-          var ar = document.createElement('a');
-          ar.className = 'ref-link';
-          ar.href = refHref(rm[1]);
-          ar.title = 'Ir a la referencia REF-' + rm[1];
-          ar.textContent = 'REF-' + rm[1];
-          return ar;
-        }
+        if (rm) return makeRefAnchor('REF-' + rm[1]);
         var a = document.createElement('a');
         a.className = 'wiki-link';
         var path = inner.replace(/\.md$/i, '');
         var base = caseBase();
-        if (/^\/?casos\//.test(path)) base = '';      // ya viene con el caso
-        a.href = (path.indexOf('/') !== -1)
-          ? '#/' + base + path.replace(/^\//, '')    // path-qualified, desde el caso
-          : '#/' + base + 'lineas-investigacion/' + path; // slug suelto -> una línea
+        if (/^\/?casos\//.test(path)) base = '';
+        a.href = (path.indexOf('/') !== -1) ? '#/' + base + path.replace(/^\//, '') : '#/' + base + 'lineas-investigacion/' + path;
         a.textContent = inner;
         return a;
       }
-
       function buildFragment(text) {
         var re = /\[\[([^\]]+)\]\]|\[ref:\s*([^\]]+)\]/g;
-        var frag = document.createDocumentFragment();
-        var last = 0, m, any = false;
+        var frag = document.createDocumentFragment(), last = 0, m, any = false;
         while ((m = re.exec(text))) {
           any = true;
           if (m.index > last) frag.appendChild(document.createTextNode(text.slice(last, m.index)));
-          if (m[1] != null) {
-            frag.appendChild(makeWikiAnchor(m[1]));
-          } else {
+          if (m[1] != null) frag.appendChild(makeWikiAnchor(m[1]));
+          else {
             var span = document.createElement('span');
             span.className = 'ref-tag';
-            span.appendChild(document.createTextNode('[ref: '));
             m[2].split(',').forEach(function (part, i, arr) {
-              var label = part.trim();
-              var rm = label.match(/REF-\d+/i);
+              var label = part.trim(), rm = label.match(/REF-\d+/i);
               span.appendChild(rm ? makeRefAnchor(rm[0].toUpperCase()) : document.createTextNode(label));
-              if (i < arr.length - 1) span.appendChild(document.createTextNode(', '));
+              if (i < arr.length - 1) span.appendChild(document.createTextNode(' '));
             });
-            span.appendChild(document.createTextNode(']'));
             frag.appendChild(span);
           }
           last = re.lastIndex;
@@ -368,75 +390,51 @@
         return frag;
       }
 
-      // Phase 2 — swap the patterns for anchors.
       hook.doneEach(function () {
         var root = document.querySelector('.markdown-section');
         if (!root) return;
-
-        // Pass A — inline <code> citation pills (e.g. `[ref: REF-52]`,
-        // `[[referencias#REF-07]]`) become clean clickable refs. Fenced
-        // code blocks (inside <pre>, the format/template examples) are
-        // left untouched, as are non-reference tags like `[caso]`.
         [].forEach.call(root.querySelectorAll('code'), function (code) {
           if (code.closest('pre')) return;
           var t = (code.textContent || '').trim();
-          var isRefLabel = /^\[ref:\s*[^\]]*REF-\d+[^\]]*\]$/i.test(t);
-          var isRefWiki  = /^\[\[\s*referencias\s*#\s*REF-\d+\s*\]\]$/i.test(t);
-          if (!isRefLabel && !isRefWiki) return;
+          if (!/^\[ref:\s*[^\]]*REF-\d+[^\]]*\]$/i.test(t) && !/^\[\[\s*referencias\s*#\s*REF-\d+\s*\]\]$/i.test(t)) return;
           var frag = buildFragment(t);
           if (frag) code.parentNode.replaceChild(frag, code);
         });
-
-        // Pass B — plain text nodes (skip links, inline code, code blocks).
         var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
           acceptNode: function (node) {
-            if (!node.nodeValue || !/\[\[[^\]]+\]\]|\[ref:\s*[^\]]+\]/.test(node.nodeValue)) {
-              return NodeFilter.FILTER_REJECT;
-            }
-            var p = node.parentNode;
-            while (p && p !== root) {
+            if (!node.nodeValue || !/\[\[[^\]]+\]\]|\[ref:\s*[^\]]+\]/.test(node.nodeValue)) return NodeFilter.FILTER_REJECT;
+            for (var p = node.parentNode; p && p !== root; p = p.parentNode) {
               var t = p.nodeName;
-              if (t === 'A' || t === 'CODE' || t === 'PRE') return NodeFilter.FILTER_REJECT;
-              p = p.parentNode;
+              if (t === 'A' || t === 'CODE' || t === 'PRE' || (p.classList && p.classList.contains('mermaid'))) return NodeFilter.FILTER_REJECT;
             }
             return NodeFilter.FILTER_ACCEPT;
           }
         });
-
         var nodes = [], n;
         while ((n = walker.nextNode())) nodes.push(n);
-        nodes.forEach(function (node) {
-          var frag = buildFragment(node.nodeValue);
-          if (frag) node.parentNode.replaceChild(frag, node);
-        });
+        nodes.forEach(function (node) { var f = buildFragment(node.nodeValue); if (f) node.parentNode.replaceChild(f, node); });
 
-        // Flash the reference we navigated to (?id=ref-NN).
         var mm = (location.hash || '').match(/[?&]id=(ref-\d+)/i);
         if (mm) {
           var el = document.getElementById(mm[1].toLowerCase());
-          if (el) {
-            el.classList.add('ref-target-highlight');
-            setTimeout(function () { el.classList.remove('ref-target-highlight'); }, 2200);
-          }
+          if (el) { el.classList.add('ref-target-highlight'); setTimeout(function () { el.classList.remove('ref-target-highlight'); }, 2200); }
         }
       });
     }
 
     // ================================================================
-    //  clinicBadgePlugin — pill badges for línea states in tables
+    //  clinicBadgePlugin — estados de línea como pills en las tablas
     // ================================================================
-    function clinicBadgePlugin(hook, vm) {
+    function clinicBadgePlugin(hook) {
+      var map = [
+        { re: /\breforzada\b/i, cls: 'is-ok' },
+        { re: /\bdescartada\b/i, cls: 'is-bad' },
+        { re: /\bdebilitada\b/i, cls: 'is-warn' },
+        { re: /\b(abierta|en investigaci[oó]n)\b/i, cls: 'is-info' }
+      ];
       hook.doneEach(function () {
-        var content = document.querySelector('.markdown-section');
-        if (!content) return;
-        var map = [
-          { re: /\breforzada\b/i,                 cls: 'is-ok' },
-          { re: /\bdescartada\b/i,                cls: 'is-bad' },
-          { re: /\bdebilitada\b/i,                cls: 'is-warn' },
-          { re: /\b(abierta|en investigaci[oó]n)\b/i, cls: 'is-info' }
-        ];
-        content.querySelectorAll('td').forEach(function (cell) {
-          if (cell.querySelector('.clin-badge')) return;
+        document.querySelectorAll('.markdown-section td').forEach(function (cell) {
+          if (cell.querySelector('.clin-badge, a')) return;
           var html = cell.innerHTML;
           for (var i = 0; i < map.length; i++) {
             var m = html.match(map[i].re);
@@ -447,14 +445,11 @@
     }
 
     // ================================================================
-    //  alertPlugin — warning/critical styling for ⚠️ / 🔴 blockquotes
+    //  alertPlugin — ⚠️ / 🔴 en blockquotes
     // ================================================================
-    function alertPlugin(hook, vm) {
+    function alertPlugin(hook) {
       hook.doneEach(function () {
-        var content = document.querySelector('.markdown-section');
-        if (!content) return;
-        content.querySelectorAll('blockquote').forEach(function (bq) {
-          if (bq.classList.contains('blockquote-warning') || bq.classList.contains('blockquote-critical')) return;
+        document.querySelectorAll('.markdown-section blockquote').forEach(function (bq) {
           var text = bq.textContent || '';
           if (/^\s*⚠️/.test(text)) bq.classList.add('blockquote-warning');
           else if (/^\s*🔴/.test(text) || text.indexOf('CRÍTICO') !== -1) bq.classList.add('blockquote-critical');
@@ -463,110 +458,245 @@
     }
 
     // ================================================================
-    //  responsiveTablePlugin — wrap tables for horizontal scroll
+    //  responsiveTablePlugin
     // ================================================================
-    function responsiveTablePlugin(hook, vm) {
+    function responsiveTablePlugin(hook) {
       hook.doneEach(function () {
-        var content = document.querySelector('.markdown-section');
-        if (!content) return;
-        content.querySelectorAll('table').forEach(function (table) {
-          if (table.parentNode.classList && table.parentNode.classList.contains('table-wrapper')) return;
-          var wrapper = document.createElement('div');
-          wrapper.className = 'table-wrapper';
-          table.parentNode.insertBefore(wrapper, table);
-          wrapper.appendChild(table);
+        document.querySelectorAll('.markdown-section table').forEach(function (table) {
+          if (table.closest('.table-wrapper')) return;
+          var w = document.createElement('div');
+          w.className = 'table-wrapper';
+          table.parentNode.insertBefore(w, table);
+          w.appendChild(table);
         });
       });
     }
 
     // ================================================================
-    //  homeHeroPlugin — wrap title + intro on the homepage in a hero
+    //  casesPlugin — selector de caso (sidebar), cabecera con pestañas,
+    //  tarjetas de la portada, héroe y cifras del caso
     // ================================================================
-    function homeHeroPlugin(hook, vm) {
-      hook.doneEach(function () {
-        var path = (vm.route && vm.route.path) || '';
-        var isHome = path === '/' || path === '' || path === '/README' ||
-                     /^\/casos\/[^\/]+\/(README)?$/.test(path);
-        if (!isHome) return;
-        var content = document.querySelector('.markdown-section');
-        if (!content || content.querySelector('.home-hero')) return;
-        var h1 = content.querySelector('h1');
+    function casesPlugin(hook, vm) {
+      var statsCache = {};
+
+      function fetchText(url) { return fetch(url).then(function (r) { return r.ok ? r.text() : ''; }).catch(function () { return ''; }); }
+
+      function caseStats(slug) {
+        if (statsCache[slug]) return statsCache[slug];
+        var base = 'casos/' + slug + '/';
+        statsCache[slug] = Promise.all([
+          fetchText(base + 'referencias/referencias.md'),
+          fetchText(base + 'lineas-investigacion/00-INDICE.md')
+        ]).then(function (r) {
+          var refs = (r[0].match(/^### \[REF-\d+\]/gm) || []).length;
+          var seen = {}, est = { reforzada: 0, debilitada: 0, descartada: 0, abierta: 0 }, total = 0;
+          r[1].split('\n').forEach(function (l) {
+            if (!/^\|/.test(l)) return;
+            var id = (l.match(/\]\((?:\.\/)?(\d\d)-[^)]+\.md\)|\[\[(\d\d)-/) || []);
+            var key = id[1] || id[2];
+            if (!key || seen[key]) return;
+            seen[key] = 1; total++;
+            if (/reforzada/i.test(l)) est.reforzada++;
+            else if (/descartada/i.test(l)) est.descartada++;
+            else if (/debilitada/i.test(l)) est.debilitada++;
+            else est.abierta++;
+          });
+          return { refs: refs, lineas: total, est: est };
+        });
+        return statsCache[slug];
+      }
+
+      function caseHref(c, ruta) { return '#/casos/' + c.slug + '/' + (ruta || ''); }
+
+      function renderSwitcher(active) {
+        var sidebar = document.querySelector('.sidebar');
+        var nav = sidebar && sidebar.querySelector('.sidebar-nav');
+        if (!nav) return;
+        var box = sidebar.querySelector('.case-switch');
+        if (!box) {
+          box = document.createElement('div');
+          box.className = 'case-switch';
+          nav.parentNode.insertBefore(box, nav);
+        }
+        var html = '<div class="cs-label">Casos</div>';
+        html += '<a href="#/" class="' + (!active ? 'is-active' : '') + '"><span class="cs-dot" style="background:#0F1F1E">⌂</span><span>Todos los casos<span class="cs-sub">Portada y método</span></span></a>';
+        CASOS.forEach(function (c) {
+          html += '<a href="' + caseHref(c) + '" class="' + (active && active.slug === c.slug ? 'is-active' : '') + '">' +
+            '<span class="cs-dot" style="background:' + c.acento + '">' + c.n + '</span>' +
+            '<span>' + esc(c.titulo) + '<span class="cs-sub">' + esc(c.fecha) + ' · ' + esc(c.estado) + '</span></span></a>';
+        });
+        box.innerHTML = html;
+      }
+
+      function renderCaseBar(c, path) {
+        var root = document.querySelector('.markdown-section');
+        if (!root || root.querySelector('.case-bar')) return;
+        var rel = path.replace('/casos/' + c.slug + '/', '').replace(/\.md$/, '');
+        var tabs = [
+          { ruta: '', titulo: 'Resumen', icono: '◎' },
+          { ruta: 'case-clinic', titulo: 'Caso', icono: '📋' },
+          { ruta: 'lineas-investigacion/00-INDICE', titulo: 'Diferencial', icono: '🧭' },
+          { ruta: 'diagnostico-final', titulo: 'Diagnóstico', icono: '🎯' }
+        ].concat(c.tabs || []).concat([{ ruta: 'referencias/referencias', titulo: 'Referencias', icono: '📚' }]);
+        var activeRuta = /^lineas-investigacion\//.test(rel) ? 'lineas-investigacion/00-INDICE' : (rel === 'README' ? '' : rel);
+        var bar = document.createElement('div');
+        bar.className = 'case-bar';
+        bar.innerHTML = '<div class="cb-head"><span class="cb-num">Caso ' + c.n + ' · ' + esc(c.fecha) + '</span>' +
+          '<span class="cb-title">' + esc(c.titulo) + '</span></div>' +
+          '<nav class="case-tabs">' + tabs.map(function (t) {
+            return '<a class="case-tab' + (t.ruta === activeRuta ? ' is-active' : '') + '" href="' + caseHref(c, t.ruta) + '"><span>' + t.icono + '</span>' + esc(t.titulo) + '</a>';
+          }).join('') + '</nav>';
+        root.insertBefore(bar, root.firstChild);
+      }
+
+      function renderHero(root, c) {
+        if (root.querySelector('.home-hero')) return;
+        var h1 = root.querySelector('h1');
         if (!h1) return;
         var hero = document.createElement('div');
         hero.className = 'home-hero';
         h1.parentNode.insertBefore(hero, h1);
+        if (c) { var eb = document.createElement('div'); eb.className = 'hero-eyebrow'; eb.textContent = 'Caso ' + c.n + ' · ' + c.fecha + ' · ' + c.estado; hero.appendChild(eb); }
         hero.appendChild(h1);
         var next = hero.nextElementSibling;
         while (next && next.tagName !== 'H2') { var cur = next; next = next.nextElementSibling; hero.appendChild(cur); }
+      }
+
+      function statBar(est, total) {
+        if (!total) return '';
+        var col = { reforzada: 'var(--ok)', debilitada: 'var(--warn)', descartada: 'var(--bad)', abierta: 'var(--info)' };
+        return '<div class="stat-bar">' + Object.keys(col).map(function (k) {
+          return est[k] ? '<span title="' + k + ': ' + est[k] + '" style="width:' + (100 * est[k] / total) + '%;background:' + col[k] + '"></span>' : '';
+        }).join('') + '</div>';
+      }
+
+      function renderCaseStats(root, c) {
+        if (root.querySelector('.stat-row')) return;
+        var hero = root.querySelector('.home-hero');
+        if (!hero) return;
+        var row = document.createElement('div');
+        row.className = 'stat-row';
+        hero.parentNode.insertBefore(row, hero.nextSibling);
+        caseStats(c.slug).then(function (s) {
+          row.innerHTML =
+            '<div class="stat"><div class="s-val">' + s.lineas + '</div><div class="s-lbl">Líneas de investigación</div>' + statBar(s.est, s.lineas) + '</div>' +
+            '<div class="stat"><div class="s-val">' + s.est.reforzada + '</div><div class="s-lbl">Reforzadas</div></div>' +
+            '<div class="stat"><div class="s-val">' + s.est.descartada + '</div><div class="s-lbl">Descartadas</div></div>' +
+            '<div class="stat"><div class="s-val">' + s.refs + '</div><div class="s-lbl">Referencias citables</div></div>';
+        });
+      }
+
+      function renderCards(root) {
+        var h2 = [].filter.call(root.querySelectorAll('h2'), function (h) { return /^Casos\b/.test(h.textContent.trim()); })[0];
+        if (!h2 || root.querySelector('.case-grid')) return;
+        var tw = h2.nextElementSibling;
+        var grid = document.createElement('div');
+        grid.className = 'case-grid';
+        grid.innerHTML = CASOS.map(function (c) {
+          return '<a class="case-card" style="--c:' + c.acento + '" href="' + caseHref(c) + '">' +
+            '<div class="cc-top"><span class="cc-num">Caso ' + c.n + ' · ' + esc(c.fecha) + '</span>' +
+            '<span class="status-chip ' + (c.estado === 'cerrado' ? 'is-closed' : 'is-open') + '">' + esc(c.estado) + '</span></div>' +
+            '<div class="cc-title">' + esc(c.titulo) + '</div>' +
+            '<div class="cc-sum">' + esc(c.resumen) + '</div>' +
+            '<div class="cc-stats" data-slug="' + c.slug + '"><span>…</span></div></a>';
+        }).join('');
+        h2.parentNode.insertBefore(grid, h2.nextSibling);
+        if (tw && (tw.tagName === 'TABLE' || (tw.classList && tw.classList.contains('table-wrapper')))) tw.style.display = 'none';
+        CASOS.forEach(function (c) {
+          caseStats(c.slug).then(function (s) {
+            var el = grid.querySelector('[data-slug="' + c.slug + '"]');
+            if (el) el.innerHTML = '<span><b>' + s.lineas + '</b>líneas</span><span><b>' + s.refs + '</b>referencias</span><span><b>' + s.est.reforzada + '</b>reforzadas</span>';
+          });
+        });
+      }
+
+      hook.doneEach(function () {
+        var path = (vm.route && vm.route.path) || '/';
+        var c = currentCase(vm);
+        var rootStyle = document.documentElement.style;
+        rootStyle.setProperty('--accent', c ? c.acento : '#0F766E');
+        rootStyle.setProperty('--accent-soft', c ? 'color-mix(in srgb, ' + c.acento + ' 12%, var(--surface))' : 'var(--brand-soft)');
+        renderSwitcher(c);
+        var root = document.querySelector('.markdown-section');
+        if (!root) return;
+        var isHome = path === '/' || path === '' || path === '/README';
+        var isCaseHome = c && /^\/casos\/[^\/]+\/(README)?$/.test(path);
+        if (isHome) { renderHero(root, null); renderCards(root); }
+        if (c) {
+          if (isCaseHome) { renderHero(root, c); renderCaseStats(root, c); }
+          renderCaseBar(c, path);
+        }
       });
     }
+
+    // ================================================================
+    //  mermaidPlugin — bloques ```mermaid → diagramas
+    // ================================================================
+    function mermaidPlugin(hook) {
+      var dark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (window.mermaid) {
+        mermaid.initialize({
+          startOnLoad: false, securityLevel: 'strict', theme: 'base',
+          fontFamily: 'Inter, system-ui, sans-serif',
+          flowchart: { curve: 'basis', htmlLabels: true, padding: 12 },
+          themeVariables: dark ? {
+            background: '#141D1C', primaryColor: '#123331', primaryTextColor: '#E8EEED', primaryBorderColor: '#2DD4BF',
+            lineColor: '#8E9C9B', secondaryColor: '#1B2625', tertiaryColor: '#1B2625', fontSize: '14px'
+          } : {
+            background: '#FFFFFF', primaryColor: '#E3F2EF', primaryTextColor: '#0F1F1E', primaryBorderColor: '#0F766E',
+            lineColor: '#6B7A79', secondaryColor: '#F3F1EC', tertiaryColor: '#FBFAF7', fontSize: '14px'
+          }
+        });
+      }
+      hook.doneEach(function () {
+        if (!window.mermaid) return;
+        var nodes = document.querySelectorAll('.markdown-section .mermaid:not([data-processed])');
+        if (nodes.length) mermaid.run({ nodes: nodes }).catch(function (e) { console.warn('mermaid', e); });
+      });
+    }
+
+    function escapeHtml(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
 
     // ================================================================
     //  DOCSIFY CONFIG
     // ================================================================
     window.$docsify = {
-      name: '🩺 Casos Clínicos',
-      repo: 'https://github.com/lucferbux/caso-clinico',
+      name: 'Casos Clínicos',
+      nameLink: '#/',
       relativePath: true,
-
-      // Cada caso tiene su propio _sidebar.md (casos/<slug>/_sidebar.md);
-      // las subcarpetas del caso heredan el del caso.
       loadSidebar: true,
       alias: {
         '/casos/([^/]+)/.*/_sidebar.md': '/casos/$1/_sidebar.md',
         '/_templates/_sidebar.md': '/_sidebar.md'
       },
-      subMaxLevel: 3,
+      subMaxLevel: 2,
       autoHeader: true,
       sidebarDisplayLevel: 0,
       auto2top: true,
       maxLevel: 4,
-
-      search: {
-        placeholder: 'Buscar en los casos...',
-        noData: 'Sin resultados',
-        paths: 'auto',
-        depth: 4
-      },
-
-      pagination: {
-        previousText: '← Anterior',
-        nextText: 'Siguiente →',
-        crossChapter: true
-      },
-
+      search: { placeholder: 'Buscar en los casos…', noData: 'Sin resultados', paths: 'auto', depth: 4 },
+      pagination: { previousText: '← Anterior', nextText: 'Siguiente →', crossChapter: true },
       themeColor: '#0F766E',
-
-      copyCode: {
-        buttonText: 'Copiar',
-        errorText: 'Error',
-        successText: 'Copiado'
+      copyCode: { buttonText: 'Copiar', errorText: 'Error', successText: 'Copiado' },
+      markdown: {
+        renderer: {
+          code: function (code, lang) {
+            if (lang === 'mermaid') return '<div class="mermaid">' + escapeHtml(code) + '</div>';
+            return this.origin.code.apply(this, arguments);
+          }
+        }
       },
-
-      plugins: [
-        clinicLinksPlugin,
-        clinicBadgePlugin,
-        alertPlugin,
-        responsiveTablePlugin,
-        homeHeroPlugin
-      ]
-    }
+      plugins: [clinicLinksPlugin, clinicBadgePlugin, alertPlugin, responsiveTablePlugin, casesPlugin, mermaidPlugin]
+    };
   </script>
 
-  <!-- Docsify core -->
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/docsify.min.js"></script>
-
-  <!-- Plugins -->
   <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/emoji.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/docsify-copy-code@2/dist/docsify-copy-code.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/docsify-pagination@2/dist/docsify-pagination.min.js"></script>
-
-  <!-- Sidebar collapse -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify-sidebar-collapse/dist/sidebar.min.css" />
   <script src="https://cdn.jsdelivr.net/npm/docsify-sidebar-collapse/dist/docsify-sidebar-collapse.min.js"></script>
-
-  <!-- Prism syntax highlighting -->
   <script src="https://cdn.jsdelivr.net/npm/prismjs@1/components/prism-bash.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/prismjs@1/components/prism-markdown.min.js"></script>
 </body>

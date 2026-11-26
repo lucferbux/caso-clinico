@@ -1,4 +1,3 @@
-* [🏠 Todos los casos](/)
 * [🩺 Inicio del caso](/casos/{{SLUG}}/)
 * [📋 El caso clínico](/casos/{{SLUG}}/case-clinic.md)
 * [🎯 Diagnóstico final](/casos/{{SLUG}}/diagnostico-final.md)

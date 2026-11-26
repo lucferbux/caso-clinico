@@ -1,4 +1,3 @@
-* [🏠 Todos los casos](/)
 * [🩺 Inicio del caso](/casos/2026-06-hiponatremia-suprarrenal/)
 * [📋 El caso clínico](/casos/2026-06-hiponatremia-suprarrenal/case-clinic.md)
 * [🎯 Diagnóstico final](/casos/2026-06-hiponatremia-suprarrenal/diagnostico-final.md)

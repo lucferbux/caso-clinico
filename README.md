@@ -33,3 +33,15 @@ Varón de 32 años, de Paraguay, con cuadro emético crónico de meses, **hipona
 - La confianza del diagnóstico no supera lo que sostienen los datos + la evidencia recuperada.
 
 Metodología completa y protocolo de búsqueda: [metodologia.md](metodologia.md).
+
+## Usarlo con Claude Code
+
+```bash
+git clone https://github.com/lucferbux/caso-clinico.git
+cd caso-clinico
+claude
+```
+
+- `CLAUDE.md` es el harness: persona de internista adversarial, metodología, protocolo de búsqueda (Europe PMC / NCBI) y reglas anti-alucinación. Claude lo carga solo al abrir la carpeta.
+- `/clinic-diagnose` abre o avanza el diferencial completo; `/clinic-diagnose <línea>` trabaja una hipótesis concreta.
+- `.claude/settings.json` deja usar Europe PMC y NCBI sin pedir permiso en cada búsqueda.

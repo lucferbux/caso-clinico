@@ -9,7 +9,7 @@
 3. Crear/actualizar la entrada `REF-NN` con el formato de abajo.
 4. Enlazar desde la línea con `[[referencias#REF-NN]]`.
 
-Detalles completos del protocolo y los endpoints en [Metodología y protocolo de búsqueda](../metodologia.md).
+Detalles completos del protocolo y los endpoints en [Metodología y protocolo de búsqueda](../../../metodologia.md).
 
 ## Formato de entrada
 

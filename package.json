@@ -1,11 +1,12 @@
 {
-  "name": "caso-clinico-web",
+  "name": "casos-clinicos-web",
   "version": "1.0.0",
-  "description": "Sitio web del caso clínico — razonamiento clínico multi-línea y adversarial con literatura citable",
+  "description": "Casos clínicos — razonamiento clínico multi-línea y adversarial con literatura citable",
   "private": true,
   "scripts": {
     "dev": "npx docsify-cli serve . --port 3001",
-    "start": "npx docsify-cli serve . --port 3001"
+    "start": "npx docsify-cli serve . --port 3001",
+    "check": "node scripts/check-links.mjs"
   },
   "keywords": [
     "docsify",

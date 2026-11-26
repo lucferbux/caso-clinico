@@ -1,0 +1,57 @@
+# Build + despliegue de la web (Docsify) a GitHub Pages.
+# Docsify no compila: el "build" comprueba enlaces/referencias y empaqueta
+# solo los ficheros públicos en _site/. Si la comprobación falla, no se publica.
+# Requiere Settings → Pages → Source: "GitHub Actions".
+name: Web (GitHub Pages)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Comprobar enlaces y referencias
+        run: node scripts/check-links.mjs
+
+      - name: Empaquetar el sitio
+        run: |
+          mkdir -p _site
+          rsync -a ./ _site/ \
+            --exclude '.git' --exclude '.github' --exclude '.claude' \
+            --exclude 'node_modules' --exclude 'scripts' --exclude '_site' \
+            --exclude 'CLAUDE.md' --exclude 'package*.json' --exclude '.gitignore'
+          touch _site/.nojekyll
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,38 +1,22 @@
-# 🩺 Caso Clínico — Razonamiento y defensa
+# 🩺 Casos Clínicos — Razonamiento y defensa
 
-> Resolución y **defensa** de un caso clínico real del **Hospital General Universitario Gregorio Marañón** mediante **razonamiento clínico multi-línea y adversarial**: varias hipótesis en paralelo, agrupadas por **categoría etiológica**, cada una con sus puntos a favor y en contra e investigada con literatura citable. **Requisito: cero alucinaciones** — toda cita anclada a una fuente real (PMID/PMCID/DOI).
+> Resolución y **defensa** de casos clínicos reales del **Hospital General Universitario Gregorio Marañón** mediante **razonamiento clínico multi-línea y adversarial**: varias hipótesis en paralelo, agrupadas por **categoría etiológica**, cada una con sus puntos a favor y en contra e investigada con literatura citable. **Requisito: cero alucinaciones** — toda cita anclada a una fuente real (PMID/PMCID/DOI).
 
-## El caso en una frase
+## Casos
 
-Varón de 32 años, de Paraguay, con cuadro emético crónico de meses, **hiponatremia grave hipoosmolar** (Na 114), **potasio alto-normal + acidosis**, tendencia hipotensiva y **suprarrenales atróficas sin calcificaciones** en TAC, con **Quantiferon positivo** y huella apical de TB. → [Ver el caso completo](case-clinic.md).
+| Nº | Caso | Presentación | Estado |
+|----|------|--------------|--------|
+| 2 | [**Noviembre 2026** — TEP bilateral y nódulo suprarrenal](casos/2026-11-tep-nodulo-suprarrenal/) | Varón de 87 años, deterioro cognitivo rápido, alcalosis hipopotasémica, TEP + TVP, nódulo suprarrenal de 3,3 cm | en investigación |
+| 1 | [**Junio 2026** — Hiponatremia grave e insuficiencia suprarrenal](casos/2026-06-hiponatremia-suprarrenal/) | Varón de 32 años, vómitos crónicos, Na 114, Quantiferon + | cerrado |
 
-## Hipótesis actual
+## Cómo se trabaja un caso
 
-| Concepto | Estado |
-|----------|--------|
-| **Síndrome unificador** | Insuficiencia suprarrenal primaria (Addison) — déficit gluco-mineralocorticoide |
-| **Confianza** | media-alta (pendiente de confirmación con cortisol/ACTH) |
-| **Debate abierto** | la **etiología**: TB vs autoinmune vs micosis endémica vs adrenoleucodistrofia-X |
-| **Evidencia** | 16 líneas de investigación · 71 referencias (REF-01 a REF-71) |
+1. **Alta del caso** — el DOCX se transcribe tal cual a `case-clinic.md` (fuente de verdad) con sus hallazgos pivote.
+2. **Investigación** — rondas de diferencial por categorías → una línea por hipótesis → literatura (Europe PMC / NCBI) → antagonismo → síntesis en `diagnostico-final.md`.
+3. **Revisión en esta web** — cada push a `main` la vuelve a publicar.
+4. **Presentación** — los PDF/diapositivas se hacen a mano a partir de lo que hay aquí.
 
-→ [Diagnóstico final y defensa](diagnostico-final.md) · [Índice del diferencial](lineas-investigacion/00-INDICE.md)
-
-## Cómo navegar
-
-- **[📋 El caso clínico](case-clinic.md)** — la fuente de verdad (datos, pruebas, hallazgos pivote).
-- **[🧭 Índice del diferencial](lineas-investigacion/00-INDICE.md)** — las 16 líneas, organizadas por categoría etiológica con su estado y confianza.
-- **[🎯 Diagnóstico final](diagnostico-final.md)** — síntesis viva: hipótesis principal, diferencial por categorías y respuesta defendible ante el clínico.
-- **[📚 Registro de referencias](referencias/referencias.md)** — toda la literatura citable. Las etiquetas `[ref: REF-NN]` del texto son **enlaces clicables** que llevan directamente a la referencia.
-- **[🔬 Metodología](metodologia.md)** — el bucle de razonamiento, el protocolo de búsqueda y las reglas anti-alucinación.
-
-## Reglas (resumen)
-
-- Razonamiento y documentos en **español**; literatura en ES/EN (citas en idioma original).
-- Cada afirmación lleva etiqueta de origen: `[caso]`, `[ref: REF-NN]`, `[razonamiento clínico — no verificado]`.
-- Nunca se cita un artículo no recuperado. Toda cita lleva PMID/PMCID/DOI real.
-- La confianza del diagnóstico no supera lo que sostienen los datos + la evidencia recuperada.
-
-Metodología completa y protocolo de búsqueda: [metodologia.md](metodologia.md).
+Metodología completa y reglas anti-alucinación: [metodologia.md](metodologia.md).
 
 ## Usarlo con Claude Code
 
@@ -42,6 +26,7 @@ cd caso-clinico
 claude
 ```
 
-- `CLAUDE.md` es el harness: persona de internista adversarial, metodología, protocolo de búsqueda (Europe PMC / NCBI) y reglas anti-alucinación. Claude lo carga solo al abrir la carpeta.
-- `/clinic-diagnose` abre o avanza el diferencial completo; `/clinic-diagnose <línea>` trabaja una hipótesis concreta.
-- `.claude/settings.json` deja usar Europe PMC y NCBI sin pedir permiso en cada búsqueda.
+- `CLAUDE.md` es el harness: persona de internista adversarial, metodología, protocolo de búsqueda (Europe PMC / NCBI), reglas anti-alucinación y estructura multi-caso.
+- `/nuevo-caso <docx>` crea la carpeta `casos/AAAA-MM-<slug>/` con el caso transcrito y el andamiaje.
+- `/clinic-diagnose <caso> [línea]` abre o avanza el diferencial de un caso (por defecto, el más reciente).
+- `npm run dev` sirve la web en local (`http://localhost:3001`); `npm run check` comprueba enlaces y referencias.

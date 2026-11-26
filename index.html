@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <title>🩺 Caso Clínico — Razonamiento y defensa</title>
+  <title>🩺 Casos Clínicos — Razonamiento y defensa</title>
   <meta name="description" content="Razonamiento clínico multi-línea y adversarial: diferencial por categorías etiológicas, con literatura citable (PMID/PMCID/DOI).">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0F766E">
@@ -267,7 +267,7 @@
   </style>
 </head>
 <body>
-  <div id="app">Cargando el caso clínico...</div>
+  <div id="app">Cargando los casos clínicos...</div>
 
   <script>
     // ================================================================
@@ -296,7 +296,15 @@
         );
       });
 
-      function refHref(num) { return '#/referencias/referencias?id=ref-' + num; }
+      // Multi-caso: cada caso vive en /casos/<slug>/. Los enlaces se
+      // resuelven respecto al caso de la página actual.
+      function caseBase() {
+        var path = (vm.route && vm.route.path) || '';
+        var m = path.match(/^\/casos\/[^\/]+\//);
+        return m ? m[0].replace(/^\//, '') : '';      // "casos/<slug>/" o ""
+      }
+
+      function refHref(num) { return '#/' + caseBase() + 'referencias/referencias?id=ref-' + num; }
 
       function makeRefAnchor(label) {            // label like "REF-52"
         var num = (label.match(/\d+/) || [''])[0];
@@ -322,9 +330,11 @@
         var a = document.createElement('a');
         a.className = 'wiki-link';
         var path = inner.replace(/\.md$/i, '');
+        var base = caseBase();
+        if (/^\/?casos\//.test(path)) base = '';      // ya viene con el caso
         a.href = (path.indexOf('/') !== -1)
-          ? '#/' + path.replace(/^\//, '')           // path-qualified, from root
-          : '#/lineas-investigacion/' + path;        // bare slug -> a línea
+          ? '#/' + base + path.replace(/^\//, '')    // path-qualified, desde el caso
+          : '#/' + base + 'lineas-investigacion/' + path; // slug suelto -> una línea
         a.textContent = inner;
         return a;
       }
@@ -475,7 +485,9 @@
     function homeHeroPlugin(hook, vm) {
       hook.doneEach(function () {
         var path = (vm.route && vm.route.path) || '';
-        if (path !== '/' && path !== '' && path !== '/README') return;
+        var isHome = path === '/' || path === '' || path === '/README' ||
+                     /^\/casos\/[^\/]+\/(README)?$/.test(path);
+        if (!isHome) return;
         var content = document.querySelector('.markdown-section');
         if (!content || content.querySelector('.home-hero')) return;
         var h1 = content.querySelector('h1');
@@ -493,14 +505,16 @@
     //  DOCSIFY CONFIG
     // ================================================================
     window.$docsify = {
-      name: '🩺 Caso Clínico',
+      name: '🩺 Casos Clínicos',
       repo: 'https://github.com/lucferbux/caso-clinico',
       relativePath: true,
 
+      // Cada caso tiene su propio _sidebar.md (casos/<slug>/_sidebar.md);
+      // las subcarpetas del caso heredan el del caso.
       loadSidebar: true,
       alias: {
-        '/.*/_sidebar.md': '/_sidebar.md',
-        '/_sidebar.md': '/_sidebar.md'
+        '/casos/([^/]+)/.*/_sidebar.md': '/casos/$1/_sidebar.md',
+        '/_templates/_sidebar.md': '/_sidebar.md'
       },
       subMaxLevel: 3,
       autoHeader: true,
@@ -509,7 +523,7 @@
       maxLevel: 4,
 
       search: {
-        placeholder: 'Buscar en el caso...',
+        placeholder: 'Buscar en los casos...',
         noData: 'Sin resultados',
         paths: 'auto',
         depth: 4

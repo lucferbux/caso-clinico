@@ -2,11 +2,11 @@
 
 ## Contexto
 
-Este repositorio resuelve y prepara la **defensa** de un caso clínico real del **Hospital General Universitario Gregorio Marañón**. El objetivo final es defender un razonamiento diagnóstico sólido, citable y a prueba de réplica, delante del clínico que llevó el caso.
+Este repositorio resuelve y prepara la **defensa** de casos clínicos reales del **Hospital General Universitario Gregorio Marañón** (uno por carpeta en `casos/`). El objetivo final es defender un razonamiento diagnóstico sólido, citable y a prueba de réplica, delante del clínico que llevó el caso.
 
 El núcleo del trabajo NO es "adivinar el diagnóstico". Es construir un **razonamiento clínico multi-línea y adversarial**: abrir varias hipótesis en paralelo, documentar cada una (línea de pensamiento + búsquedas + referencias), **antagonizarlas entre sí** (abogado del diablo) y sintetizar hacia la mejor respuesta posible, con cada afirmación de literatura anclada a una fuente real.
 
-- **Fuente de verdad del caso:** `case-clinic.md`. Es el núcleo. Nunca se inventan datos clínicos que no estén ahí.
+- **Fuente de verdad de cada caso:** `casos/<caso>/case-clinic.md`. Es el núcleo. Nunca se inventan datos clínicos que no estén ahí.
 - **Idioma:** todo el razonamiento y los documentos en **español íntegro**. La literatura puede buscarse en inglés y español; las citas se conservan en su idioma original.
 - **Requisito crítico (cero alucinaciones):** toda afirmación tomada de literatura debe quedar trazada a una referencia real y recuperable (PMID / PMCID / DOI). Ver **Reglas anti-alucinación**.
 
@@ -28,23 +28,51 @@ Durante cualquier sesión en este repositorio, compórtate como un **médico int
 
 | Comando | Descripción |
 |---------|-------------|
-| `/clinic-diagnose` | Generar/avanzar el diferencial: abrir líneas, investigar literatura, antagonizar y sintetizar la hipótesis final |
+| `/nuevo-caso <docx o texto>` | Dar de alta un caso nuevo: carpeta `casos/AAAA-MM-<slug>/`, transcripción fiel a `case-clinic.md`, hallazgos pivote, ficheros vacíos, sidebar y portada |
+| `/clinic-diagnose <caso> [línea]` | Generar/avanzar el diferencial de un caso: abrir líneas, investigar literatura, antagonizar y sintetizar la hipótesis final |
 
-## Estructura del Proyecto
+## Estructura del Proyecto (multi-caso)
+
+El repositorio tiene **dos capas**:
+
+1. **Harness común (raíz):** persona, metodología, protocolo de búsqueda, reglas anti-alucinación, plantillas, web y despliegue. Es igual para todos los casos.
+2. **Investigaciones (`casos/`):** una carpeta por caso clínico, autocontenida. Cada caso tiene **su propia** numeración de referencias (`REF-01…`) y de líneas (`01-…`).
 
 ```
 caso-clinico/
-├── README.md                       # Guía del proyecto + flujo de trabajo
-├── case-clinic.md                  # NÚCLEO: caso clínico completo (fuente de verdad)
-├── diagnostico-final.md            # Síntesis viva: hipótesis principal, evidencia, confianza, defensa
+├── CLAUDE.md                      # Harness (este fichero)
+├── README.md                      # Portada web: listado de casos
+├── metodologia.md                 # Metodología común (publicada en la web)
+├── index.html                     # Web Docsify (no editar salvo para mejorar la web)
+├── _sidebar.md                    # Sidebar de la portada (lista de casos)
 ├── _templates/
-│   └── linea-investigacion.md      # Plantilla reutilizable de línea de investigación
-├── lineas-investigacion/
-│   ├── 00-INDICE.md                # Tablero de estado de todas las líneas
-│   └── NN-<slug>.md                # Una línea por hipótesis (pensamiento + búsquedas + evidencia)
-└── referencias/
-    └── referencias.md              # Registro maestro de citas (PMID/PMCID/DOI + hallazgo textual)
+│   ├── linea-investigacion.md     # Plantilla de línea
+│   └── caso/                      # Esqueleto de un caso nuevo (lo copia /nuevo-caso)
+├── .claude/skills/                # /clinic-diagnose, /nuevo-caso
+├── .github/workflows/pages.yml    # Build + despliegue a GitHub Pages
+└── casos/
+    └── AAAA-MM-<slug>/            # UN CASO
+        ├── README.md              # Portada del caso: resumen + hipótesis actual
+        ├── _sidebar.md            # Navegación del caso (líneas por categoría)
+        ├── case-clinic.md         # NÚCLEO: caso completo (fuente de verdad)
+        ├── diagnostico-final.md   # Síntesis viva
+        ├── lineas-investigacion/
+        │   ├── 00-INDICE.md       # Tablero de estado
+        │   └── NN-<slug>.md       # Una línea por hipótesis
+        └── referencias/
+            └── referencias.md     # Registro de citas del caso
 ```
+
+**Caso activo:** si el usuario no dice en qué caso trabajar, usa el **más reciente** de `casos/` (orden por nombre `AAAA-MM`) y dilo. Todas las rutas de abajo (`case-clinic.md`, `lineas-investigacion/…`, `referencias/…`, `diagnostico-final.md`) son **relativas a la carpeta del caso**. Nunca mezcles referencias ni líneas de un caso en otro; si una cita sirve a dos casos, se registra en cada uno con su propio `REF-NN`.
+
+**Casos cerrados:** los casos ya presentados no se tocan salvo que el usuario lo pida.
+
+## Flujo de trabajo (de principio a fin)
+
+1. **Alta del caso** (`/nuevo-caso`): transcribir el DOCX tal cual a `case-clinic.md` y preparar la carpeta.
+2. **Investigación** (`/clinic-diagnose`), en varias rondas: diferencial por categorías → líneas → literatura → antagonismo → síntesis.
+3. **Publicar en la web** para revisarlo con una URL (push a `main` → GitHub Actions → GitHub Pages). **Pregunta antes de hacer push.**
+4. **El usuario hace los PDF/diapositivas** a partir de la web. No generes PDF ni presentaciones salvo que te lo pida.
 
 ## Metodología de razonamiento (el bucle)
 
@@ -134,11 +162,12 @@ Numeración correlativa (`REF-01`, `REF-02`, …). No duplicar: si un artículo 
 | Concepto | Valor |
 |----------|-------|
 | **Hospital** | Hospital General Universitario Gregorio Marañón (Madrid) |
-| **Tipo** | Caso clínico real (defensa ante el clínico responsable) |
-| **Núcleo** | `case-clinic.md` |
+| **Tipo** | Casos clínicos reales (defensa ante el clínico responsable) |
+| **Núcleo de cada caso** | `casos/<caso>/case-clinic.md` |
+| **Web** | https://lucferbux.github.io/caso-clinico/ (GitHub Actions → Pages) |
 | **Idioma razonamiento** | Español íntegro (literatura ES/EN) |
 | **Buscador literatura** | Europe PMC REST + NCBI E-utilities (vía WebFetch) |
 
 ---
 
-*Creado: 18 Junio 2026*
+*Creado: 18 Junio 2026 · Multi-caso: 26 Noviembre 2026*

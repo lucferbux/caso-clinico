@@ -2,6 +2,14 @@
 
 > Extraídos de la presentación con la que se defendió el **caso 1** (63 diapositivas). Son la referencia para las presentaciones de los casos siguientes y para los recursos gráficos que se generan en cada caso (`casos/<caso>/imagenes/`).
 
+## 0. Descargar la plantilla
+
+**[⬇ plantilla-caso-clinico.pptx](plantilla/plantilla-caso-clinico.pptx ':ignore')** — tema con esta paleta y Gill Sans MT, 8 diseños (PORTADA, CONTENIDO, SOLO TÍTULO, APARTADO, TRANSICIÓN, MAPA, MI APUESTA, BIBLIOGRAFÍA) y 22 diapositivas: una guía y un ejemplo completo con el caso de noviembre 2026 (borrador editable: gráfico nativo, tarjetas de doble marco y hipótesis a favor / en contra como texto, no como imagen). Se regenera con:
+
+```bash
+NODE_PATH=~/.cache/casos-node/node_modules node scripts/plantilla-pptx.js
+```
+
 ## 1. Formato y tema
 
 | Aspecto | Valor |

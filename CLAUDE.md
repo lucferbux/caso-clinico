@@ -73,7 +73,7 @@ caso-clinico/
 
 **Diagramas:** la web renderiza bloques ` ```mermaid ` (flowchart, timeline…). Úsalos para cronología, mapa del diferencial y fisiopatología; solo con datos del caso o ya citados en el texto.
 
-**Presentación:** los requisitos de estilo están en `plantilla-presentacion.md` (extraídos de la presentación del caso 1). Los recursos gráficos de cada caso se generan con `~/.venvs/casos/bin/python scripts/recursos.py casos/<caso>` en `casos/<caso>/imagenes/` (PNG + SVG) y la página `casos/<caso>/recursos.md`; cada cifra lleva su fuente. El entorno `~/.venvs/casos` tiene matplotlib, python-pptx y pymupdf.
+**Presentación:** los requisitos de estilo están en `plantilla-presentacion.md` (extraídos de la presentación del caso 1). Los recursos gráficos de cada caso se generan con `~/.venvs/casos/bin/python scripts/recursos.py casos/<caso>` en `casos/<caso>/imagenes/` (PNG + SVG) y la página `casos/<caso>/recursos.md`; cada cifra lleva su fuente. El entorno `~/.venvs/casos` tiene matplotlib, python-pptx y pymupdf. La plantilla `.pptx` (`plantilla/plantilla-caso-clinico.pptx`) la genera `scripts/plantilla-pptx.js` con pptxgenjs instalado en `~/.cache/casos-node` (fuera de iCloud); para revisarla, exportarla a PDF con PowerPoint y renderizar las páginas.
 
 ## Flujo de trabajo (de principio a fin)
 

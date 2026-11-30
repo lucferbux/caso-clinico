@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="405pt" viewBox="0 0 720 405" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-30T10:10:17.050319</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 405 
+L 720 405 
+L 720 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 37.44 138.6 
+L 322.56 138.6 
+Q 331.2 138.6 331.2 129.96 
+L 331.2 89.64 
+Q 331.2 81 322.56 81 
+L 37.44 81 
+Q 28.8 81 28.8 89.64 
+L 28.8 129.96 
+Q 28.8 138.6 37.44 138.6 
+z
+" clip-path="url(#pef929e329c)" style="fill: #969fa7"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 37.44 214.2 
+L 322.56 214.2 
+Q 331.2 214.2 331.2 205.56 
+L 331.2 165.24 
+Q 331.2 156.6 322.56 156.6 
+L 37.44 156.6 
+Q 28.8 156.6 28.8 165.24 
+L 28.8 205.56 
+Q 28.8 214.2 37.44 214.2 
+z
+" clip-path="url(#pef929e329c)" style="fill: #969fa7"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 397.44 138.6 
+L 682.56 138.6 
+Q 691.2 138.6 691.2 129.96 
+L 691.2 89.64 
+Q 691.2 81 682.56 81 
+L 397.44 81 
+Q 388.8 81 388.8 89.64 
+L 388.8 129.96 
+Q 388.8 138.6 397.44 138.6 
+z
+" clip-path="url(#pef929e329c)" style="fill: #b2324b"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 397.44 214.2 
+L 682.56 214.2 
+Q 691.2 214.2 691.2 205.56 
+L 691.2 165.24 
+Q 691.2 156.6 682.56 156.6 
+L 397.44 156.6 
+Q 388.8 156.6 388.8 165.24 
+L 388.8 205.56 
+Q 388.8 214.2 397.44 214.2 
+z
+" clip-path="url(#pef929e329c)" style="fill: #b2324b"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 397.44 289.8 
+L 682.56 289.8 
+Q 691.2 289.8 691.2 281.16 
+L 691.2 240.84 
+Q 691.2 232.2 682.56 232.2 
+L 397.44 232.2 
+Q 388.8 232.2 388.8 240.84 
+L 388.8 281.16 
+Q 388.8 289.8 397.44 289.8 
+z
+" clip-path="url(#pef929e329c)" style="fill: #b2324b"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #969fa7; font: 700 20px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: middle" x="180" y="45" transform="rotate(-0 180 45)">ADENOMA</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #b2324b; font: 700 20px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: middle" x="540" y="45" transform="rotate(-0 540 45)">CARCINOMA</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #ffffff; font: 13px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: middle" x="180" y="112.814375" transform="rotate(-0 180 112.814375)">3,3 cm (lo típico del adenoma)</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #ffffff; font: 13px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: middle" x="180" y="188.345312" transform="rotate(-0 180 188.345312)">Es lo más frecuente</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #ffffff; font: 13px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: middle" x="540" y="112.745312" transform="rotate(-0 540 112.745312)">Nuevo desde 2016: ≥2,3–3,3 mm/año</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #ffffff; font: 13px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: middle" x="540" y="188.408281" transform="rotate(-0 540 188.408281)">HipoK: ~81 % frente a ~8 %</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #ffffff; font: 13px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: middle" x="540" y="263.945312" transform="rotate(-0 540 263.945312)">Clínica instaurada en ~4 meses</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #4d1434; font: italic 16px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: middle" x="360" y="372.6" transform="rotate(-0 360 372.6)">«Probable por tamaño, improbable por comportamiento»</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #969fa7; font: 8px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: end" x="709.2" y="394.5275" transform="rotate(-0 709.2 394.5275)">REF-035, REF-099, REF-100, REF-102, REF-103, REF-003</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pef929e329c">
+   <rect x="0" y="0" width="720" height="405"/>
+  </clipPath>
+ </defs>
+</svg>

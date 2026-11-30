@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="405pt" viewBox="0 0 720 405" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-30T10:10:17.257544</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 405 
+L 720 405 
+L 720 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 21.6 23.04 
+L 241.44 23.04 
+L 241.44 19.44 
+L 21.6 19.44 
+z
+" clip-path="url(#p816ea097ec)" style="fill: #4d1434; stroke: #4d1434; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 247.2 23.04 
+L 467.04 23.04 
+L 467.04 19.44 
+L 247.2 19.44 
+z
+" clip-path="url(#p816ea097ec)" style="fill: #903163; stroke: #903163; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 472.8 23.04 
+L 692.64 23.04 
+L 692.64 19.44 
+L 472.8 19.44 
+z
+" clip-path="url(#p816ea097ec)" style="fill: #969fa7; stroke: #969fa7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 21.6 75.6 
+L 698.4 75.6 
+L 698.4 32.4 
+L 21.6 32.4 
+z
+" clip-path="url(#p816ea097ec)" style="fill: #4d1434; stroke: #4d1434; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 568.8 145.8 
+L 669.6 145.8 
+Q 691.2 145.8 691.2 124.2 
+L 691.2 124.2 
+Q 691.2 102.6 669.6 102.6 
+L 568.8 102.6 
+Q 547.2 102.6 547.2 124.2 
+L 547.2 124.2 
+Q 547.2 145.8 568.8 145.8 
+z
+" clip-path="url(#p816ea097ec)" style="fill: #2e7d4f"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #ffffff; font: 17px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: start" x="36" y="57.851562" transform="rotate(-0 36 57.851562)">ENDOCRINO-METABÓLICA: SÍNDROME DE CUSHING</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #2e7d4f; font: 700 16px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: start" x="36" y="109.8" transform="rotate(-0 36 109.8)">✓  A favor</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #3d3d3d; font: 12.5px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: start" x="54" y="150.727344" transform="rotate(-0 54 150.727344)">–  Cortisol 25,6 con ACTH 3,2</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #3d3d3d; font: 12.5px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: start" x="54" y="181.076719" transform="rotate(-0 54 181.076719)">–  HipoK con renina y aldosterona bajas pese a IECA</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #3d3d3d; font: 12.5px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: start" x="54" y="211.207344" transform="rotate(-0 54 211.207344)">–  DM de novo, debilidad, TEV, deterioro</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #3d3d3d; font: 12.5px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: start" x="54" y="241.580156" transform="rotate(-0 54 241.580156)">–  Confirmado por el equipo responsable [clínico]</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #b2324b; font: 700 16px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: start" x="36" y="284.76" transform="rotate(-0 36 284.76)">✗  En contra</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #3d3d3d; font: 12.5px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: start" x="54" y="325.820156" transform="rotate(-0 54 325.820156)">–  Sin plétora, estrías ni hematomas (habitual en el anciano)</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #3d3d3d; font: 12.5px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: start" x="54" y="356.048437" transform="rotate(-0 54 356.048437)">–  Grado por documentar: K 3,2 y glucosa 91 en este ingreso</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #ffffff; font: 700 13px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: middle" x="619.2" y="127.145312" transform="rotate(-0 619.2 127.145312)">CONFIRMADO</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #969fa7; font: 8px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: end" x="709.2" y="394.5275" transform="rotate(-0 709.2 394.5275)">REF-003, REF-005, REF-011, REF-012, REF-048</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p816ea097ec">
+   <rect x="0" y="0" width="720" height="405"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="405pt" viewBox="0 0 720 405" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-30T10:10:17.538333</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 405 
+L 720 405 
+L 720 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 21.6 23.04 
+L 241.44 23.04 
+L 241.44 19.44 
+L 21.6 19.44 
+z
+" clip-path="url(#pedc249fad4)" style="fill: #4d1434; stroke: #4d1434; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 247.2 23.04 
+L 467.04 23.04 
+L 467.04 19.44 
+L 247.2 19.44 
+z
+" clip-path="url(#pedc249fad4)" style="fill: #903163; stroke: #903163; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 472.8 23.04 
+L 692.64 23.04 
+L 692.64 19.44 
+L 472.8 19.44 
+z
+" clip-path="url(#pedc249fad4)" style="fill: #969fa7; stroke: #969fa7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 21.6 75.6 
+L 698.4 75.6 
+L 698.4 32.4 
+L 21.6 32.4 
+z
+" clip-path="url(#pedc249fad4)" style="fill: #4d1434; stroke: #4d1434; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 41.76 291.24 
+L 210.24 291.24 
+Q 223.2 291.24 223.2 278.28 
+L 223.2 173.16 
+Q 223.2 160.2 210.24 160.2 
+L 41.76 160.2 
+Q 28.8 160.2 28.8 173.16 
+L 28.8 278.28 
+Q 28.8 291.24 41.76 291.24 
+z
+" clip-path="url(#pedc249fad4)" style="fill: #4d1434"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 59.76 304.2 
+L 228.24 304.2 
+Q 241.2 304.2 241.2 291.24 
+L 241.2 186.12 
+Q 241.2 173.16 228.24 173.16 
+L 59.76 173.16 
+Q 46.8 173.16 46.8 186.12 
+L 46.8 291.24 
+Q 46.8 304.2 59.76 304.2 
+z
+" clip-path="url(#pedc249fad4)" style="fill: #f4f1f3; stroke: #903163; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 268.56 291.24 
+L 437.04 291.24 
+Q 450 291.24 450 278.28 
+L 450 173.16 
+Q 450 160.2 437.04 160.2 
+L 268.56 160.2 
+Q 255.6 160.2 255.6 173.16 
+L 255.6 278.28 
+Q 255.6 291.24 268.56 291.24 
+z
+" clip-path="url(#pedc249fad4)" style="fill: #4d1434"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 286.56 304.2 
+L 455.04 304.2 
+Q 468 304.2 468 291.24 
+L 468 186.12 
+Q 468 173.16 455.04 173.16 
+L 286.56 173.16 
+Q 273.6 173.16 273.6 186.12 
+L 273.6 291.24 
+Q 273.6 304.2 286.56 304.2 
+z
+" clip-path="url(#pedc249fad4)" style="fill: #f4f1f3; stroke: #903163; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 495.36 291.24 
+L 663.84 291.24 
+Q 676.8 291.24 676.8 278.28 
+L 676.8 173.16 
+Q 676.8 160.2 663.84 160.2 
+L 495.36 160.2 
+Q 482.4 160.2 482.4 173.16 
+L 482.4 278.28 
+Q 482.4 291.24 495.36 291.24 
+z
+" clip-path="url(#pedc249fad4)" style="fill: #4d1434"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 513.36 304.2 
+L 681.84 304.2 
+Q 694.8 304.2 694.8 291.24 
+L 694.8 186.12 
+Q 694.8 173.16 681.84 173.16 
+L 513.36 173.16 
+Q 500.4 173.16 500.4 186.12 
+L 500.4 291.24 
+Q 500.4 304.2 513.36 304.2 
+z
+" clip-path="url(#pedc249fad4)" style="fill: #f4f1f3; stroke: #903163; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #ffffff; font: 17px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: start" x="36" y="57.851562" transform="rotate(-0 36 57.851562)">SÍNDROME DE CUSHING… EL DEBATE ES EL SUSTRATO</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #4d1434; font: 700 15px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(81.305859 225.781172)">Adenoma productor</text>
+    <text style="fill: #4d1434; font: 700 15px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(111.297656 242.008125)">de cortisol</text>
+    <text style="fill: #4d1434; font: 700 15px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(98.403516 258.434297)">(más probable)</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #4d1434; font: 700 15px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(337.521094 225.769453)">Carcinoma</text>
+    <text style="fill: #4d1434; font: 700 15px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(326.6625 241.996406)">adrenocortical</text>
+    <text style="fill: #4d1434; font: 700 15px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(340.03125 258.387422)">(a excluir)</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #4d1434; font: 700 15px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(568.25625 225.769453)">Colisión /</text>
+    <text style="fill: #4d1434; font: 700 15px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(566.526563 241.996406)">metástasis</text>
+    <text style="fill: #4d1434; font: 700 15px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(543.629297 258.387422)">(muy improbable)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pedc249fad4">
+   <rect x="0" y="0" width="720" height="405"/>
+  </clipPath>
+ </defs>
+</svg>

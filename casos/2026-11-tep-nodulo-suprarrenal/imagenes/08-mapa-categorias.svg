@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="405pt" viewBox="0 0 720 405" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-30T10:10:16.733150</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 405 
+L 720 405 
+L 720 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <text style="fill: #3d3d3d; font: 17px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(91.135703 90.346219)">Causas</text>
+    <text style="fill: #3d3d3d; font: 17px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(78.721719 108.156906)">infecciosas</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #3d3d3d; font: 17px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(335.935703 68.746219)">Causas</text>
+    <text style="fill: #3d3d3d; font: 17px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(316.093516 86.556906)">autoinmunes</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #3d3d3d; font: 17px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(573.535703 90.346219)">Causas</text>
+    <text style="fill: #3d3d3d; font: 17px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(563.078047 108.156906)">tumorales</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #3d3d3d; font: 17px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(93.989922 201.946219)">Causas endocrino-</text>
+    <text style="fill: #3d3d3d; font: 17px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(118.030313 219.756906)">metabólicas</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #3d3d3d; font: 17px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(537.535703 201.946219)">Causas</text>
+    <text style="fill: #3d3d3d; font: 17px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(526.807109 219.756906)">vasculares</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #3d3d3d; font: 17px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(91.135703 320.637844)">Causas</text>
+    <text style="fill: #3d3d3d; font: 17px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(83.864219 338.665281)">genéticas</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #3d3d3d; font: 17px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(335.935703 335.037844)">Causas</text>
+    <text style="fill: #3d3d3d; font: 17px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(309.625547 353.065281)">farmacológicas</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #3d3d3d; font: 17px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(527.882734 320.836531)">Causas neurológicas</text>
+    <text style="fill: #3d3d3d; font: 17px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(554.867578 338.647219)">/ funcionales</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #903163; font: italic 14px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(299.324219 202.838937)">Síndrome de Cushing</text>
+    <text style="fill: #903163; font: italic 14px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(298.82875 217.653562)">ACTH-independiente</text>
+   </g>
+  </g>
+ </g>
+</svg>

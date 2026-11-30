@@ -2,9 +2,9 @@
 
 ## Estado
 
-- **Estado:** debilitada _(con la medicación que consta, ningún fármaco lo explica; queda abierta la posibilidad de un fármaco o producto **no listado**)_
-- **Confianza:** baja de que la causa sea farmacológica (con la lista actual)
-- **Última actualización:** 2026-11-26
+- **Estado:** descartada _(como explicación de la alcalosis hipopotasémica: con el síndrome de Cushing confirmado por el equipo responsable `[clínico]`, el exceso de cortisol la explica y ningún fármaco de la lista da el patrón. **Queda un paso obligatorio:** excluir por escrito los corticoides exógenos en cualquier vía, porque un Cushing yatrógeno daría el mismo cuadro)_
+- **Confianza:** alta en que la hipopotasemia **no** es farmacológica con la medicación que consta; la exclusión del Cushing yatrógeno sigue pendiente de documentar
+- **Última actualización:** 2026-11-30
 
 ## Hipótesis
 
@@ -63,6 +63,9 @@ La alcalosis hipopotasémica repetida de 2026 se debe al **tratamiento del pacie
 | 2026-11-26 | Europe PMC /search | `licorice glycyrrhizin pseudohyperaldosteronism hypokalemia review` | 25 | [[referencias#REF-044]], [[referencias#REF-045]] |
 | 2026-11-26 | NCBI esearch + efetch | `Liddle[tiab] AND Cushing[tiab] AND (licorice[tiab] OR liquorice[tiab]) AND renin[tiab]` | 2 | [[referencias#REF-039]], [[referencias#REF-040]] |
 | 2026-11-26 | CIMA-AEMPS REST (fuente regulatoria) | `medicamentos?nombre=atorduo` → `medicamento?nregistro=86256` | 15 registros | composición: atorvastatina + ezetimiba (no es una REF bibliográfica) |
+| 2026-11-30 | NCBI esearch + efetch | `hypokalemia[ti] AND Cushing*[ti]` | 28 | [[referencias#REF-198]] |
+| 2026-11-30 | NCBI esearch + efetch | `Torpy[au] AND hypokalemia[ti]` | 1 | [[referencias#REF-004]] (ya registrada) |
+| 2026-11-30 | Reutilizadas (frases ya registradas) | — | — | [[referencias#REF-012]] (exclusión de glucocorticoides exógenos) / [[referencias#REF-103]] (hipopotasemia en el Cushing suprarrenal benigno frente al carcinoma) |
 
 ## Evidencia de literatura
 
@@ -75,4 +78,30 @@ La alcalosis hipopotasémica repetida de 2026 se debe al **tratamiento del pacie
 
 ## Síntesis de la línea
 
-**Debilitada.** Repasada la medicación que consta (enalapril, mirabegrón, AAS, Atorduo = atorvastatina/ezetimiba según CIMA, clonazepam, quetiapina, tiamina y B12), **ninguno de los fármacos produce alcalosis hipopotasémica con renina y aldosterona suprimidas** `[ref: REF-039, REF-040, REF-051]`. El enalapril va en contra: subiría la renina y el K `[ref: REF-048, REF-051]`. La quetiapina tiene casos aislados de hipopotasemia, pero no explica el eje renina-aldosterona `[ref: REF-053]`. Los fármacos típicos que sí la causan (**diuréticos**) darían **renina alta** `[ref: REF-040]`. Los que darían el patrón correcto (**corticoides exógenos, regaliz, carbenoxolona**) **no constan** `[ref: REF-039]`. La etiqueta de «causa farmacológica» de abril y mayo parece un **cierre prematuro** que retrasó el estudio del eje suprarrenal ([[04-exceso-mineralocorticoide-no-aldosteronico]], [[01-cushing-acth-independiente]]) `[razonamiento clínico — no verificado]`. **Lo que queda:** una conciliación exhaustiva, en especial de **corticoides en cualquier vía**, que simularían un Cushing suprarrenal con ACTH suprimida, y de **regaliz o fitoterapia**, además de saber qué fármaco se culpó antes.
+> **Actualización de la ronda 4 (2026-11-30): descartada.** Con el síndrome de Cushing confirmado por el equipo responsable `[clínico]`, la alcalosis hipopotasémica tiene una causa suficiente: el cortisol en exceso, que satura la 11β-HSD2 y activa el receptor mineralocorticoide; la hipopotasemia se relaciona con el nivel de cortisol y no con la ACTH `[ref: REF-004, REF-198]`. Ningún fármaco de la lista da el patrón (texto de abajo). **Lo que no se cierra** es la exclusión de los **corticoides exógenos**: un Cushing yatrógeno también daría ACTH suprimida y renina y aldosterona bajas, y el abordaje del Cushing en el anciano empieza precisamente por ahí `[ref: REF-012]`. Ver la sección «Ronda 4».
+
+**Texto de la ronda 1 (debilitada).** Repasada la medicación que consta (enalapril, mirabegrón, AAS, Atorduo = atorvastatina/ezetimiba según CIMA, clonazepam, quetiapina, tiamina y B12), **ninguno de los fármacos produce alcalosis hipopotasémica con renina y aldosterona suprimidas** `[ref: REF-039, REF-040, REF-051]`. El enalapril va en contra: subiría la renina y el K `[ref: REF-048, REF-051]`. La quetiapina tiene casos aislados de hipopotasemia, pero no explica el eje renina-aldosterona `[ref: REF-053]`. Los fármacos típicos que sí la causan (**diuréticos**) darían **renina alta** `[ref: REF-040]`. Los que darían el patrón correcto (**corticoides exógenos, regaliz, carbenoxolona**) **no constan** `[ref: REF-039]`. La etiqueta de «causa farmacológica» de abril y mayo parece un **cierre prematuro** que retrasó el estudio del eje suprarrenal ([[04-exceso-mineralocorticoide-no-aldosteronico]], [[01-cushing-acth-independiente]]) `[razonamiento clínico — no verificado]`. **Lo que queda:** una conciliación exhaustiva, en especial de **corticoides en cualquier vía**, que simularían un Cushing suprarrenal con ACTH suprimida, y de **regaliz o fitoterapia**, además de saber qué fármaco se culpó antes.
+
+## Ronda 4 (2026-11-30) — con el Cushing confirmado por el clínico
+
+**Dato nuevo.** El equipo responsable orienta el caso como **síndrome de Cushing** (comunicación verbal, pendiente de confirmar por escrito) `[clínico]`. No sabemos el grado, el sustrato del nódulo ni qué prueba se hizo `[clínico]`.
+
+**1. La línea se cierra como `descartada`.**
+- **El cortisol explica la hipopotasemia.** En la serie del NIH, la hipopotasemia se relacionó con el cortisol libre urinario y no con la ACTH, y los autores concluyen que el cortisol alto es «the principal cause of hypokalemic alkalosis in Cushing's syndrome» `[ref: REF-004]`. En 195 enfermedades de Cushing, la hipopotasemia apareció en el 25,64 % y se correlacionó con el cortisol, no con la ACTH `[ref: REF-198]`. Encaja con la renina y la aldosterona suprimidas del caso `[caso]`.
+- **Ningún fármaco de la lista da ese patrón** (tabla de arriba): el enalapril empujaría en sentido contrario y no hay diuréticos `[caso]` `[ref: REF-040, REF-051]`.
+- **La atribución a fármacos de abril y mayo fue un cierre prematuro** que retrasó el estudio del eje suprarrenal `[razonamiento clínico — no verificado]`. Para la defensa es una lección, no un reproche: con renina baja, «buscar el fármaco» deja de ser la pregunta correcta `[ref: REF-039]`.
+
+**2. Lo que la hipopotasemia dice ahora: gravedad o sustrato.**
+- La hipopotasemia **depende de la cantidad de cortisol** `[ref: REF-004, REF-198]`. En el Cushing suprarrenal es poco frecuente si el tumor es benigno y muy frecuente en el carcinoma: «Hypokalemia 81.3% (n = 13) 8.3% (n = 1) <.001» (carcinoma frente a benigno) `[ref: REF-103]`. La serie es pequeña (16 frente a 12 pacientes) `[ref: REF-103]`.
+- Lectura para el caso: una alcalosis hipopotasémica **repetida** a pesar de un IECA `[caso]` sugiere un hipercortisolismo **importante** o un sustrato agresivo, y no una secreción leve `[razonamiento clínico — no verificado]`. Esto pesa en dos decisiones: la profilaxis de *Pneumocystis* ([[11-infeccion-granulomatosa-inmunosupresion]]) y la sospecha de carcinoma ([[02-carcinoma-adrenocortical]]).
+
+**3. Paso obligatorio que queda: excluir el Cushing yatrógeno.**
+- La revisión del Cushing en el anciano: «A practical approach begins by excluding exogenous glucocorticoid exposure» `[ref: REF-012]`. Los corticoides exógenos dan exactamente este fenotipo (HTA, hipopotasemia, DM, ACTH suprimida y renina y aldosterona bajas) `[ref: REF-039]`.
+- **Qué hay que documentar por escrito** `[razonamiento clínico — no verificado]`: receta electrónica y hoja de la residencia de los últimos 12 meses; corticoides **orales, inhalados, nasales, tópicos, intraarticulares o epidurales** y colirios; tratamientos de Urgencias (las «varias visitas» de 2026 `[caso]`); productos de herbolario; y qué fármaco se culpó en abril y mayo `[caso]`.
+- **Por qué no basta con «el nódulo lo explica»:** un cortisol sérico alto con ACTH baja es compatible con hidrocortisona exógena, y la prednisona tiene reacción cruzada variable en el inmunoensayo (ver arriba). En cambio, con dexametasona o corticoides de depósito el cortisol propio saldría bajo `[razonamiento clínico — no verificado]`. Con un cortisol de 25,6 (sin unidades) `[caso]`, lo más probable es la producción endógena, pero no lo demuestra.
+- **Si se usa LC-MS/MS** o un perfil de esteroides urinario para el estudio de grado y sustrato, sirve a la vez para detectar esteroides sintéticos ([[04-exceso-mineralocorticoide-no-aldosteronico]]) `[razonamiento clínico — no verificado]`.
+
+**4. Qué queda de la línea para el manejo.**
+- El **regaliz y la fitoterapia** pierden importancia como causa, pero un aporte oculto sumaría su efecto al del cortisol: conviene preguntarlo `[ref: REF-045]` `[razonamiento clínico — no verificado]`.
+- Varios **fármacos anticortisol empeoran la hipopotasemia** (metirapona, osilodrostat, mifepristona): ver [manejo](../manejo.md) `[ref: REF-138, REF-141]`.
+- La **quetiapina** y el **clonazepam** salen del diferencial de la hipopotasemia, pero siguen en el de la cognición ([[10-demencia-rapidamente-progresiva]]).

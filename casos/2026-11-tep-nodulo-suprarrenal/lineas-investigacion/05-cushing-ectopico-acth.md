@@ -2,9 +2,9 @@
 
 ## Estado
 
-- **Estado:** debilitada
-- **Confianza:** baja _(como diagnóstico. No se descarta del todo porque hay una sola ACTH, sin unidades ni condiciones de extracción. Una ACTH repetida <5 pg/mL, bien procesada, la descartaría. Ronda 2: la línea solo revive en dos supuestos analíticos, la ACTH expresada en pmol/L (≈14,5 pg/mL, indeterminada) o una ACTH falsamente baja por error preanalítico. Ver la tabla de unidades de [[01-cushing-acth-independiente]].)_
-- **Última actualización:** 2026-11-26 (ronda 2)
+- **Estado:** descartada
+- **Confianza:** muy baja _(ronda 4: con el Cushing confirmado por el clínico `[clínico]` y la ACTH de 3,2 `[caso]`, el Cushing es ACTH-independiente y un tumor productor de ACTH no lo explica. **Reserva única:** que la ACTH se hubiera informado en pmol/L (≈14,5 pg/mL, indeterminada) o fuera falsamente baja por un error preanalítico. Basta con leer las unidades del informe y repetir la ACTH en frío para cerrarla del todo; ver «Ronda 4»)_
+- **Última actualización:** 2026-11-30 (ronda 4)
 
 ## Hipótesis
 
@@ -66,6 +66,7 @@ Un tumor no hipofisario secretor de ACTH produce un hipercortisolismo intenso y 
 | 2026-11-26 | Europe PMC /search | `Vermes I dissociation plasma adrenocorticotropin cortisol critically ill` | 3 | [[referencias#REF-117]] |
 | 2026-11-26 | NCBI BioC (pmcoa) | `PMC4413428` (conversiones de cortisol y ACTH) | — | [[referencias#REF-014]] |
 | 2026-11-26 | Europe PMC /search + fullTextXML | `"direct renin concentration" "plasma renin activity" conversion factor aldosterone renin ratio units` → `PMC13096894` | 14 | [[referencias#REF-127]] |
+| 2026-11-30 (R4) | Europe PMC /search + /fullTextXML | `("late-night salivary cortisol" OR "late night salivary cortisol") AND ("adrenal Cushing" OR "ACTH-independent" OR "adrenal CS") AND (sensitivity) AND (dexamethasone OR "urinary free cortisol")` → `PMC13043494` | 184 | [[referencias#REF-171]] |
 
 ## Evidencia de literatura
 
@@ -82,7 +83,9 @@ Un tumor no hipofisario secretor de ACTH produce un hipercortisolismo intenso y 
 
 ## Síntesis de la línea
 
-**Debilitada, casi descartada.** El cuadro clínico se parece mucho a los casos de ectópico prostático: anciano con debilidad, bradipsiquia, hiperglucemia, hipopotasemia y TVP `[ref: REF-017, REF-018]`. Y la hipopotasemia con alcalosis es más típica del ectópico `[ref: REF-004]`. Pero ese rasgo depende del **volumen de cortisol**, no de la ACTH `[ref: REF-004, REF-005]`, así que lo explica igual una fuente suprarrenal. El dato que separa las dos líneas es la **ACTH 3,2, suprimida** `[caso]`, incompatible con un tumor secretor de ACTH `[ref: REF-003, REF-004]`. A eso se suman un nódulo suprarrenal **unilateral** nuevo como fuente alternativa obvia y un contexto oncológico (cáncer en remisión desde 1997, sin castración) que no se parece al de los casos publicados `[ref: REF-017, REF-019]`.
+**Descartada (ronda 4), con una reserva de unidades.** _Actualización de la ronda 4:_ el equipo responsable orienta el caso como síndrome de Cushing `[clínico]`. Con la ACTH en 3,2 `[caso]`, ese Cushing es ACTH-independiente: en una cohorte moderna, la ACTH basal media fue de 6,3 pg/mL en el Cushing suprarrenal y de 180 pg/mL en el ectópico `[ref: REF-171]`, y en la serie de hipopotasemia del ectópico nunca bajó de 17 pg/mL `[ref: REF-004]`. Lo que mantenía viva la línea (hipopotasemia, curso rápido) lo explica igual un tumor suprarrenal muy secretor `[ref: REF-004]`. **Lo único que la reabriría** es que la ACTH estuviera en pmol/L o que fuera un artefacto preanalítico `[ref: REF-124, REF-125]`, y el PSA detectable se sigue en [[06-metastasis-feocromocitoma-otras-masas]]. Detalle en «Ronda 4».
+
+_Síntesis de las rondas 1-2:_ debilitada, casi descartada. El cuadro clínico se parece mucho a los casos de ectópico prostático: anciano con debilidad, bradipsiquia, hiperglucemia, hipopotasemia y TVP `[ref: REF-017, REF-018]`. Y la hipopotasemia con alcalosis es más típica del ectópico `[ref: REF-004]`. Pero ese rasgo depende del **volumen de cortisol**, no de la ACTH `[ref: REF-004, REF-005]`, así que lo explica igual una fuente suprarrenal. El dato que separa las dos líneas es la **ACTH 3,2, suprimida** `[caso]`, incompatible con un tumor secretor de ACTH `[ref: REF-003, REF-004]`. A eso se suman un nódulo suprarrenal **unilateral** nuevo como fuente alternativa obvia y un contexto oncológico (cáncer en remisión desde 1997, sin castración) que no se parece al de los casos publicados `[ref: REF-017, REF-019]`.
 
 **Por qué no se marca como descartada:** la única ACTH no tiene unidades, hora ni condiciones de extracción `[caso]`. La línea revive en dos supuestos. Si la ACTH estaba en pmol/L, 3,2 equivale a ≈14,5 pg/mL, una cifra indeterminada `[ref: REF-124, REF-125]`. Si la muestra no se refrigeró, la ACTH puede ser falsamente baja `[ref: REF-124]`. El estrés del TEP no la explica `[ref: REF-117]`. La defensa honesta es **leer las unidades del informe y repetir la ACTH bien procesada (y añadir DHEA-S)**: si se confirma <5 pg/mL, la línea se cierra. Si la ACTH resultara no suprimida (>15 pg/mL `[ref: REF-124]`), la línea se reabre y obliga a buscar tumor neuroendocrino o recidiva prostática (cromogranina, PET).
 
@@ -98,3 +101,19 @@ Un tumor no hipofisario secretor de ACTH produce un hipercortisolismo intenso y 
   - El error preanalítico es posible y obliga a repetir la ACTH `[ref: REF-124]`.
   - El artefacto de técnica conocido va al revés `[ref: REF-126]`.
   - El estrés agudo sube la ACTH en la fase inicial `[ref: REF-117]`.
+
+## Ronda 4 (2026-11-30) — con el Cushing confirmado por el clínico
+
+**Cambio de estado: de `debilitada` a `descartada`.**
+
+- **Dato nuevo:** el equipo responsable orienta el caso como síndrome de Cushing `[clínico]`. No se conoce la prueba que lo confirmó ni su grado `[clínico]`.
+- **Por qué basta para descartar** `[razonamiento clínico — no verificado]`. El problema de esta línea nunca fue el cuadro clínico, que se parece al de los ectópicos prostáticos `[ref: REF-017, REF-018]`. Era la ACTH. Ahora que el hipercortisolismo ya no está en duda, la ACTH de 3,2 `[caso]` lo clasifica como ACTH-independiente:
+  - <5 pg/mL orienta a fuente suprarrenal y >15 pg/mL a ACTH-dependiente `[ref: REF-124]`;
+  - en una cohorte de 185 Cushing, la ACTH basal media fue de 6,3 pg/mL (DE 5,1) en el suprarrenal frente a 180 pg/mL (DE 116) en el ectópico `[ref: REF-171]`;
+  - en 58 ectópicos con hipopotasemia, el rango fue de 17 a 1557 pg/mL `[ref: REF-004]`.
+- **Reserva (la única que queda):**
+  - **Unidades:** si la ACTH estuviera en pmol/L (≈14,5 pg/mL), sería indeterminada `[ref: REF-124]` y, con el corte de 2,4 pmol/L, ACTH-dependiente `[ref: REF-125]`. Se resuelve leyendo el informe del laboratorio.
+  - **Preanalítica:** una ACTH suprimida debe confirmarse con determinaciones cuidadosas para descartar un valor falsamente bajo `[ref: REF-124]`.
+- **Corrección heredada de la ronda 3.** El argumento «el estrés agudo no baja la ACTH hasta 3,2 pg/mL» (apartado de argumentos en contra) era demasiado fuerte. La fuente solo dice que la ACTH sube al ingreso y queda por debajo de 5 pmol/L (≈22 pg/mL) a partir del día 3-5 `[ref: REF-117]`; no dice cuánto baja. El argumento fuerte contra un artefacto por estrés es la **cronología**: la hipopotasemia y la diabetes vienen de abril `[caso]` (ver [[01-cushing-acth-independiente]]).
+- **Qué la reabriría:** una ACTH repetida en EDTA preenfriado >15 pg/mL `[ref: REF-124]`. Solo entonces tendrían sentido la cromogranina, la TC toraco-abdominal o la PET.
+- **Hilo residual:** el PSA 0,38 `[caso]` no pertenece ya a esta línea. Una metástasis prostática no produce Cushing con ACTH suprimida; solo cabría como **colisión** o coexistencia con un adenoma cortical ([[06-metastasis-feocromocitoma-otras-masas]]).

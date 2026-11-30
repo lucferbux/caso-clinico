@@ -5,8 +5,8 @@
 ## Estado
 
 - **Estado:** debilitada
-- **Confianza:** baja (como explicación única del cuadro); media para «colisión» o coexistencia (no se puede excluir sin imagen dirigida)
-- **Última actualización:** 2026-11-26
+- **Confianza:** muy baja como explicación única del cuadro (ronda 4: el Cushing confirmado por el clínico `[clínico]` es un fenotipo de corteza suprarrenal, y ninguna lesión no cortical lo produce); baja para **colisión o coexistencia** con un adenoma cortical (baja desde «media»: es una entidad rara y la vía estándar del incidentaloma la detecta; ver «Ronda 4»)
+- **Última actualización:** 2026-11-30 (ronda 4)
 
 ## Hipótesis
 
@@ -62,6 +62,8 @@ El nódulo suprarrenal derecho es una lesión no cortical: metástasis (sobre to
 | 2026-11-26 | Europe PMC /search | `TITLE:(pheochromocytoma) AND TITLE:(biopsy) AND (complications OR crisis)` | 6 | [[referencias#REF-056]] |
 | 2026-11-26 | Europe PMC /search | `TITLE:"collision tumor" AND TITLE:adrenal AND (adenoma) AND (metastasis)` | 8 | (solo casos clínicos; no registrados) |
 | 2026-11-26 | Europe PMC /search | `TITLE:"adrenal metastasis" AND TITLE:"prostate" AND (PSA OR neuroendocrine OR "small cell")` | 2 | (casos clínicos; confirman que es una localización rara) |
+| 2026-11-30 (R4) | Europe PMC /search + NCBI efetch | `TITLE:(collision) AND TITLE:(adrenal) AND (review OR systematic OR "literature review")` | 13 | [[referencias#REF-172]] / [[referencias#REF-173]] |
+| 2026-11-30 (R4) | Europe PMC /search + NCBI efetch | `(TITLE:"cortisol-producing" OR TITLE:"cortisol-secreting" OR TITLE:Cushing) AND TITLE:(adrenal) AND TITLE:(metastasis OR metastatic OR collision)` | 4 | [[referencias#REF-174]] |
 
 ## Evidencia de literatura
 
@@ -78,7 +80,9 @@ El nódulo suprarrenal derecho es una lesión no cortical: metástasis (sobre to
 
 ## Síntesis de la línea
 
-**Debilitada como explicación del cuadro.** El fenotipo pivote es hipercortisolismo con ACTH suprimida, más alcalosis hipopotasémica con aldosterona y renina bajas, diabetes de novo, trombosis, linfopenia e infecciones. Es un fenotipo **de corteza suprarrenal**. Ninguna lesión no cortical lo produce:
+**Debilitada; queda solo como colisión o coexistencia (ronda 4).** _Actualización de la ronda 4:_ el Cushing confirmado por el clínico `[clínico]`, con ACTH suprimida `[caso]`, sale de la corteza. Una metástasis, un feocromocitoma (metanefrinas normales `[caso]`), un linfoma, un mielolipoma o un hematoma no lo fabrican. La única forma de que esta línea siga en juego es un **tumor de colisión** (adenoma productor de cortisol con una metástasis dentro o al lado) o una metástasis en otra localización. Los tumores de colisión son raros, pero incluyen la combinación adenoma con metástasis `[ref: REF-172, REF-173]`, y se ha publicado un adenoma productor de cortisol con una metástasis dentro `[ref: REF-174]`. La vía estándar del incidentaloma los detecta `[ref: REF-172]`, y la PET-FDG capta en el componente maligno `[ref: REF-173]`. Detalle en «Ronda 4».
+
+_Síntesis de la ronda 1:_ debilitada como explicación del cuadro. El fenotipo pivote es hipercortisolismo con ACTH suprimida, más alcalosis hipopotasémica con aldosterona y renina bajas, diabetes de novo, trombosis, linfopenia e infecciones. Es un fenotipo **de corteza suprarrenal**. Ninguna lesión no cortical lo produce:
 
 - La metástasis y el linfoma sustituyen tejido y, si acaso, dan insuficiencia `[ref: REF-058, REF-061]`.
 - El feocromocitoma queda prácticamente excluido por las metanefrinas normales `[ref: REF-055]`.
@@ -98,3 +102,22 @@ Lo que **no** se puede cerrar todavía, y conviene defender ante el clínico, es
 3. Si se sospecha un carcinoma adrenocortical, la biopsia **no** está indicada: va a cirugía en un comité multidisciplinar `[ref: REF-020]`.
 
 La relación con [[09-tromboembolismo-hipercoagulabilidad]] (anticoagulación y riesgo de sangrado intralesional) y con [[11-infeccion-granulomatosa-inmunosupresion]] (las lesiones granulomatosas suprarrenales también son antagonistas, porque dan insuficiencia) se detalla en esas líneas.
+
+## Ronda 4 (2026-11-30) — con el Cushing confirmado por el clínico
+
+**Estado sin cambio (debilitada), pero la línea cambia de función.** Ya no compite con el Cushing por explicar el cuadro. Queda como **matiz del sustrato**: ¿hay, además del tejido cortical que produce cortisol, otro componente en el nódulo?
+
+- **Dato nuevo:** síndrome de Cushing según el equipo responsable `[clínico]`, con ACTH 3,2 `[caso]` y metanefrinas normales `[caso]`.
+- **Lo que queda descartado como explicación única** `[razonamiento clínico — no verificado]`:
+  - **Feocromocitoma:** metanefrinas normales `[caso]` (sensibilidad del 97-99 % `[ref: REF-055]`). Además, el Cushing asociado a feocromocitoma suele ser ectópico, con ACTH alta, y aquí la ACTH está suprimida ([[05-cushing-ectopico-acth]], descartada).
+  - **Metástasis, linfoma y hematoma:** sustituyen tejido y, si dan clínica endocrina, es insuficiencia, no hipercortisolismo `[ref: REF-058, REF-061]`.
+  - **Mielolipoma:** solo «explica» el cortisol si lleva un adenoma al lado `[ref: REF-060]`.
+- **Lo que sigue vivo: la colisión o la coexistencia.**
+  - Los tumores de colisión son raros ("rare lesions in which 2 histologically distinct tumors coexist within the same adrenal gland") `[ref: REF-172]`. Entre sus combinaciones figura "adenoma with metastases" `[ref: REF-173]`.
+  - Existe al menos un caso publicado de Cushing por un adenoma productor de cortisol con una metástasis de 2 cm en su interior, que se diagnosticó en la pieza de adrenalectomía `[ref: REF-174]`. Es un case report y no da frecuencia.
+  - En este paciente, el candidato sería el adenocarcinoma de próstata (1997, PSA 0,38 detectable) `[caso]`, aunque la suprarrenal es un destino minoritario de este cáncer (13 % en autopsias) `[ref: REF-057]` `[razonamiento clínico — no verificado]`.
+- **Cómo se detecta sin pruebas añadidas:**
+  - La vía estándar del incidentaloma (excluir feocromocitoma y ACC, caracterizar por imagen y vigilar tamaño y crecimiento) "reliably identifies both a functional and a malignant component of a collision tumor" `[ref: REF-172]`.
+  - **Trampa:** la composición mixta "renders the adrenal computed tomography washout protocol unreliable and can mimic a neoplasm" `[ref: REF-172]`. Una TC con heterogeneidad o un lavado discordante obligan a pensar en ello.
+  - Si la TC sin contraste es heterogénea o indeterminada, la **PET-FDG** "shows increased uptake in the malignant component of ACTs" `[ref: REF-173]`. Encaja con el antecedente prostático. La PET-PSMA es una opción `[razonamiento clínico — no verificado]`.
+- **Conducta** `[razonamiento clínico — no verificado]`: la línea no añade pruebas a la prueba diagnóstica principal. Solo pide que el **informe de la TC sin contraste describa la homogeneidad** y que el PSA se aclare (unidades, tipo de cirugía de 1997, serie). La biopsia sigue sin estar indicada mientras no se excluya un ACC `[ref: REF-028, REF-092]`.

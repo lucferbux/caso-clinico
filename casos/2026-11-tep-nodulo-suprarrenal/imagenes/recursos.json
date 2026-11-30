@@ -1,0 +1,247 @@
+[
+ {
+  "archivo": "00-paleta",
+  "titulo": "Paleta de la plantilla",
+  "descripcion": "Colores del tema «Dividend» y su uso.",
+  "grupo": "Plantilla",
+  "fuente": ""
+ },
+ {
+  "archivo": "01-marco-hipotesis",
+  "titulo": "Marco de diapositiva de hipótesis",
+  "descripcion": "Triple raya, banda de título y bloque a favor / en contra, listo para rellenar.",
+  "grupo": "Plantilla",
+  "fuente": ""
+ },
+ {
+  "archivo": "02-cronologia",
+  "titulo": "Cronología",
+  "descripcion": "Línea temporal del caso con los hitos clave.",
+  "grupo": "El caso",
+  "fuente": "[caso]"
+ },
+ {
+  "archivo": "03-sintomas-guia",
+  "titulo": "Síntomas guía",
+  "descripcion": "Los cinco hallazgos que hay que unir.",
+  "grupo": "El caso",
+  "fuente": "[caso]"
+ },
+ {
+  "archivo": "04-analitica-hormonal",
+  "titulo": "Estudio hormonal",
+  "descripcion": "Tarjetas con los valores hormonales y el potasio.",
+  "grupo": "El caso",
+  "fuente": "[caso]"
+ },
+ {
+  "archivo": "05-analitica-tep",
+  "titulo": "Gravedad del TEP",
+  "descripcion": "Datos de gravedad del TEP.",
+  "grupo": "El caso",
+  "fuente": "[caso]"
+ },
+ {
+  "archivo": "06-mecanismo-11bhsd2",
+  "titulo": "Mecanismo de la hipopotasemia",
+  "descripcion": "Cómo el cortisol en exceso actúa como mineralocorticoide.",
+  "grupo": "Fisiopatología",
+  "fuente": "REF-005, REF-039, REF-041, REF-042"
+ },
+ {
+  "archivo": "07-fisiopatologia",
+  "titulo": "El síndrome unificador",
+  "descripcion": "Un exceso de cortisol y sus consecuencias en el paciente.",
+  "grupo": "Fisiopatología",
+  "fuente": ""
+ },
+ {
+  "archivo": "08-mapa-categorias",
+  "titulo": "Mapa de categorías",
+  "descripcion": "Las ocho categorías etiológicas, antes de descartar.",
+  "grupo": "Diferencial",
+  "fuente": ""
+ },
+ {
+  "archivo": "09-mapa-categorias-tachado",
+  "titulo": "Mapa de categorías (tachado)",
+  "descripcion": "Descartes tachados a mano alzada y supervivientes en óvalo: endocrina y tumoral.",
+  "grupo": "Diferencial",
+  "fuente": ""
+ },
+ {
+  "archivo": "10-submapa-tumoral",
+  "titulo": "Causas tumorales",
+  "descripcion": "Sub-mapa con llaves de las causas tumorales.",
+  "grupo": "Diferencial",
+  "fuente": ""
+ },
+ {
+  "archivo": "11-submapa-tumoral-tachado",
+  "titulo": "Causas tumorales (tachado)",
+  "descripcion": "Sub-mapa con llaves de las causas tumorales; sobrevive el tumor cortical.",
+  "grupo": "Diferencial",
+  "fuente": ""
+ },
+ {
+  "archivo": "12-hipopotasemia-adenoma-vs-carcinoma",
+  "titulo": "Hipopotasemia: adenoma frente a carcinoma",
+  "descripcion": "Frecuencia de hipopotasemia en el Cushing por adenoma y por carcinoma.",
+  "grupo": "Adenoma vs carcinoma",
+  "fuente": "REF-103, REF-104"
+ },
+ {
+  "archivo": "13-crecimiento-nodulo",
+  "titulo": "Velocidad de crecimiento",
+  "descripcion": "Adenoma, carcinoma y el mínimo exigible a nuestro nódulo.",
+  "grupo": "Adenoma vs carcinoma",
+  "fuente": "REF-099, REF-100"
+ },
+ {
+  "archivo": "14-tamano-carcinoma",
+  "titulo": "El tamaño juega a favor del adenoma",
+  "descripcion": "Proporción de carcinomas localizados de menos de 4 cm.",
+  "grupo": "Adenoma vs carcinoma",
+  "fuente": "REF-102"
+ },
+ {
+  "archivo": "15-balanza-adenoma-carcinoma",
+  "titulo": "Adenoma o carcinoma",
+  "descripcion": "Qué datos inclinan a cada lado.",
+  "grupo": "Adenoma vs carcinoma",
+  "fuente": "REF-003, REF-035, REF-099, REF-100, REF-102, REF-103"
+ },
+ {
+  "archivo": "16-arbol-dst",
+  "titulo": "Qué hacer con cada resultado",
+  "descripcion": "Árbol de decisión según la supresión con 1 mg de dexametasona.",
+  "grupo": "Prueba diagnóstica",
+  "fuente": "REF-020, REF-031"
+ },
+ {
+  "archivo": "17-respuesta-prueba",
+  "titulo": "La respuesta: prueba diagnóstica",
+  "descripcion": "Tarjeta con la prueba que proponemos.",
+  "grupo": "Prueba diagnóstica",
+  "fuente": "REF-020"
+ },
+ {
+  "archivo": "18-escenarios-unidades",
+  "titulo": "Escenarios de unidades",
+  "descripcion": "Cómo cambia la lectura según las unidades del laboratorio.",
+  "grupo": "Prueba diagnóstica",
+  "fuente": "REF-124, REF-125"
+ },
+ {
+  "archivo": "19-fc-cushing",
+  "titulo": "Endocrino-metabólica: síndrome de Cushing",
+  "descripcion": "Diapositiva tipo «a favor / en contra»: CONFIRMADO.",
+  "grupo": "A favor / en contra",
+  "fuente": "REF-003, REF-005, REF-011, REF-012, REF-048"
+ },
+ {
+  "archivo": "20-fc-adenoma",
+  "titulo": "Tumoral: adenoma productor de cortisol",
+  "descripcion": "Diapositiva tipo «a favor / en contra»: REFORZADA.",
+  "grupo": "A favor / en contra",
+  "fuente": "REF-035, REF-099, REF-100, REF-104"
+ },
+ {
+  "archivo": "21-fc-carcinoma",
+  "titulo": "Tumoral: carcinoma adrenocortical",
+  "descripcion": "Diapositiva tipo «a favor / en contra»: A EXCLUIR.",
+  "grupo": "A favor / en contra",
+  "fuente": "REF-100, REF-102, REF-103, REF-110"
+ },
+ {
+  "archivo": "22-fc-ectopico",
+  "titulo": "Tumoral: Cushing ectópico (ACTH)",
+  "descripcion": "Diapositiva tipo «a favor / en contra»: DESCARTADA.",
+  "grupo": "A favor / en contra",
+  "fuente": "REF-004, REF-017, REF-124"
+ },
+ {
+  "archivo": "23-fc-hiperaldosteronismo",
+  "titulo": "Endocrino: hiperaldosteronismo primario",
+  "descripcion": "Diapositiva tipo «a favor / en contra»: DESCARTADA.",
+  "grupo": "A favor / en contra",
+  "fuente": "REF-041, REF-048"
+ },
+ {
+  "archivo": "24-fc-farmacologica",
+  "titulo": "Farmacológica: hipopotasemia por fármacos",
+  "descripcion": "Diapositiva tipo «a favor / en contra»: DESCARTADA.",
+  "grupo": "A favor / en contra",
+  "fuente": "REF-039, REF-040, REF-048"
+ },
+ {
+  "archivo": "25-hipotesis-rivales",
+  "titulo": "Hipótesis rivales",
+  "descripcion": "Las cuatro alternativas que la defensa debe nombrar antes que el tribunal.",
+  "grupo": "Diferencial",
+  "fuente": "REF-114, REF-115"
+ },
+ {
+  "archivo": "26-tep-multifactorial",
+  "titulo": "El TEP es multifactorial",
+  "descripcion": "Desencadenantes y consecuencias del TEP.",
+  "grupo": "Fisiopatología",
+  "fuente": "REF-073, REF-074, REF-079, REF-081"
+ },
+ {
+  "archivo": "27-debate-final",
+  "titulo": "El debate final",
+  "descripcion": "Tarjetas de doble marco con los finalistas.",
+  "grupo": "Diferencial",
+  "fuente": ""
+ },
+ {
+  "archivo": "28-mi-apuesta",
+  "titulo": "Mi apuesta",
+  "descripcion": "Diapositiva de cierre del razonamiento, en el estilo del caso 1.",
+  "grupo": "Conclusión",
+  "fuente": ""
+ },
+ {
+  "archivo": "29-manejo",
+  "titulo": "¿Y qué haría?",
+  "descripcion": "Resumen del manejo según el resultado.",
+  "grupo": "Conclusión",
+  "fuente": "REF-012, REF-138, REF-140"
+ },
+ {
+  "archivo": "30-lo-que-no-sabemos",
+  "titulo": "Lo que no sabemos",
+  "descripcion": "Datos pendientes y la prueba que los resuelve.",
+  "grupo": "Conclusión",
+  "fuente": ""
+ },
+ {
+  "archivo": "31-transicion",
+  "titulo": "Transición",
+  "descripcion": "Diapositiva de transición con hueco para foto o meme, como en el caso 1.",
+  "grupo": "Plantilla",
+  "fuente": ""
+ },
+ {
+  "archivo": "32-signos-cushing",
+  "titulo": "Signos de Cushing en el caso",
+  "descripcion": "Qué rasgos del síndrome constan y cuáles no.",
+  "grupo": "Fisiopatología",
+  "fuente": "REF-001, REF-011, REF-012, REF-159"
+ },
+ {
+  "archivo": "33-proporcion-carcinoma",
+  "titulo": "Carcinoma entre los Cushing suprarrenales",
+  "descripcion": "Con el Cushing confirmado, cuánto pesa el carcinoma según la serie.",
+  "grupo": "Adenoma vs carcinoma",
+  "fuente": "REF-104, REF-110, REF-169, REF-170"
+ },
+ {
+  "archivo": "34-gravedad",
+  "titulo": "¿Es un Cushing grave?",
+  "descripcion": "Criterios bioquímicos y clínicos de gravedad frente al paciente.",
+  "grupo": "Fisiopatología",
+  "fuente": "REF-161, REF-162"
+ }
+]

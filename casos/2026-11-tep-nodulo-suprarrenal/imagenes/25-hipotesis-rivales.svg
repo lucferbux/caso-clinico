@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="405pt" viewBox="0 0 720 405" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-30T10:10:17.457199</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 405 
+L 720 405 
+L 720 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 32.4 192.6 
+L 334.8 192.6 
+Q 345.6 192.6 345.6 181.8 
+L 345.6 48.6 
+Q 345.6 37.8 334.8 37.8 
+L 32.4 37.8 
+Q 21.6 37.8 21.6 48.6 
+L 21.6 181.8 
+Q 21.6 192.6 32.4 192.6 
+z
+" clip-path="url(#pb40313590a)" style="fill: #969fa7"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 378 192.6 
+L 680.4 192.6 
+Q 691.2 192.6 691.2 181.8 
+L 691.2 48.6 
+Q 691.2 37.8 680.4 37.8 
+L 378 37.8 
+Q 367.2 37.8 367.2 48.6 
+L 367.2 181.8 
+Q 367.2 192.6 378 192.6 
+z
+" clip-path="url(#pb40313590a)" style="fill: #66b1ce"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 32.4 369 
+L 334.8 369 
+Q 345.6 369 345.6 358.2 
+L 345.6 225 
+Q 345.6 214.2 334.8 214.2 
+L 32.4 214.2 
+Q 21.6 214.2 21.6 225 
+L 21.6 358.2 
+Q 21.6 369 32.4 369 
+z
+" clip-path="url(#pb40313590a)" style="fill: #903163"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 378 369 
+L 680.4 369 
+Q 691.2 369 691.2 358.2 
+L 691.2 225 
+Q 691.2 214.2 680.4 214.2 
+L 378 214.2 
+Q 367.2 214.2 367.2 225 
+L 367.2 358.2 
+Q 367.2 369 378 369 
+z
+" clip-path="url(#pb40313590a)" style="fill: #b2324b"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #ffffff; font: 700 17px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: start" x="39.6" y="70.2" transform="rotate(-0 39.6 70.2)">A · Hickam</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #ffffff; font: 12.5px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(39.6 106.037695)">incidentaloma + estrés del TEP</text>
+    <text style="fill: #ffffff; font: 12.5px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(39.6 119.986523)">+ demencia neurodegenerativa</text>
+    <text style="fill: #ffffff; font: 12.5px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(39.6 133.935352)">+ hipoK de otra causa</text>
+    <text style="fill: #ffffff; font: 12.5px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(39.6 148.026367)">→ cae (queda Hickam parcial)</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #ffffff; font: 700 17px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: start" x="385.2" y="70.2" transform="rotate(-0 385.2 70.2)">B · MACS</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #ffffff; font: 12.5px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(385.2 113.149609)">secreción leve que contribuye</text>
+    <text style="fill: #ffffff; font: 12.5px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(385.2 127.098437)">pero no explica la hipoK</text>
+    <text style="fill: #ffffff; font: 12.5px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(385.2 141.047266)">→ debilitada</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #ffffff; font: 700 17px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: start" x="39.6" y="246.6" transform="rotate(-0 39.6 246.6)">C · Exógeno</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #ffffff; font: 12.5px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(39.6 289.412109)">corticoide no declarado o</text>
+    <text style="fill: #ffffff; font: 12.5px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(39.6 303.503125)">artefacto del inmunoensayo</text>
+    <text style="fill: #ffffff; font: 12.5px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(39.6 317.451953)">→ viva: excluir por escrito</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #ffffff; font: 700 17px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: start" x="385.2" y="246.6" transform="rotate(-0 385.2 246.6)">D · Próstata</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #ffffff; font: 12.5px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(385.2 289.478516)">PSA 0,38 tras prostatectomía</text>
+    <text style="fill: #ffffff; font: 12.5px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(385.2 303.427344)">→ problema paralelo,</text>
+    <text style="fill: #ffffff; font: 12.5px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(385.2 317.518359)">no causa del Cushing</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #969fa7; font: 8px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: end" x="709.2" y="394.5275" transform="rotate(-0 709.2 394.5275)">revision-adversarial.md · REF-114, REF-115</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pb40313590a">
+   <rect x="0" y="0" width="720" height="405"/>
+  </clipPath>
+ </defs>
+</svg>

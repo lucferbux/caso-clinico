@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="405pt" viewBox="0 0 720 405" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-30T10:10:17.113297</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 405 
+L 720 405 
+L 720 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 267.84 77.4 
+L 452.16 77.4 
+Q 460.8 77.4 460.8 68.76 
+L 460.8 32.04 
+Q 460.8 23.4 452.16 23.4 
+L 267.84 23.4 
+Q 259.2 23.4 259.2 32.04 
+L 259.2 68.76 
+Q 259.2 77.4 267.84 77.4 
+z
+" clip-path="url(#pdce9f65c4d)" style="fill: #4d1434"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 358.091016 77.996558 
+Q 244.799065 113.400292 133.214539 148.270457 
+" clip-path="url(#pdce9f65c4d)" style="fill: none; stroke: #969fa7; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 139.394797 149.272661 
+L 133.214539 148.270457 
+L 137.724457 143.927573 
+z
+" clip-path="url(#pdce9f65c4d)" style="fill: #969fa7; stroke: #969fa7; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 30.24 217.8 
+L 228.96 217.8 
+Q 237.6 217.8 237.6 209.16 
+L 237.6 161.64 
+Q 237.6 153 228.96 153 
+L 30.24 153 
+Q 21.6 153 21.6 161.64 
+L 21.6 209.16 
+Q 21.6 217.8 30.24 217.8 
+z
+" clip-path="url(#pdce9f65c4d)" style="fill: #969fa7"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 360.199072 79.390723 
+Q 363.600188 113.401883 366.823307 145.633066 
+" clip-path="url(#pdce9f65c4d)" style="fill: none; stroke: #969fa7; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 369.05219 139.782247 
+L 366.823307 145.633066 
+L 363.479982 140.339468 
+z
+" clip-path="url(#pdce9f65c4d)" style="fill: #969fa7; stroke: #969fa7; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 267.84 217.8 
+L 466.56 217.8 
+Q 475.2 217.8 475.2 209.16 
+L 475.2 161.64 
+Q 475.2 153 466.56 153 
+L 267.84 153 
+Q 259.2 153 259.2 161.64 
+L 259.2 209.16 
+Q 259.2 217.8 267.84 217.8 
+z
+" clip-path="url(#pdce9f65c4d)" style="fill: #66b1ce"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 361.916235 77.963599 
+Q 482.400088 113.400026 601.167775 148.331698 
+" clip-path="url(#pdce9f65c4d)" style="fill: none; stroke: #969fa7; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 596.585394 144.065344 
+L 601.167775 148.331698 
+L 595.005262 149.43779 
+z
+" clip-path="url(#pdce9f65c4d)" style="fill: #969fa7; stroke: #969fa7; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 505.44 217.8 
+L 704.16 217.8 
+Q 712.8 217.8 712.8 209.16 
+L 712.8 161.64 
+Q 712.8 153 704.16 153 
+L 505.44 153 
+Q 496.8 153 496.8 161.64 
+L 496.8 209.16 
+Q 496.8 217.8 505.44 217.8 
+z
+" clip-path="url(#pdce9f65c4d)" style="fill: #903163"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 581.509204 218.870837 
+Q 529.199742 252.000163 478.401538 284.172359 
+" clip-path="url(#pdce9f65c4d)" style="fill: none; stroke: #969fa7; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 484.630671 283.541561 
+L 478.401538 284.172359 
+L 481.634379 278.810574 
+z
+" clip-path="url(#pdce9f65c4d)" style="fill: #969fa7; stroke: #969fa7; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 584.129443 219.565942 
+Q 601.199155 251.998394 617.435714 282.847856 
+" clip-path="url(#pdce9f65c4d)" style="fill: none; stroke: #969fa7; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 617.305305 276.588224 
+L 617.435714 282.847856 
+L 612.349763 279.196404 
+z
+" clip-path="url(#pdce9f65c4d)" style="fill: #969fa7; stroke: #969fa7; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 368.64 365.4 
+L 538.56 365.4 
+Q 547.2 365.4 547.2 356.76 
+L 547.2 298.44 
+Q 547.2 289.8 538.56 289.8 
+L 368.64 289.8 
+Q 360 289.8 360 298.44 
+L 360 356.76 
+Q 360 365.4 368.64 365.4 
+z
+" clip-path="url(#pdce9f65c4d)" style="fill: #40619d"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 563.04 365.4 
+L 689.76 365.4 
+Q 698.4 365.4 698.4 356.76 
+L 698.4 298.44 
+Q 698.4 289.8 689.76 289.8 
+L 563.04 289.8 
+Q 554.4 289.8 554.4 298.44 
+L 554.4 356.76 
+Q 554.4 365.4 563.04 365.4 
+z
+" clip-path="url(#pdce9f65c4d)" style="fill: #b2324b"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #ffffff; font: 700 14px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: middle" x="360" y="53.633125" transform="rotate(-0 360 53.633125)">DST 1 mg (estable)</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #969fa7; font: 700 12px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: middle" x="129.6" y="137.16" transform="rotate(-0 129.6 137.16)">≤ 1,8 µg/dL</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #ffffff; font: 12.5px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(73.813867 181.402441)">Sin exceso de cortisol</text>
+    <text style="fill: #ffffff; font: 12.5px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(81.962305 195.061621)">→ rival A (Hickam)</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #66b1ce; font: 700 12px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: middle" x="406.8" y="137.16" transform="rotate(-0 406.8 137.16)">1,9 – 5 µg/dL</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #ffffff; font: 12.5px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(327.061328 181.470801)">MACS → rival B</text>
+    <text style="fill: #ffffff; font: 12.5px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(296.404102 194.993262)">la hipoK necesita otra causa</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #903163; font: 700 12px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: middle" x="604.8" y="137.16" transform="rotate(-0 604.8 137.16)">&gt; 5 µg/dL</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #ffffff; font: 12.5px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(558.902539 181.470801)">Hipercortisolismo</text>
+    <text style="fill: #ffffff; font: 12.5px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(546.887891 194.993262)">autónomo → síndrome</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #ffffff; font: 10.5px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(407.263008 318.67582)">≤10 HU, homogéneo,</text>
+    <text style="fill: #ffffff; font: 10.5px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(406.814297 330.034688)">precursores normales</text>
+    <text style="fill: #ffffff; font: 10.5px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(429.157148 341.393555)">→ adenoma</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #ffffff; font: 10px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(579.842188 319.025)">&gt;10 HU o precursores</text>
+    <text style="fill: #ffffff; font: 10px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(588.547656 329.842969)">altos → carcinoma:</text>
+    <text style="fill: #ffffff; font: 10px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(589.0375 340.79375)">comité, sin biopsia</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #3d3d3d; font: 13px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(186.109609 312.180062)">TC sin contraste</text>
+    <text style="fill: #3d3d3d; font: 13px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(192.913281 325.8)">+ precursores</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #969fa7; font: 8px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: end" x="709.2" y="394.5275" transform="rotate(-0 709.2 394.5275)">Umbrales: REF-020, REF-031</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pdce9f65c4d">
+   <rect x="0" y="0" width="720" height="405"/>
+  </clipPath>
+ </defs>
+</svg>

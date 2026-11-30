@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="405pt" viewBox="0 0 720 405" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-30T10:10:17.002941</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 405 
+L 720 405 
+L 720 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <text style="fill: #3d3d3d; font: 18px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(388.8 140.448937)">de los carcinomas localizados</text>
+    <text style="fill: #3d3d3d; font: 18px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(388.8 159.307313)">mide menos de 4 cm</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #4d1434; font: 700 18px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: start" x="388.8" y="253.8" transform="rotate(-0 388.8 253.8)">Nuestro nódulo: 3,3 cm</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #969fa7; font: 14px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(388.8 289.532375)">El tamaño es el principal argumento</text>
+    <text style="fill: #969fa7; font: 14px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(388.8 304.2)">a favor del adenoma</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #969fa7; font: 8px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: end" x="709.2" y="394.5275" transform="rotate(-0 709.2 394.5275)">REF-102</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_2">
+    <path d="M 230.230204 68.871622 
+C 224.970356 67.521125 219.630807 66.502545 214.243172 65.821932 
+C 208.855537 65.141319 203.43045 64.8 197.999994 64.8 
+L 197.999996 106.272 
+C 201.692706 106.272 205.381765 106.504097 209.045357 106.966914 
+C 212.708949 107.429731 216.339842 108.122365 219.916539 109.040703 
+z
+" style="fill: #b2324b"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 198.000002 64.8 
+C 181.665917 64.8 165.478088 67.887997 150.29104 73.900975 
+C 135.103992 79.913953 121.189718 88.744221 109.282685 99.925675 
+C 97.375652 111.107128 87.689132 124.43948 80.734413 139.219001 
+C 73.779694 153.998522 69.68136 169.960512 68.655736 186.262365 
+C 67.630119 202.564218 69.695566 218.91397 74.74308 234.448607 
+C 79.790594 249.983247 87.729749 264.424519 98.141485 277.010149 
+C 108.55322 289.59578 121.251068 300.100344 135.564735 307.96935 
+C 149.878402 315.838356 165.551531 320.930867 181.756817 322.978068 
+C 197.962102 325.025277 214.409285 323.990499 230.230204 319.928378 
+C 246.051125 315.866258 260.962426 308.849533 274.176975 299.248596 
+C 287.391525 289.647659 298.672682 277.634449 307.424915 263.843123 
+C 316.177147 250.051796 322.24372 234.729391 325.304425 218.684628 
+C 328.365122 202.639866 328.365122 186.160134 325.304425 170.115372 
+C 322.24372 154.070609 316.177124 138.748146 307.424884 124.956823 
+C 298.672644 111.165504 287.391525 99.152341 274.176975 89.551404 
+C 260.962426 79.950467 246.051125 72.933742 230.230204 68.871622 
+L 219.916539 109.040703 
+C 230.674765 111.802944 240.81445 116.574318 249.800343 123.102955 
+C 258.786237 129.631592 266.457398 137.800543 272.408921 147.17864 
+C 278.360444 156.556739 282.485729 166.976014 284.567009 177.886453 
+C 286.648283 188.796891 286.648283 200.003109 284.567009 210.913547 
+C 282.485729 221.823986 278.36046 232.243221 272.408942 241.621323 
+C 266.457424 250.999425 258.786237 259.168408 249.800343 265.697045 
+C 240.81445 272.225682 230.674765 276.997056 219.916539 279.759297 
+C 209.158314 282.521539 197.97423 283.225188 186.954635 281.833086 
+C 175.935041 280.44099 165.277314 276.978082 155.54402 271.627158 
+C 145.810726 266.276234 137.17619 259.13313 130.096209 250.574902 
+C 123.016229 242.016673 117.617604 232.196608 114.185294 221.633053 
+C 110.752985 211.0695 109.348481 199.951668 110.0459 188.866408 
+C 110.743325 177.781148 113.530192 166.926995 118.259401 156.876921 
+C 122.98861 146.826847 129.575443 137.760847 137.672226 130.157459 
+C 145.769008 122.55407 155.230714 116.549488 165.557907 112.460663 
+C 175.8851 108.371838 186.892824 106.272 198.000001 106.272 
+z
+" style="fill: #ebebeb"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="text_5">
+    <text style="fill: #b2324b; font: 700 34px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: middle" x="198" y="202.103125" transform="rotate(-0 198 202.103125)">~4 %</text>
+   </g>
+  </g>
+ </g>
+</svg>

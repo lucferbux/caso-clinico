@@ -602,7 +602,7 @@
 - **URL:** https://europepmc.org/article/MED/28480275
 - **Tipo de evidencia:** serie / revisión breve (brief report)
 - **Recuperado:** 2026-11-26 vía Europe PMC (endpoint: search, query: "TITLE:(Pneumocystis) AND (hypercortisolism OR "Cushing's syndrome") AND (endogenous)")
-- **Hallazgo citado:** "In patients with Cushing's syndrome, development of Pneumocystis pneumonia (PCP) is associated with extreme cortisol production levels. In this setting, immune reconstitution after abrogation of cortisol excess appears to induce development of symptomatic PCP. The high mortality rate warrants timely initiation of chemoprophylaxis or even preemptive treatment of PCP."
+- **Hallazgo citado:** "In patients with Cushing's syndrome, development of Pneumocystis pneumonia (PCP) is associated with extreme cortisol production levels. In this setting, immune reconstitution after abrogation of cortisol excess appears to induce development of symptomatic PCP. The high mortality rate warrants timely initiation of chemoprophylaxis or even preemptive treatment of PCP." · "we recommend PCP chemoprophylaxis for all patients diagnosed with Cushing's syndrome, especially those with high 24-h UFCs" · "a patient with Cushing's syndrome should preferably start PCP chemoprophylaxis before initiation of cortisol-lowering therapy" · "The duration of prophylaxis should be extended to the time that the effects of hypercortisolism on the immune system have waned" · "the number of patients needed to be treated with chemoprophylaxis to prevent 1 PCP case is probably <50" · "4 of 53 patients (7.5%) had a 24-h UFC above 10000 nmol (>67 times upper limit of normal [ULN]), all of whom developed PCP". _(texto completo PMC5414011, ronda 4)_
 - **Usado en:** [[11-infeccion-granulomatosa-inmunosupresion]]
 
 ### [REF-068] White blood cell count: a valuable tool for suspecting Cushing's syndrome.
@@ -674,7 +674,7 @@
 - **URL:** https://europepmc.org/article/MED/42871704
 - **Tipo de evidencia:** revisión narrativa con algoritmo de profilaxis
 - **Recuperado:** 2026-11-26 vía Europe PMC (endpoint: search, query: "Cushing syndrome venous thromboembolism risk systematic review")
-- **Hallazgo citado:** "Patients with CS have a 10-20-fold higher risk of VTE compared with the general population. The peri-operative period, especially after TSS or adrenalectomy, represents the highest-risk phase, although increased thrombotic risk may persist for 3-6 months after biochemical remission. Key mechanisms include elevated factor VIII, von Willebrand factor, plasminogen activator inhibitor-1, increased thrombin generation, and endothelial dysfunction." · "The use of direct oral anticoagulants (DOACs) as prophylactic agents in CS is under investigation; data remain limited, and LMWH remains preferred in the peri-operative period" · "DOACs — particularly apixaban, rivaroxaban, and edoxaban — are increasingly used in stable outpatients after remission or in long-term follow-up" · "Evidence is insufficient to support DOACs as routine thromboprophylaxis in CS; LMWH remains preferred." _(ronda 3, verificado en texto completo PMC13659295 vía Europe PMC fullTextXML)_
+- **Hallazgo citado:** "Patients with CS have a 10-20-fold higher risk of VTE compared with the general population. The peri-operative period, especially after TSS or adrenalectomy, represents the highest-risk phase, although increased thrombotic risk may persist for 3-6 months after biochemical remission. Key mechanisms include elevated factor VIII, von Willebrand factor, plasminogen activator inhibitor-1, increased thrombin generation, and endothelial dysfunction." · "The use of direct oral anticoagulants (DOACs) as prophylactic agents in CS is under investigation; data remain limited, and LMWH remains preferred in the peri-operative period" · "DOACs — particularly apixaban, rivaroxaban, and edoxaban — are increasingly used in stable outpatients after remission or in long-term follow-up" · "Evidence is insufficient to support DOACs as routine thromboprophylaxis in CS; LMWH remains preferred." _(ronda 3, verificado en texto completo PMC13659295 vía Europe PMC fullTextXML)_ · "The Delphi consensus 2025 recommends a minimum of 3 months of anticoagulation, with extension to 6 months or longer if laboratory markers of hypercoagulability (e.g., FVIII, vWF, PAI-1) remain elevated or if remission has not been achieved" · "After biochemical remission and normalization of coagulation parameters, most patients can discontinue anticoagulation after 3–6 months, provided there is no recurrence of hypercortisolism or other risk factors" · "Data in pediatric, elderly, and ectopic ACTH subgroups are extremely limited". _(texto completo PMC13659295, ronda 4)_
 - **Usado en:** [[09-tromboembolismo-hipercoagulabilidad]]
 
 ### [REF-076] Incidence of venous thromboembolism in patients with Cushing's syndrome: a multicenter cohort study.
@@ -800,7 +800,7 @@
 - **URL:** https://europepmc.org/article/MED/34687601
 - **Tipo de evidencia:** guía (consenso de expertos)
 - **Recuperado:** 2026-11-26 vía NCBI BioC (texto completo PMC8743006), tras localizarla en Europe PMC (query: "EXT_ID:34687601 AND SRC:MED")
-- **Hallazgo citado:** "a serum cortisol < 1.8 μg/dL (50 nmol/L) at 0800 h in the morning after 1 mg dexamethasone given between 2300 h and midnight is considered a normal response." · "Cortisol values <1.8 μg/dL excludes dysregulated cortisol production from an adrenal incidentaloma; in this setting, values over 5 μg/dL generally identify patients with dysregulated cortisol secretion from an incidentaloma with overt CS." · "False positive results may be seen with rapid absorption/malabsorption of dexamethasone ... concomitant treatment with CYP3A4 inducers (e.g., phenobarbital, carbamazepine, St. John's wort)" · "Measuring dexamethasone concomitantly with cortisol, using laboratory-specific ranges of expected values, can reduce the risk for false-positive results." · "If CS due to adrenal tumor is suspected: • Start with DST • LNSC has lower specificity in these patients" · "this test should not be performed in patients with disruption of the normal day/night cycle" (LNSC) · "At least two or three 24-hour urine collections are advised to measure UFC" · "Sex, body mass index (BMI), age, very high or low urinary volume, and sodium intake can all influence UFC levels" · "DST, LNSC, and UFC may all show positive (abnormal) results in these patients with non-neoplastic clinical hypercortisolism, or so-called pseudo-CS." · Tabla: 1-mg DST sensibilidad 98 % / especificidad 81 %; UFC 91 / 81,5 %; LNSC 97 / 97,5 %. · "False negative results are less common, typically resulting from inhibition of dexamethasone metabolism by concomitant medications, such as fluoxetine, cimetidine, or diltiazem, leading to a higher biologically available dose." · "However, although calculating the mean of several collections aids in correct interpretation, random variability can be as high as 50%." · "As urine volume and glomerular filtration rate strongly predict UFC, other screening tests such as LNSC may be preferred for patients with renal impairment (CrCl <60mL/min) or significant polyuria (>5 L/24 h)." · "Psychiatric disorders, alcohol use disorder, polycystic ovary syndrome, and obesity may activate the hypothalamic-pituitary-adrenal (HPA) axis." _(ronda 3, verificado en texto completo PMC8743006 vía NCBI BioC)_
+- **Hallazgo citado:** "a serum cortisol < 1.8 μg/dL (50 nmol/L) at 0800 h in the morning after 1 mg dexamethasone given between 2300 h and midnight is considered a normal response." · "Cortisol values <1.8 μg/dL excludes dysregulated cortisol production from an adrenal incidentaloma; in this setting, values over 5 μg/dL generally identify patients with dysregulated cortisol secretion from an incidentaloma with overt CS." · "False positive results may be seen with rapid absorption/malabsorption of dexamethasone ... concomitant treatment with CYP3A4 inducers (e.g., phenobarbital, carbamazepine, St. John's wort)" · "Measuring dexamethasone concomitantly with cortisol, using laboratory-specific ranges of expected values, can reduce the risk for false-positive results." · "If CS due to adrenal tumor is suspected: • Start with DST • LNSC has lower specificity in these patients" · "this test should not be performed in patients with disruption of the normal day/night cycle" (LNSC) · "At least two or three 24-hour urine collections are advised to measure UFC" · "Sex, body mass index (BMI), age, very high or low urinary volume, and sodium intake can all influence UFC levels" · "DST, LNSC, and UFC may all show positive (abnormal) results in these patients with non-neoplastic clinical hypercortisolism, or so-called pseudo-CS." · Tabla: 1-mg DST sensibilidad 98 % / especificidad 81 %; UFC 91 / 81,5 %; LNSC 97 / 97,5 %. · "False negative results are less common, typically resulting from inhibition of dexamethasone metabolism by concomitant medications, such as fluoxetine, cimetidine, or diltiazem, leading to a higher biologically available dose." · "However, although calculating the mean of several collections aids in correct interpretation, random variability can be as high as 50%." · "As urine volume and glomerular filtration rate strongly predict UFC, other screening tests such as LNSC may be preferred for patients with renal impairment (CrCl <60mL/min) or significant polyuria (>5 L/24 h)." · "Psychiatric disorders, alcohol use disorder, polycystic ovary syndrome, and obesity may activate the hypothalamic-pituitary-adrenal (HPA) axis." _(ronda 3, verificado en texto completo PMC8743006 vía NCBI BioC)_ · "Proximal myopathy, with impaired stair climbing and straightening up, are characteristic of CS myopathy" · "very high UFC and/or profound hypokalemia" · "severe CD who have potentially life-threatening metabolic, psychiatric, infectious, or cardiovascular/thromboembolic complications" _(texto completo PMC8743006, ronda 4)_
 - **Usado en:** prueba-diagnostica.md
 
 ### [REF-090] Low DHEAS: A Sensitive and Specific Test for the Detection of Subclinical Hypercortisolism in Adrenal Incidentalomas.
@@ -1249,7 +1249,7 @@
 - **URL:** https://europepmc.org/article/MED/41489578
 - **Tipo de evidencia:** revisión con recomendaciones prácticas
 - **Recuperado:** 2026-11-26 vía Europe PMC (endpoint: search + fullTextXML, query: "adrenal insufficiency after unilateral adrenalectomy cortisol-producing adenoma glucocorticoid replacement recovery duration")
-- **Hallazgo citado:** "In adrenal CS, 100% of the cases caused by unilateral benign adrenal adenoma are cured by complete unilateral adrenalectomy" · (metirapona) "hypokalemia in 7% to 14%" · "Metyrapone may be used in specific categories of patients, including children and the elderly." · (tabla 2) "Metyrapone Drug-drug interactions are rare" · (cetoconazol) "The most common adverse events (AEs) include hepatotoxicity, gastrointestinal disturbances, AI, QT-interval prolongation, and skin rash." · (osilodrostat) "Osilodrostat-induced elevation in cortisol and aldosterone precursors can lead to hypokalemia, edema, and hypertension in some patients. The prolongation of the corrected QT interval has been observed in 4% of patients." · (mifepristona) "It is also an inhibitor of CYP3A4 and CYP2C8/9." · "Hypokalemia can be anticipated and prevented through close monitoring and judicious use of potassium supplements and spironolactone." · (mitotano) "central nervous system symptoms like lethargy, somnolence, vertigo, ataxia, confusion, depression, dizziness, and decreased memory" · "As an add-on treatment, spironolactone may be especially useful for patients with CS when there are associated hypokalemia" · "the therapy should be patient-centered and not glycemia-centered" · "As a general recommendation, all patients with CS should be treated with adequate vitamin D and calcium supplementation." · "vaccination against pneumococcus and influenza, strict hygiene measures, and, in some cases, antimicrobial prophylaxis are recommended. Systematic prophylaxis against Pneumocystis jirovecii , a fungal pathogen causing pneumonia, with trimethoprim-sulfamethoxazole (800/160 mg) 3 times per week or 400/80 mg daily should be considered for patients with severe CS" · "the block-and-replace strategy uses higher drug doses to fully suppress endogenous cortisol production, followed by glucocorticoid supplementation" · (levoketoconazol) "its 2-fold inhibition of CYP3A4 may lead to interactions with substrates such as felodipine, atorvastatin, and testosterone" · "QT-interval prolongation was described in 5% of the SONICS participants" · (tabla 2) "Osilodrostat CYP3A4 and CYP2B6 inducers CYP3A4 inhibitors" · (mifepristona) "warfarin dose reduction (due to drug-drug interaction)" · "Elevated cortisol concentrations that can occur due to mifepristone's mechanism of action can saturate the binding capacity of 11β-hydroxysteroid dehydrogenase type 2, leading to increased availability of cortisol to stimulate the mineralocorticoid receptor." · (metirapona) "AEs are mainly mediated by the ACTH-driven accumulation of mineralocorticoid precursors (11-deoxycorticosterone) and androgen intermediates" · "Mitotane suppresses hypercortisolism in 80% of cases, but with a slow onset of action" · "the lack of reliability of the immunoassay measurement of cortisol because of the cross-reactivity between cortisol and 11-deoxycortisol" · "Angiotensin-converting enzyme inhibitors or angiotensin receptor blockers are considered the first-line treatment." · "Steroidogenesis inhibitors can be administered using either a titration or a block-and-replace approach." · (tabla de comorbilidades) "Dipeptidyl peptidase-4 inhibitor or a glucagon-like peptide-1 receptor agonist and insulin are especially useful for pasireotide-induced hyperglycemia" _(ronda 3, verificado en texto completo PMC13167195 vía NCBI BioC)_
+- **Hallazgo citado:** "In adrenal CS, 100% of the cases caused by unilateral benign adrenal adenoma are cured by complete unilateral adrenalectomy" · (metirapona) "hypokalemia in 7% to 14%" · "Metyrapone may be used in specific categories of patients, including children and the elderly." · (tabla 2) "Metyrapone Drug-drug interactions are rare" · (cetoconazol) "The most common adverse events (AEs) include hepatotoxicity, gastrointestinal disturbances, AI, QT-interval prolongation, and skin rash." · (osilodrostat) "Osilodrostat-induced elevation in cortisol and aldosterone precursors can lead to hypokalemia, edema, and hypertension in some patients. The prolongation of the corrected QT interval has been observed in 4% of patients." · (mifepristona) "It is also an inhibitor of CYP3A4 and CYP2C8/9." · "Hypokalemia can be anticipated and prevented through close monitoring and judicious use of potassium supplements and spironolactone." · (mitotano) "central nervous system symptoms like lethargy, somnolence, vertigo, ataxia, confusion, depression, dizziness, and decreased memory" · "As an add-on treatment, spironolactone may be especially useful for patients with CS when there are associated hypokalemia" · "the therapy should be patient-centered and not glycemia-centered" · "As a general recommendation, all patients with CS should be treated with adequate vitamin D and calcium supplementation." · "vaccination against pneumococcus and influenza, strict hygiene measures, and, in some cases, antimicrobial prophylaxis are recommended. Systematic prophylaxis against Pneumocystis jirovecii , a fungal pathogen causing pneumonia, with trimethoprim-sulfamethoxazole (800/160 mg) 3 times per week or 400/80 mg daily should be considered for patients with severe CS" · "the block-and-replace strategy uses higher drug doses to fully suppress endogenous cortisol production, followed by glucocorticoid supplementation" · (levoketoconazol) "its 2-fold inhibition of CYP3A4 may lead to interactions with substrates such as felodipine, atorvastatin, and testosterone" · "QT-interval prolongation was described in 5% of the SONICS participants" · (tabla 2) "Osilodrostat CYP3A4 and CYP2B6 inducers CYP3A4 inhibitors" · (mifepristona) "warfarin dose reduction (due to drug-drug interaction)" · "Elevated cortisol concentrations that can occur due to mifepristone's mechanism of action can saturate the binding capacity of 11β-hydroxysteroid dehydrogenase type 2, leading to increased availability of cortisol to stimulate the mineralocorticoid receptor." · (metirapona) "AEs are mainly mediated by the ACTH-driven accumulation of mineralocorticoid precursors (11-deoxycorticosterone) and androgen intermediates" · "Mitotane suppresses hypercortisolism in 80% of cases, but with a slow onset of action" · "the lack of reliability of the immunoassay measurement of cortisol because of the cross-reactivity between cortisol and 11-deoxycortisol" · "Angiotensin-converting enzyme inhibitors or angiotensin receptor blockers are considered the first-line treatment." · "Steroidogenesis inhibitors can be administered using either a titration or a block-and-replace approach." · (tabla de comorbilidades) "Dipeptidyl peptidase-4 inhibitor or a glucagon-like peptide-1 receptor agonist and insulin are especially useful for pasireotide-induced hyperglycemia" _(ronda 3, verificado en texto completo PMC13167195 vía NCBI BioC)_ · "including those who are not candidates for curative surgery" · "It may also be used in the presurgical period when hypercortisolism is severe" · "Therefore, vaccination against SARS-CoV-2 should also be considered for patients with CS". _(resumen y texto completo PMC13167195, ronda 4)_
 - **Usado en:** manejo.md
 
 ### [REF-139] Treatment of Cushing's Syndrome: An Endocrine Society Clinical Practice Guideline.
@@ -1267,7 +1267,7 @@
 - **URL:** https://europepmc.org/article/MED/40966724
 - **Tipo de evidencia:** estudio prospectivo de un solo brazo (n = 50)
 - **Recuperado:** 2026-11-26 vía Europe PMC (endpoint: search, query: "TITLE:metyrapone AND PROMPT Cushing")
-- **Hallazgo citado:** "The primary endpoint was met in 46.9% of participants (95% CI 32.5%-61.7%)" · "The responder rates were 80.9%, 77.5%, and 71.4% at weeks 12, 24, and 36, respectively." · "most commonly nausea (38%), fatigue (26%), and headache (22%); 8 experienced severe AEs. Six participants developed reversible adrenal insufficiency during titration." · "Fifty adults with endogenous CS (either unsuitable for or uncontrolled after surgery)" _(ronda 3, verificado en abstract)_
+- **Hallazgo citado:** "The primary endpoint was met in 46.9% of participants (95% CI 32.5%-61.7%)" · "The responder rates were 80.9%, 77.5%, and 71.4% at weeks 12, 24, and 36, respectively." · "most commonly nausea (38%), fatigue (26%), and headache (22%); 8 experienced severe AEs. Six participants developed reversible adrenal insufficiency during titration." · "Fifty adults with endogenous CS (either unsuitable for or uncontrolled after surgery)" _(ronda 3, verificado en abstract)_ · "Pre-defined endpoints included normalization of mUFC at weeks 12 (primary), 24, and 36". _(resumen, NCBI efetch 40966724, ronda 4)_
 - **Usado en:** manejo.md
 
 ### [REF-141] Real-World Osilodrostat Effectiveness and Safety in Nonpituitary Cushing Syndrome.
@@ -1431,3 +1431,363 @@
 - **Recuperado:** 2026-11-26 vía Europe PMC (endpoint: search, query: "TITLE:\"Glucocorticoid use, other associated factors, and the risk of tuberculosis\"")
 - **Hallazgo citado:** "The adjusted odds ratio (OR) of tuberculosis for current use of a glucocorticoid compared with no use was 4.9 (95% confidence interval [95% CI] 2.9-8.3)." · "Low adiposity, diabetes, current smoking, and obstructive pulmonary disorders are also important independent risk factors for tuberculosis."
 - **Usado en:** manejo.md · (propuesto) [[11-infeccion-granulomatosa-inmunosupresion]]
+
+### [REF-159] Approach to the Patient: Diagnosis of Cushing Syndrome.
+- **IDs:** PMID: 36036941 · PMCID: PMC9681610 · DOI: 10.1210/clinem/dgac492
+- **Autores:** Savas M, Mehta S, Agrawal N, van Rossum EFC, Feelders RA · **Revista:** The Journal of Clinical Endocrinology and Metabolism · **Año:** 2022 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/36036941
+- **Tipo de evidencia:** revisión («Approach to the Patient»)
+- **Recuperado:** 2026-11-30 vía Europe PMC (endpoint: search, query: "\"facial plethora\" \"proximal myopathy\" \"easy bruising\" striae discriminat* Cushing review"; texto completo: fullTextXML PMC9681610)
+- **Hallazgo citado:** "Clinical features such as ecchymoses, proximal myopathy, wide reddish-purple striae, facial plethora, recurrent infections, and osteopenia have been found to be more characteristic of CS ( 41 , 42 ) and aid in the decision to perform screening tests." · "Patients who show Cushingoid-related features which are uncommon for age (such as hypertension, osteoporosis, or female balding)." · Tabla 2: "Facial plethora 70-90 Violaceous striae 44-50 ... Easy bruising 35-65 ... Neuropsychiatric (emotional lability/depression, psychosis/mania, cognitive dysfunction) 70-85 Muscle weakness/atrophy 60-82 Osteopenia/fractures 40-70" · Tabla 1: "Hypertension ... 70-85" · "Insulin resistance and impaired glucose tolerance ... 45-70" · "Prothrombotic state causes venous thromboembolisms ( 18 , 21 , 24 ) 20" · "Osteoporosis ... 50" · "Susceptibility of infection correlates with degree of hypercortisolism ( 16 , 17 , 27 ) 21-51" · "Initial workup should start with excluding local and systemic corticosteroid use."
+- **Usado en:** [[01-cushing-acth-independiente]]
+
+### [REF-160] Who and how to screen for endogenous hypercortisolism in type 2 diabetes mellitus or obesity.
+- **IDs:** PMID: 39352629 · PMCID: PMC12031983 · DOI: 10.1007/s40618-024-02455-7
+- **Autores:** Guarnotta V, Giordano C, Reimondo G · **Revista:** Journal of Endocrinological Investigation · **Año:** 2025 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/39352629
+- **Tipo de evidencia:** revisión
+- **Recuperado:** 2026-11-30 vía Europe PMC (endpoint: search, query: "\"facial plethora\" \"proximal myopathy\" \"easy bruising\" striae discriminat* Cushing review"; texto completo: fullTextXML PMC12031983)
+- **Hallazgo citado:** "Currently, based on the guidelines of 2008, the screening for CS is recommended in those patients who show unusual symptoms for their age including osteoporosis and arterial hypertension, in patients who show high discriminatory signs and symptoms including easy bruising, facial plethora, proximal myopathy, purple striae with width > 1 cm, in children with weight gain combined with low height percentile or in patients with adrenal tumour" · "Comorbidities, such as diabetes mellitus, obesity, arterial hypertension, dyslipidaemia are very frequent in patients with overt CS, but also in the general population and therefore poorly discriminating" · "MACS is defined as post-dexamethasone serum cortisol concentration above 50 nmol/L (> 1.8 µg/dL), without clinical signs of CS such as striae rubrae, bruising, lunaris face, muscle weakness, due to an adrenal tumour and therefore ACTH-independent"
+- **Usado en:** [[01-cushing-acth-independiente]]
+
+### [REF-161] Etomidate in Severe Cushing Syndrome: A Systematic Review.
+- **IDs:** PMID: 40109876 · PMCID: PMC11920866 · DOI: 10.1210/jendso/bvaf039
+- **Autores:** Muthukuda DT, Liyanaarachchi KD, Jayawickreme KP, Mahesh PKB, Ruwanga VGD, Kumar S, Subasinghe C, Newell-Price J · **Revista:** Journal of the Endocrine Society · **Año:** 2025 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/40109876
+- **Tipo de evidencia:** revisión sistemática
+- **Recuperado:** 2026-11-30 vía Europe PMC (endpoint: search, query: "\"severe Cushing\" (hypokalemia OR hypokalaemia) (definition OR defined) urinary free cortisol"; texto completo: fullTextXML PMC11920866)
+- **Hallazgo citado:** "Severe Cushing syndrome (SCS) is characterized by elevated serum cortisol levels (>41 µg/dL or 1100 nmol/L, when not due to physiological causes) or a 24-hour urinary free cortisol (UFC) level exceeding 5 times the upper limit of normal, often accompanied by severe hypokalemia (<3.0 mmol/L) and recent-onset complications such as sepsis, opportunistic infections, uncontrolled hypertension, heart failure, uncontrolled hyperglycemia, gastrointestinal hemorrhage, peritonitis with gut perforation, acute psychosis, progressive debilitating myopathy, and thromboembolism" · "SCS is generally considered very severe when UFC exceeds 10 times the upper limit of normal" · "SCS poses a challenging medical emergency with high mortality and morbidity rates due to severe hypercortisolism and its associated complications"
+- **Usado en:** [[01-cushing-acth-independiente]], [[04-exceso-mineralocorticoide-no-aldosteronico]]
+
+### [REF-162] Executive summary of the consensus document for the management of severe Cushing's syndrome: Consensus document of the Neuroendocrinology Focus Group of the Spanish Society of Endocrinology and Nutrition (SEEN).
+- **IDs:** PMID: 41419261 · PMCID: — · DOI: 10.1016/j.endien.2025.501654
+- **Autores:** Araujo-Castro M, García-Centeno R, Aller J, Marazuela M, Soto A, Gálvez MÁ, Cámara R, Valassi E, Bernabeu I, Villar-Taibo R, Hanzu FA · **Revista:** Endocrinología, Diabetes y Nutrición (English ed.) · **Año:** 2025 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/41419261
+- **Tipo de evidencia:** guía (consenso de sociedad)
+- **Recuperado:** 2026-11-30 vía NCBI E-utilities (esearch db=pubmed, query: "severe cushing's syndrome[ti] AND consensus[ti]"; efetch rettype=abstract)
+- **Hallazgo citado:** "Severe Cushing's syndrome (SCS) is usually defined as a CS with urinary free cortisol (UFC) levels above five times the upper limit of normal or associated with severe complications of hypercortisolism." · "Prompt treatment of comorbidities and thrombo- and infection prophylaxis are recommended." · "a rapid control of hypercortisolism is vital in SCS"
+- **Usado en:** [[01-cushing-acth-independiente]]
+
+### [REF-163] Acute and Life-threatening Complications in Cushing Syndrome: Prevalence, Predictors, and Mortality.
+- **IDs:** PMID: 33517433 · PMCID: — · DOI: 10.1210/clinem/dgab058
+- **Autores:** Schernthaner-Reiter MH, Siess C, Micko A, Zauner C, Wolfsberger S, Scheuba C, Riss P, Knosp E, Kautzky-Willer A, Luger A, Vila G · **Revista:** The Journal of Clinical Endocrinology and Metabolism · **Año:** 2021 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/33517433
+- **Tipo de evidencia:** cohorte retrospectiva (242 pacientes, centro terciario)
+- **Recuperado:** 2026-11-30 vía Europe PMC (endpoint: search, query: "TITLE:\"Cushing\" AND (TITLE:mortality OR TITLE:survival) AND (hypokalemia OR \"severe hypercortisolism\") AND (cohort OR registry)")
+- **Hallazgo citado:** "The prevalence of acute complications was 62% in patients with benign pituitary CS, 40% in patients with benign adrenal CS, and 100% in patients with ectopic CS." · "Complications observed in patients with benign CS included infections (25%), thromboembolic events (17%), hypokalemia (13%), hypertensive crises (9%), cardiac arrhythmias (5%), and acute coronary events (3%)." · "Among these patients, 23% had already been hospitalized for acute complications before CS was suspected" · "Glycated hemoglobin (HbA1c) and 24-hour urinary free cortisol positively correlated with the number of acute complications per patient." · "Mortality during the observation period was 2.8% and 59% in benign and malignant CS, respectively."
+- **Usado en:** [[01-cushing-acth-independiente]]
+
+### [REF-164] Efficacy and safety of osilodrostat in patients with ectopic Cushing´s syndrome. a real-world study in Spain.
+- **IDs:** PMID: 41335191 · PMCID: PMC13053458 · DOI: 10.1007/s40618-025-02769-0
+- **Autores:** Araujo-Castro M, Garcia-Centeno R, González Fernández L, Soto-Moreno A, Camara R, et al. · **Revista:** Journal of Endocrinological Investigation · **Año:** 2026 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/41335191
+- **Tipo de evidencia:** cohorte retrospectiva multicéntrica
+- **Recuperado:** 2026-11-30 vía Europe PMC (endpoint: search, query: "\"severe Cushing\" (hypokalemia OR hypokalaemia) (definition OR defined) urinary free cortisol"; texto completo: fullTextXML PMC13053458)
+- **Hallazgo citado:** "we are aware that the classification of CS as severe based only on UFC has some limitations as the association with severe complications should also be considered. In this regard, a patient may have a severe CS due to the development of these complications (severe hypokalemia and complications such as uncontrolled hypertension, sepsis, heart failure or acute psychosis, among others) and maintain UFC < 5 the ULN" · "Moreover, it is not uncommon that patients with severe CS have deteriorated kidney function that may also underestimate UFC levels"
+- **Usado en:** [[01-cushing-acth-independiente]]
+
+### [REF-165] Medical therapy in severe hypercortisolism.
+- **IDs:** PMID: 33518458 · PMCID: — · DOI: 10.1016/j.beem.2021.101487
+- **Autores:** Marques JVO, Boguszewski CL · **Revista:** Best Practice & Research. Clinical Endocrinology & Metabolism · **Año:** 2021 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/33518458
+- **Tipo de evidencia:** revisión
+- **Recuperado:** 2026-11-30 vía Europe PMC (endpoint: search, query: "TITLE:\"hypercortisolism\" AND (TITLE:\"severe\" OR TITLE:\"life-threatening\") AND PUB_TYPE:\"Review\"")
+- **Hallazgo citado:** "Severe hypercortisolism is characterized as a life-threatening endocrine condition in patients with Cushing syndrome, usually related to the concomitant onset of one or more comorbidities" · "It is mainly, but not exclusively, caused by ectopic ACTH syndrome, and the diagnosis of severity is more accurate when is based on simultaneous evaluation of the clinical course and manifestations of the disease, cortisol levels and systematic search of comorbidities."
+- **Usado en:** [[01-cushing-acth-independiente]]
+
+### [REF-166] Clinical and biological features in the prognosis of adrenocortical cancer: poor outcome of cortisol-secreting tumors in a series of 202 consecutive patients.
+- **IDs:** PMID: 16670169 · PMCID: — · DOI: 10.1210/jc.2005-2730
+- **Autores:** Abiven G, Coste J, Groussin L, Anract P, Tissier F, Legmann P, et al. · **Revista:** The Journal of clinical endocrinology and metabolism · **Año:** 2006 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/16670169
+- **Tipo de evidencia:** cohorte retrospectiva de un centro (202 ACC consecutivos)
+- **Recuperado:** 2026-11-30 vía Europe PMC (endpoint: search, resultType=core, query: "TITLE:\"poor outcome of cortisol-secreting tumors\""); solo abstract
+- **Hallazgo citado:** "Mean age at diagnosis was 44 +/- 16 yr (range, 11-88 yr). We found that 154 patients (76%) had hypersecreting tumors [mostly cortisol and androgens (47%), cortisol alone (27%), or androgens alone (6%)]" · "independent prognostic factors associated with shorter survival: older age at diagnosis [hazard ratio (HR), 1.03; P < 0.0001] ... and cortisol hypersecretion (HR, 3.90; P < 0.0001)"
+- **Usado en:** [[02-carcinoma-adrenocortical]], [[03-adenoma-productor-cortisol]] · prueba-diagnostica.md
+
+### [REF-167] The effect of hormonal secretion on survival in adrenocortical carcinoma: A multi-center study.
+- **IDs:** PMID: 37945477 · PMCID: — · DOI: 10.1016/j.surg.2023.04.070
+- **Autores:** Sada A, Foster TR, Al-Ward R, Sawani S, Charchar H, Pishdad R, et al. · **Revista:** Surgery · **Año:** 2024 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/37945477
+- **Tipo de evidencia:** cohorte retrospectiva multicéntrica (A5, 807 ACC; 719 en el análisis de secreción)
+- **Recuperado:** 2026-11-30 vía Europe PMC (endpoint: search, resultType=core, query: "ABSTRACT:\"adrenocortical carcinoma\" AND ABSTRACT:\"cortisol and androgen\" AND ABSTRACT:\"%\" ..."); solo abstract
+- **Hallazgo citado:** "Of the 807 patients (mean age 50), 719 included in the secretory subtype analysis: 24.5% were cortisol secreting, 13% androgen secreting, 28% mixed cortisol/androgen, 32.5% non-secreting, and 2% were mineralocorticoid secreting." · "predictors of worse overall survival were older age, higher Ki67%, stage IV, mixed secreting, R1, and no adjuvant therapy"
+- **Usado en:** [[02-carcinoma-adrenocortical]] · prueba-diagnostica.md
+
+### [REF-168] Prognostic role of overt hypercortisolism in completely operated patients with adrenocortical cancer.
+- **IDs:** PMID: 24268504 · PMCID: — · DOI: 10.1016/j.eururo.2013.11.006
+- **Autores:** Berruti A, Fassnacht M, Haak H, Else T, Baudin E, Sperone P, et al. · **Revista:** European urology · **Año:** 2014 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/24268504
+- **Tipo de evidencia:** cohorte retrospectiva multicéntrica internacional (524 ACC con resección R0)
+- **Recuperado:** 2026-11-30 vía Europe PMC (endpoint: search, resultType=core, query: "TITLE:\"overt hypercortisolism\" AND TITLE:\"adrenocortical\""); solo abstract
+- **Hallazgo citado:** "Overt hypercortisolism was observed in 197 patients (37.6%). Patients with cortisol excess were younger (p=0.002); no difference according to sex and tumor stage was observed." · "A major limitation is that only symptomatic patients were considered as having hypercortisolism"
+- **Usado en:** [[02-carcinoma-adrenocortical]], [[03-adenoma-productor-cortisol]]
+
+### [REF-169] Incidence and late prognosis of cushing's syndrome: a population-based study.
+- **IDs:** PMID: 11231987 · PMCID: — · DOI: 10.1210/jcem.86.1.7093
+- **Autores:** Lindholm J, Juul S, Jørgensen JO, Astrup J, Bjerre P, Feldt-Rasmussen U, et al. · **Revista:** The Journal of clinical endocrinology and metabolism · **Año:** 2001 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/11231987
+- **Tipo de evidencia:** estudio poblacional nacional (Dinamarca, 11 años)
+- **Recuperado:** 2026-11-30 vía Europe PMC (endpoint: search, resultType=core, query: "Lindholm Cushing incidence late prognosis population-based Denmark"); solo abstract
+- **Hallazgo citado:** "The incidence was 1.2-1.7/million.yr (Cushing's disease), 0.6/million.yr (adrenal adenoma) and 0.2/million.yr (adrenal carcinoma)." · "The prognosis in patients with malignant disease was very poor."
+- **Usado en:** [[02-carcinoma-adrenocortical]], [[03-adenoma-productor-cortisol]]
+
+### [REF-170] Epidemiology and Comorbidity of Adrenal Cushing Syndrome: A Nationwide Cohort Study.
+- **IDs:** PMID: 33075802 · PMCID: — · DOI: 10.1210/clinem/dgaa752
+- **Autores:** Ahn CH, Kim JH, Park MY, Kim SW · **Revista:** The Journal of clinical endocrinology and metabolism · **Año:** 2021 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/33075802
+- **Tipo de evidencia:** cohorte nacional retrospectiva (base de datos de reclamaciones de Corea; Cushing suprarrenal definido por adrenalectomía)
+- **Recuperado:** 2026-11-30 vía Europe PMC (endpoint: search, resultType=core, query: "TITLE:\"adrenal Cushing\" AND (carcinoma) AND (adenoma)"); solo abstract
+- **Hallazgo citado:** "From 2002 to 2017, there were a total of 1199 new adrenal CS patients, including 72 patients with adrenocortical carcinoma (malignant adrenal CS), in Korea." · "The overall standardized mortality ratio was 3.0 (95% confidence interval [CI], 2.4-3.7) for benign adrenal CS and 13.1 (95% CI, 7.6-18.6) for malignant adrenal CS."
+- **Usado en:** [[02-carcinoma-adrenocortical]], [[03-adenoma-productor-cortisol]]
+
+### [REF-171] The Modern Presentation, Etiology, and Rate of Occurrence of Cushing Syndrome Differs when Compared to Prior Population-Based Studies.
+- **IDs:** PMID: 41938295 · PMCID: PMC13043494 · DOI: 10.1016/j.aed.2025.11.010
+- **Autores:** Matoska T, Findling JW, Wang TS, Evans DB, Dream SY, Javorsky BR, et al. · **Revista:** AACE endocrinology and diabetes · **Año:** 2026 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/41938295
+- **Tipo de evidencia:** cohorte retrospectiva de un centro terciario (185 Cushing endógenos; 111 suprarrenales)
+- **Recuperado:** 2026-11-30 vía Europe PMC (endpoint: search, resultType=core, query: "(\"late-night salivary cortisol\" OR \"late night salivary cortisol\") AND (\"adrenal Cushing\" OR \"ACTH-independent\" OR \"adrenal CS\") AND (sensitivity) AND (dexamethasone OR \"urinary free cortisol\")") + texto completo OA (fullTextXML PMC13043494)
+- **Hallazgo citado:** "Of these, 111 (60%) had adrenal CS, 68 (36.8%) had CD, and 6 (3.2%) had ectopic ACTH syndrome. Patients with adrenal CS had less severe hypercortisolism compared to CD and ectopic ACTH syndrome and a lower frequency of Cushingoid appearance at diagnosis." · "Three primary diagnostic tests for CS (DST, LNSC, and urine free cortisol [UFC]), were abnormal in 97.6%, 75.1%, and 58.0% of patients, respectively." · Tabla 3 (suprarrenal frente a ectópico): "UFC [μg/24 h] ... 64.2 (92.8) ... 1514.2 (1278.9)" · "Basal ACTH [pg/mL] ... 6.3 (5.1) ... 180.05 (116.3)" (normal del CLU <45 μg/24 h)
+- **Usado en:** [[02-carcinoma-adrenocortical]], [[03-adenoma-productor-cortisol]], [[05-cushing-ectopico-acth]] · prueba-diagnostica.md
+
+### [REF-172] Adrenal Collision Tumors: A Practical Application of the Existing Evidence.
+- **IDs:** PMID: 42906884 · PMCID: — · DOI: 10.1016/j.eprac.2026.10.001
+- **Autores:** Botros MA, Estafanous LA · **Revista:** Endocrine practice · **Año:** 2026 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/42906884
+- **Tipo de evidencia:** revisión narrativa
+- **Recuperado:** 2026-11-30 vía Europe PMC (endpoint: search, query: "TITLE:(collision) AND TITLE:(adrenal) AND (review OR systematic OR \"literature review\")") + abstract por NCBI efetch (pubmed)
+- **Hallazgo citado:** "Adrenal collision tumors (ACTs) are rare lesions in which 2 histologically distinct tumors coexist within the same adrenal gland." · "the mixed composition of an ACT renders the adrenal computed tomography washout protocol unreliable and can mimic a neoplasm" · "The established adrenal incidentaloma pathway (biochemical exclusion of pheochromocytoma and adrenocortical carcinoma, imaging phenotyping, and size- and growth-based surveillance) reliably identifies both a functional and a malignant component of a collision tumor."
+- **Usado en:** [[06-metastasis-feocromocitoma-otras-masas]] · prueba-diagnostica.md
+
+### [REF-173] Adrenal collision tumors and their mimics: multimodality imaging findings.
+- **IDs:** PMID: 24434021 · PMCID: PMC3893905 · DOI: 10.1102/1470-7330.2013.0053
+- **Autores:** Katabathina VS, Flaherty E, Kaza R, Ojili V, Chintapalli KN, Prasad SR · **Revista:** Cancer imaging · **Año:** 2013 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/24434021
+- **Tipo de evidencia:** revisión (imagen)
+- **Recuperado:** 2026-11-30 vía Europe PMC (endpoint: search, query: "TITLE:(collision) AND TITLE:(adrenal) AND (review OR systematic OR \"literature review\")") + abstract por NCBI efetch (pubmed)
+- **Hallazgo citado:** "ACTs include adenoma with myelolipoma, adenoma with metastases, hemangioma with adenoma, and adrenocortical carcinoma with myelolipoma." · "[(18)F]Fluorodeoxyglucose-positron emission tomography (PET) shows increased uptake in the malignant component of ACTs, and guides percutaneous biopsy."
+- **Usado en:** [[06-metastasis-feocromocitoma-otras-masas]]
+
+### [REF-174] Metastatic Merkel Cell Carcinoma Within a Cortisol-producing Adrenal Adenoma.
+- **IDs:** PMID: 37908218 · PMCID: PMC10580440 · DOI: 10.1210/jcemcr/luad100
+- **Autores:** Cutrone L, Subauste J, Gomez-Sanchez C, Joiner S · **Revista:** JCEM case reports · **Año:** 2023 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/37908218
+- **Tipo de evidencia:** case report
+- **Recuperado:** 2026-11-30 vía Europe PMC (endpoint: search, query: "(TITLE:\"cortisol-producing\" OR TITLE:\"cortisol-secreting\" OR TITLE:Cushing) AND TITLE:(adrenal) AND TITLE:(metastasis OR metastatic OR collision)") + abstract por NCBI efetch (pubmed)
+- **Hallazgo citado:** "Hormonal workup for the adrenal nodule led to the diagnosis of Cushing syndrome. The patient underwent a right adrenalectomy for Cushing syndrome with pathology revealing a 6.5-cm adrenocortical adenoma harboring a 2-cm, well-circumscribed neuroendocrine tumor consistent with metastatic MCC." · "Adrenal collision tumors are exceedingly rare."
+- **Usado en:** [[06-metastasis-feocromocitoma-otras-masas]]
+
+### [REF-175] The prognosis difference between elderly and younger patients with adrenocortical carcinoma.
+- **IDs:** PMID: 36685908 · PMCID: PMC9845245 · DOI: 10.3389/fgene.2022.1029155
+- **Autores:** He S, Huang X, Zhao P, Zhang P · **Revista:** Frontiers in genetics · **Año:** 2022 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/36685908
+- **Tipo de evidencia:** cohorte poblacional retrospectiva (SEER 2010-2019, 876 ACC)
+- **Recuperado:** 2026-11-30 vía Europe PMC (endpoint: search, resultType=core, query: "\"adrenocortical carcinoma\" AND (TITLE:elderly OR TITLE:\"older\" OR TITLE:\"age at diagnosis\" OR TITLE:\"age-related\" OR TITLE:\"octogenarian\")"); abstract
+- **Hallazgo citado:** "Adrenocortical carcinoma (ACC) is uncommon in the elderly." · "Of 876 patients, 44.06% were elderly. A lower proportion of elderly patients underwent surgery, regional lymph node surgery, and chemotherapy than young patients. Elderly patients also had inferior OS and CSS than younger patients." · "The factors independently related to worsened survival included age ≥60 [Hazard Ratio (HR): 1.47 (1.24-1.75)]"
+- **Usado en:** [[02-carcinoma-adrenocortical]]
+
+### [REF-176] The Effect of Endogenous Cushing Syndrome on All-cause and Cause-specific Mortality.
+- **IDs:** PMID: 35486378 · PMCID: PMC9282270 · DOI: 10.1210/clinem/dgac265
+- **Autores:** Limumpornpetch P, Morgan AW, Tiganescu A, Baxter PD, Nyawira Nyaga V, Pujades-Rodriguez M, et al. · **Revista:** The Journal of clinical endocrinology and metabolism · **Año:** 2022 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/35486378
+- **Tipo de evidencia:** revisión sistemática y metaanálisis (la cifra citada procede de su introducción, que resume estudios poblacionales)
+- **Recuperado:** 2026-11-30 vía Europe PMC (endpoint: search, query: "\"adrenal Cushing\" AND (etiology OR causes) AND (\"adrenocortical carcinoma\" AND \"adrenocortical adenoma\") AND (nationwide OR registry OR population)") + texto completo OA (fullTextXML PMC9282270)
+- **Hallazgo citado:** (introducción) "CD is the most common subtype accounting for 70%, followed by adrenal CS (ACS) 20% to 25%, and ectopic CS 5% to 10%" · "between 0.3 and 0.7 per million per year for benign ACS ..., 0.2 per million per year for adrenocortical carcinoma, and 0.8 per million per year for ectopic CS"
+- **Usado en:** [[02-carcinoma-adrenocortical]], [[03-adenoma-productor-cortisol]]
+
+### [REF-177] Delphi panel consensus on recommendations for thromboprophylaxis of venous thromboembolism in endogenous Cushing's syndrome: a position statement.
+- **IDs:** PMID: 39973025 · PMCID: — · DOI: 10.1093/ejendo/lvaf017
+- **Autores:** Isand K, Arima H, Bertherat J, Dekkers OM, Feelders RA, Fleseriu M, Gadelha MR, Hinojosa-Amaya JM, Karavitaki N, Klok FA, McCormack A, Newell-Price J, Pavord S, Reincke M, Sinha S, Valassi E, Wass J, Pereira Arias AM. · **Revista:** European journal of endocrinology · **Año:** 2025 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/39973025
+- **Tipo de evidencia:** guía / consenso Delphi (18 expertos, 11 países)
+- **Recuperado:** 2026-11-30 vía Europe PMC (endpoint: search, query: "(Delphi OR consensus) AND thromboprophylaxis AND \"Cushing\" AND PUB_YEAR:[2024 TO 2026]")
+- **Hallazgo citado:** "thromboprophylaxis should be considered at time of CS diagnosis and continued for 3 months after biochemical remission, provided there are no obvious contraindications." · "The standard weight-based prophylactic dose of low molecular-weight heparin is the preferred agent for thromboprophylaxis in patients with CS." · "Additionally, perioperatively and around inferior petrosal sinus sampling, thromboprophylaxis should be reconsidered if not already initiated at diagnosis." · "For VTE treatment, extended thromboprophylaxis is advised continuing for 3 months after Cushing is resolved." · "Additionally, the optimal duration of anticoagulant prophylaxis following curative treatment remains uncertain."
+- **Usado en:** [[09-tromboembolismo-hipercoagulabilidad]] · manejo.md
+
+### [REF-178] A venous thromboembolism risk assessment model for patients with Cushing's syndrome.
+- **IDs:** PMID: 26113424 · PMCID: — · DOI: 10.1007/s12020-015-0665-z
+- **Autores:** Zilio M, Mazzai L, Sartori MT, Barbot M, Ceccato F, Daidone V, Casonato A, Saggiorato G, Noventa F, Trementino L, Prandoni P, Boscaro M, Arnaldi G, Scaroni C. · **Revista:** Endocrine · **Año:** 2016 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/26113424
+- **Tipo de evidencia:** cohorte retrospectiva / modelo predictivo (176 Cushing activos)
+- **Recuperado:** 2026-11-30 vía Europe PMC (endpoint: search, query: "Zilio venous thromboembolism risk assessment model Cushing syndrome score")
+- **Hallazgo citado:** "The group of CS patients with VTE were older (p < 0.001) and had more cardiovascular events (p < 0.05), infections and reduced mobility (both p < 0.001), higher midnight plasma cortisol levels (p < 0.05), and shorter APTT (p < 0.01) than those without." · "We identified six major independent risk factors for VTE: age ≥69 years and reduced mobility were given two points each, whereas acute severe infections, previous cardiovascular events, midnight plasma cortisol level >3.15 times the normality and shortened APTT were given one point each." · "a CS-VTE score ≥4 high risk (85 %)."
+- **Usado en:** [[09-tromboembolismo-hipercoagulabilidad]]
+
+### [REF-179] Hypercoagulability in Cushing's syndrome: incidence, pathogenesis and need for thromboprophylaxis protocols.
+- **IDs:** PMID: 35881275 · PMCID: PMC9587933 · DOI: 10.1007/s11102-022-01261-9
+- **Autores:** Feelders RA, Nieman LK. · **Revista:** Pituitary · **Año:** 2022 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/35881275
+- **Tipo de evidencia:** revisión
+- **Recuperado:** 2026-11-30 vía Europe PMC (endpoint: search, query: "Cushing venous thromboembolism remission persistent hypercoagulability after surgery")
+- **Hallazgo citado:** "In patients with untreated active CS VTE incidence is up to 18-fold higher compared to the general population, whereas after pituitary and adrenal surgery a postoperative VTE risk between 2.6 and 5.6% has been reported." · "Interestingly, after surgery the VTE risk is not only increased in the first week but also during several months postoperatively." · "Only retrospective studies have shown that thromboprophylaxis lowers VTE risk in CS."
+- **Usado en:** [[09-tromboembolismo-hipercoagulabilidad]] · manejo.md
+
+### [REF-180] Relacorilant or surgery improved hemostatic markers in Cushing syndrome.
+- **IDs:** PMID: 39305441 · PMCID: PMC11876277 · DOI: 10.1007/s40618-024-02468-2
+- **Autores:** Simeoli C, Di Paola N, Stigliano A, Lardo P, Kearney T, Mezosi E, Ghigo E, Giordano R, Mariash CN, Donegan DM, Feelders RA, Hand AL, Araque KA, Moraitis AG, Pivonello R. · **Revista:** Journal of endocrinological investigation · **Año:** 2025 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/39305441
+- **Tipo de evidencia:** ensayo fase 2 abierto (relacorilant, n=34) + cohorte quirúrgica retrospectiva (n=30)
+- **Recuperado:** 2026-11-30 vía Europe PMC (endpoint: search, query: "Cushing venous thromboembolism remission persistent hypercoagulability after surgery")
+- **Hallazgo citado:** "Glucocorticoid-mediated hypercoagulability can persist in patients with endogenous Cushing syndrome (CS) after curative surgery and may transiently worsen early postoperatively." · "Several coagulation markers improved in patients with CS after 3-4 months of relacorilant treatment and within an average of 6 months after surgery."
+- **Usado en:** [[09-tromboembolismo-hipercoagulabilidad]] · manejo.md
+
+### [REF-181] Preventive strategies for hypercoagulation in Cushing's syndrome: when and how.
+- **IDs:** PMID: 37400845 · PMCID: PMC10316564 · DOI: 10.1186/s12959-023-00515-1
+- **Autores:** Lopes V, Marques O, De Sousa Lages A. · **Revista:** Thrombosis journal · **Año:** 2023 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/37400845
+- **Tipo de evidencia:** revisión narrativa
+- **Recuperado:** 2026-11-30 vía Europe PMC (endpoint: search, query: "Cushing venous thromboembolism remission persistent hypercoagulability after surgery")
+- **Hallazgo citado:** "The use of low molecular weight heparin is the most frequent option as TPS in CS context." · "The use of preoperative medical therapy is not routinely recommended to decrease the risk of postoperative venous thromboembolic events. The peak of venous thromboembolic events occurs in the first three months post-surgery." · "the precise duration and the hypocoagulation regimen to institute is yet to be determined with prospective studies."
+- **Usado en:** [[09-tromboembolismo-hipercoagulabilidad]] · manejo.md
+
+### [REF-182] Anticoagulant prophylaxis markedly reduces thromboembolic complications in Cushing's syndrome.
+- **IDs:** PMID: 12161492 · PMCID: — · DOI: 10.1210/jcem.87.8.8703
+- **Autores:** Boscaro M, Sonino N, Scarda A, Barzon L, Fallo F, Sartori MT, Patrassi GM, Girolami A. · **Revista:** The Journal of clinical endocrinology and metabolism · **Año:** 2002 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/12161492
+- **Tipo de evidencia:** cohorte retrospectiva con controles históricos (75 frente a 232 pacientes)
+- **Recuperado:** 2026-11-30 vía NCBI E-utilities (efetch db=pubmed, id=12161492; localizado en la bibliografía de PMC12031848)
+- **Hallazgo citado:** "During follow-up, 15 patients (20%; mean follow-up, 9.4 +/- 6.4 yr) of group 1 and 14 (6.0%; mean follow-up, 6.6 +/- 4.2 yr) of group 2 showed thromboembolic complications." · "Survival analysis demonstrated a significantly higher morbidity and mortality due to thromboembolic events in group 1, not receiving anticoagulant prevention, than in group 2, treated with anticoagulants in the perioperative period until cure of the disease and normalization of clotting parameters."
+- **Usado en:** [[09-tromboembolismo-hipercoagulabilidad]]
+
+### [REF-183] The thrombotic risk in Cushing's syndrome-questions, answers, and the algorithm to consider in its assessment: part I-thrombotic risk not related to surgery.
+- **IDs:** PMID: 38529392 · PMCID: PMC10961355 · DOI: 10.3389/fendo.2024.1350010
+- **Autores:** Bryk-Wiązania AH, Minasyan M, Świątkowska-Stodulska R, Undas A, Hubalewska-Dydejczyk A, Webb SM, Valassi E, Gilis-Januszewska A. · **Revista:** Frontiers in endocrinology · **Año:** 2024 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/38529392
+- **Tipo de evidencia:** revisión con algoritmo
+- **Recuperado:** 2026-11-30 vía Europe PMC (endpoint: search, query: "Cushing venous thromboembolism remission persistent hypercoagulability after surgery")
+- **Hallazgo citado:** "the algorithm includes the stepwise approach consisting of Padua Score, urine free cortisol, and CS-VTE score, with no indication for routine thrombophilia testing in the prediction of an index VTE episode. Having confirmed VTE, selected patients require thrombophilia testing to aid the duration of anticoagulant treatment." · "no studies have conclusively evaluated the best thromboprophylaxis strategy so far."
+- **Usado en:** [[09-tromboembolismo-hipercoagulabilidad]]
+
+### [REF-184] Patterns of cognitive change over time and relationship to age following successful treatment of Cushing's disease.
+- **IDs:** PMID: 17166300 · PMCID: — · DOI: 10.1017/S1355617707070051
+- **Autores:** Hook JN, Giordani B, Schteingart DE, Guire K, Giles J, Ryan K, Gebarski SS, Langenecker SA, Starkman MN · **Revista:** Journal of the International Neuropsychological Society · **Año:** 2007 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/17166300
+- **Tipo de evidencia:** cohorte prospectiva (27 enfermedades de Cushing, seguimiento hasta 18 meses)
+- **Recuperado:** 2026-11-30 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "Cushing[ti] AND (cognitive[ti] OR cognition[ti] OR memory[ti]) AND (age[ti] OR aging[ti] OR elderly[ti] OR older[ti])")
+- **Hallazgo citado:** "Verbal fluency and recall showed recovery, although brief attention did not." · "Age of participants was a significant factor as to when recovery of function occurred; younger patients regained and sustained their improvement in cognitive functioning more quickly than older participants." · "at least some of the deleterious effects of prolonged hypercortisolemia on cognitive functioning are potentially reversible, up to at least 18 months post treatment."
+- **Usado en:** [[10-demencia-rapidamente-progresiva]] · manejo.md
+
+### [REF-185] Chronic glucocorticoid hypersecretion in Cushing's syndrome exacerbates cognitive aging.
+- **IDs:** PMID: 19428166 · PMCID: — · DOI: 10.1016/j.bandc.2009.02.013
+- **Autores:** Michaud K, Forget H, Cohen H. · **Revista:** Brain and cognition · **Año:** 2009 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/19428166
+- **Tipo de evidencia:** casos y controles (10 Cushing)
+- **Recuperado:** 2026-11-30 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "Cushing[ti] AND (cognitive[ti] OR cognition[ti] OR memory[ti]) AND (age[ti] OR aging[ti] OR elderly[ti] OR older[ti])")
+- **Hallazgo citado:** "Ten subjects with CS were compared to sex-, age-, and education-matched healthy controls and older subjects (age of CS subjects+15 yr)." · "The CS and older subjects performed similarly on these tasks." · "These results suggest that hypersecretion of GCs has \"aging-like\" effects on cognitive performance in individuals with CS."
+- **Usado en:** [[10-demencia-rapidamente-progresiva]]
+
+### [REF-186] Persistent cognitive impairment following surgical treatment of Cushing's syndrome.
+- **IDs:** PMID: 11818172 · PMCID: — · DOI: 10.1016/s0306-4530(01)00059-2
+- **Autores:** Forget H, Lacroix A, Cohen H. · **Revista:** Psychoneuroendocrinology · **Año:** 2002 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/11818172
+- **Tipo de evidencia:** cohorte prospectiva (13 Cushing, un año tras la cirugía)
+- **Recuperado:** 2026-11-30 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "Cushing[ti] AND (cognitive[ti] OR cognition[ti]) AND (treatment[ti] OR surgical[ti] OR remission[ti] OR longitudinal[ti] OR persistence[ti] OR persistent[ti])")
+- **Hallazgo citado:** "Except for one task of visual organization, the results showed little change in performance, suggesting that prolonged exposure to high levels of GC can cause long-lasting deleterious effects on cognitive function." · "The data suggest that correction of hypercortisolism is not necessarily correlated with short-term improvement in cognitive function."
+- **Usado en:** [[10-demencia-rapidamente-progresiva]]
+
+### [REF-187] Long-term cognitive impairments and attentional deficits in patients with Cushing's disease and cortisol-producing adrenal adenoma in remission.
+- **IDs:** PMID: 22761462 · PMCID: — · DOI: 10.1210/jc.2012-1945
+- **Autores:** Ragnarsson O, Berglund P, Eder DN, Johannsson G. · **Revista:** The Journal of clinical endocrinology and metabolism · **Año:** 2012 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/22761462
+- **Tipo de evidencia:** casos y controles transversal (55 pacientes en remisión, 55 controles)
+- **Recuperado:** 2026-11-30 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "Cushing[ti] AND (cognitive[ti] OR cognition[ti]) AND (treatment[ti] OR surgical[ti] OR remission[ti] OR longitudinal[ti] OR persistence[ti] OR persistent[ti])")
+- **Hallazgo citado:** "Fifty-five patients previously treated for Cushing's disease (n = 43) and cortisol-producing adrenal adenoma (n = 12)" · "Median (interquartile range) duration of remission was 13 (5-19) yr and the mean ± SD age at follow-up was 54 ± 14 yr." · "No overall difference in outcome was seen between patients in long-term remission for Cushing's disease and cortisol-producing adrenal adenoma." · "Patients with CS in remission have impaired cognitive function that cannot be explained by the coexistence of affective disorder or chronic fatigue."
+- **Usado en:** [[10-demencia-rapidamente-progresiva]]
+
+### [REF-188] Decrease in cortisol reverses human hippocampal atrophy following treatment of Cushing's disease.
+- **IDs:** PMID: 10624540 · PMCID: — · DOI: 10.1016/s0006-3223(99)00203-6
+- **Autores:** Starkman MN, Giordani B, Gebarski SS, Berent S, Schork MA, Schteingart DE. · **Revista:** Biological psychiatry · **Año:** 1999 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/10624540
+- **Tipo de evidencia:** cohorte prospectiva con RM (22 enfermedades de Cushing)
+- **Recuperado:** 2026-11-30 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "Starkman[au] AND hippocampal[ti] AND Cushing[ti]")
+- **Hallazgo citado:** "Following treatment, hippocampal formation volume (HFV) increased by up to 10%." · "Increase in HFV was significantly associated with magnitude of decrease in urinary free cortisol (r = -.61, p < .01). This relationship strengthened after adjustments for age, duration of disease, and months elapsed since surgery (r = -.70, p < .001)." · "Changes in human HFV associated with sustained hypercortisolemia are reversible, at least in part, once cortisol levels decrease."
+- **Usado en:** [[10-demencia-rapidamente-progresiva]] · manejo.md
+
+### [REF-189] Correction of Hypercortisolemia with an Improved Cognitive Function and Muscle Mass after Transsphenoidal Surgery in an Older Patient with Cushing's Disease.
+- **IDs:** PMID: 35491128 · PMCID: PMC9751722 · DOI: 10.2169/internalmedicine.8326-21
+- **Autores:** Terayama R, Ishikawa T, Ishiwata K, Sato A, Minamizuka T, Ohno T, Kono S, Yamamoto M, Yokoh H, Nagano H, Koshizaka M, Suzuki S, Koide H, Maezawa Y, Yokote K. · **Revista:** Internal medicine (Tokyo, Japan) · **Año:** 2022 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/35491128
+- **Tipo de evidencia:** case report
+- **Recuperado:** 2026-11-30 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "Cushing[ti] AND (cognitive[ti] OR cognition[ti] OR memory[ti]) AND (age[ti] OR aging[ti] OR elderly[ti] OR older[ti])")
+- **Hallazgo citado:** "We herein report an older woman with Cushing's disease whose cognitive impairment and sarcopenia improved after transsphenoidal surgery. Although cognitive impairment and sarcopenia in most older patients show resistance to treatment, our case indicates that normalization of the cortisol level by transsphenoidal surgery can be effective in improving the cognitive impairment and muscle mass loss caused by Cushing's disease."
+- **Usado en:** [[10-demencia-rapidamente-progresiva]]
+
+### [REF-190] Improvement in cognitive impairment following the successful treatment of endogenous Cushing's syndrome-a case report and literature review.
+- **IDs:** PMID: 31253144 · PMCID: PMC6599300 · DOI: 10.1186/s12902-019-0401-4
+- **Autores:** Brzozowska MM, Kepreotis S, Tsang F, Fuentes-Patarroyo SX. · **Revista:** BMC endocrine disorders · **Año:** 2019 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/31253144
+- **Tipo de evidencia:** case report + revisión
+- **Recuperado:** 2026-11-30 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "Cushing[ti] AND (cognitive[ti] OR cognition[ti]) AND (treatment[ti] OR surgical[ti] OR remission[ti] OR longitudinal[ti] OR persistence[ti] OR persistent[ti])")
+- **Hallazgo citado:** "We report a case of a woman with a profound cognitive deficit and a gradual functional decline caused by Cushing's disease of at least 10 years duration." · "resulted in a successful resolution of the patient's hypercortisolism and a significant recovery of her neurocognitive function." · "cognitive deficits, which are only partially reversible after the biochemical remission of the disease."
+- **Usado en:** [[10-demencia-rapidamente-progresiva]]
+
+### [REF-191] Recommendations to distinguish behavioural variant frontotemporal dementia from psychiatric disorders.
+- **IDs:** PMID: 32129844 · PMCID: PMC7849953 · DOI: 10.1093/brain/awaa018
+- **Autores:** Ducharme S, Dols A, Laforce R, Devenney E, Kumfor F, van den Stock J, Dallaire-Théroux C, Seelaar H, Gossink F, Vijverberg E, Huey E, Vandenbulcke M, Masellis M, Trieu C, Onyike C, Caramelli P, de Souza LC, Santillo A, Waldö ML, Landin-Romero R, Piguet O, Kelso W, Eratne D, Velakoulis D, Ikeda M, Perry D, Pressman P, Boeve B, Vandenberghe R, Mendez M, Azuar C, Levy R, Le Ber I, Baez S, Lerner A, Ellajosyula R, Pasquier F, Galimberti D, Scarpini E, van Swieten J, Hornberger M, Rosen H, Hodges J, Diehl-Schmid J, Pijnenburg Y. · **Revista:** Brain : a journal of neurology · **Año:** 2020 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/32129844
+- **Tipo de evidencia:** consenso / revisión (Neuropsychiatric International Consortium for FTD)
+- **Recuperado:** 2026-11-30 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "Ducharme[au] AND frontotemporal[ti] AND psychiatric[ti]"); texto completo no recuperable (error 500)
+- **Hallazgo citado:** "It is also not uncommon for patients with primary psychiatric disorders to be wrongly diagnosed with bvFTD." · "We emphasize the importance of 3D-T1 brain MRI with a standardized review protocol including validated visual atrophy rating scales, and to consider volumetric analyses if available."
+- **Usado en:** [[10-demencia-rapidamente-progresiva]]
+
+### [REF-192] Cushing's syndrome: a systematic review of psychiatric and cognitive symptoms in case studies.
+- **IDs:** PMID: 41945628 · PMCID: PMC13055640 · DOI: 10.20945/2359-4292-2026-0029
+- **Autores:** Lhul RVDS, Nunes KG, Almeida TS, Czepielewski MA, Czepielewski LS. · **Revista:** Archives of endocrinology and metabolism · **Año:** 2026 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/41945628
+- **Tipo de evidencia:** revisión sistemática de casos (66 estudios, 74 casos)
+- **Recuperado:** 2026-11-30 vía Europe PMC (endpoint: search, query: "Cushing cognitive impairment meta-analysis remission")
+- **Hallazgo citado:** "After screening, 66 studies were included, comprising 74 cases (81% female; mean age 35.7 years, range 13-81)." · "Results revealed that 93% of cases presented psychiatric complaints" · "Cognitive complaints were reported in 32% of cases"
+- **Usado en:** [[10-demencia-rapidamente-progresiva]] · manejo.md
+
+### [REF-193] Pneumocystis pneumonia in patients with Cushing's syndrome: A French multicenter retrospective study.
+- **IDs:** PMID: 36183804 · PMCID: — · DOI: 10.1016/j.ando.2022.09.020
+- **Autores:** Lugat A, Lasolle H, François M, Benhenda N, Bricaire L, Cornu E, Cristante J, Gitton A, Hadoux J, Kerlan V, Le Bras M, Mezzaroba V, Puerto M, Storey C, Ouzounian S, Donadille B, Raverot G, Drui D, Haissaguerre M. · **Revista:** Annales d'endocrinologie · **Año:** 2023 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/36183804
+- **Tipo de evidencia:** serie retrospectiva multicéntrica (25 casos)
+- **Recuperado:** 2026-11-30 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "Pneumocystis[ti] AND (Cushing*[tiab] OR hypercortisolism[tiab])")
+- **Hallazgo citado:** "CS etiology was neoplastic in 84.0% of cases." · "urinary free cortisol>10× the upper limit of normal in 85.0%. In all patients, PcP onset followed introduction of cortisol blockers, at a median 5.5 days. Patients were treated with 1 to 3 cortisol blockers, mainly metyrapone (88%)" · "PcP occurred in 7 patients despite prophylaxis. Finally, 60.0% patients were admitted to intensive care, and 20.0% died of PcP." · "Prophylaxis remains controversial, requiring comparative studies."
+- **Usado en:** [[11-infeccion-granulomatosa-inmunosupresion]] · manejo.md
+
+### [REF-194] Risk of infection-related hospitalization is more than doubled in Cushing's syndrome vs matched controls.
+- **IDs:** PMID: 42342186 · PMCID: — · DOI: 10.1016/j.amjmed.2026.06.017
+- **Autores:** Akirov A, Atamna A, Rudman Y, Kushnir S, Shochat T, Fleseriu M. · **Revista:** The American journal of medicine · **Año:** 2026 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/42342186
+- **Tipo de evidencia:** cohorte poblacional (609 Cushing, 3018 controles)
+- **Recuperado:** 2026-11-30 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "(infection*[ti] OR infectious[ti] OR opportunistic[ti]) AND (Cushing*[ti] OR hypercortisolism[ti])")
+- **Hallazgo citado:** "Patients with Cushing's syndrome had a higher risk of infection-related hospitalization (HR 2.5, 95% CI 1.9-3.2), observed in both Cushing's disease (HR 3.8, 95% CI 2.5-5.7) and adrenal disease (HR 2.3, 95% CI 1.5-3.6)." · "Respiratory and genitourinary infections were the most common causes, and opportunistic infections were more frequent in Cushing's syndrome (12.5% vs 5.6%, P = 0.04)." · "Patients in remission remained at increased risk (HR 2.5, 95% CI 1.6-3.8), while older age and higher body mass index independently predicted hospitalization"
+- **Usado en:** [[11-infeccion-granulomatosa-inmunosupresion]] · manejo.md
+
+### [REF-195] Unusual infections and thrombotic events in Cushing's syndrome.
+- **IDs:** PMID: 39352631 · PMCID: PMC12031848 · DOI: 10.1007/s40618-024-02454-8
+- **Autores:** Barbot M, Lazzara M, Mazzeo P, Pecori Giraldi F. · **Revista:** Journal of endocrinological investigation · **Año:** 2025 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/39352631
+- **Tipo de evidencia:** revisión
+- **Recuperado:** 2026-11-30 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "(infection*[ti] OR infectious[ti] OR opportunistic[ti]) AND (Cushing*[ti] OR hypercortisolism[ti])"); texto completo PMC12031848 vía Europe PMC fullTextXML
+- **Hallazgo citado:** (texto completo) "Other, more common, agents -such as mybacterium tuberculosis , cytomegalovirus and Herpes Zooster virus- may present an uncommonly severe course in patients with Cushing's syndrome." · (resumen) "These include, among others, widespread opportunistic infections or sepsis and venous or arterial thromboembolism."
+- **Usado en:** [[11-infeccion-granulomatosa-inmunosupresion]] · manejo.md
+
+### [REF-196] In-hospital blood collection increases the rate of indeterminate results in interferon-gamma release assays.
+- **IDs:** PMID: 35156429 · PMCID: PMC8848041 · DOI: 10.1177/17534666221077817
+- **Autores:** Osakabe Y, Yamaguchi F, Suzuki A, Kitano H, Hiraiwa M, Shiratori Y, Onozaki S, Nakamoto M, Kawamura S, Kosuge M, Atarashi K, Cho H, Shimizu S, Fujishima A, Shikama Y. · **Revista:** Therapeutic advances in respiratory disease · **Año:** 2022 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/35156429
+- **Tipo de evidencia:** estudio transversal (1258 pacientes)
+- **Recuperado:** 2026-11-30 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "(\"interferon-gamma release assay\"[tiab] OR QuantiFERON[tiab]) AND indeterminate[ti] AND (lymphopenia[tiab] OR corticosteroid*[tiab] OR glucocorticoid*[tiab])")
+- **Hallazgo citado:** "Overall, 91.8% of results were found to be conclusive and 8.2% were indeterminate." · "Multivariate analysis indicated that an indeterminate result was significantly associated with age, sex, corticosteroid use, autoimmune disease, and inpatient setting."
+- **Usado en:** [[11-infeccion-granulomatosa-inmunosupresion]] · manejo.md
+
+### [REF-197] Impact of diabetes mellitus on indeterminate results of the QuantiFERON TB Gold In-Tube test: A propensity score matching analysis.
+- **IDs:** PMID: 28732078 · PMCID: PMC5521843 · DOI: 10.1371/journal.pone.0181887
+- **Autores:** Shin HJ, Kim TO, Oh HJ, Park HY, Chang JS, Ahn S, Kim YI, Lim SC, Kwon YS. · **Revista:** PloS one · **Año:** 2017 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/28732078
+- **Tipo de evidencia:** cohorte retrospectiva (3391 pacientes)
+- **Recuperado:** 2026-11-30 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "(\"interferon-gamma release assay\"[tiab] OR QuantiFERON[tiab]) AND indeterminate[ti] AND (lymphopenia[tiab] OR corticosteroid*[tiab] OR glucocorticoid*[tiab])")
+- **Hallazgo citado:** "Multivariable analysis revealed that systemic corticosteroid use, tuberculosis, lymphocytopenia, low serum albumin, and high serum C-reactive protein (CRP) levels were significantly associated with indeterminate QFT-GIT results. However, DM was not associated with indeterminate QFT-GIT results"
+- **Usado en:** [[11-infeccion-granulomatosa-inmunosupresion]] · manejo.md
+
+### [REF-198] Association of hypokalemia with cortisol and ACTH levels in Cushing's disease.
+- **IDs:** PMID: 31456238 · PMCID: — · DOI: 10.1111/nyas.14205
+- **Autores:** Fan L, Zhuang Y, Wang Y, Liu X, Liu D, Xiang B, He M, Zhang Z, Li Y, Wang Y, Zhu X, Ye H. · **Revista:** Annals of the New York Academy of Sciences · **Año:** 2020 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/31456238
+- **Tipo de evidencia:** serie retrospectiva (195 enfermedades de Cushing)
+- **Recuperado:** 2026-11-30 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "hypokalemia[ti] AND Cushing*[ti]")
+- **Hallazgo citado:** "The results show that 25.64% (50/195) of the patients had hypokalemia." · "Our current data suggest that cortisol level, instead of ACTH level, is correlated with plasma potassium level. A high cortisol level may be the principal cause of hypokalemia."
+- **Usado en:** [[08-hipopotasemia-farmacologica]] · [[11-infeccion-granulomatosa-inmunosupresion]] · manejo.md

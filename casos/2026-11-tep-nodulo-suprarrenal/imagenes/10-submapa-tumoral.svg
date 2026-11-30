@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="405pt" viewBox="0 0 720 405" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-30T10:10:16.810076</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 405 
+L 720 405 
+L 720 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 250.56 76.68 
+L 237.6 80.28 
+L 237.6 96.84 
+L 231.12 102.6 
+L 237.6 108.36 
+L 237.6 124.92 
+L 250.56 128.52 
+" clip-path="url(#p48acd219da)" style="fill: none; stroke: #3d3d3d; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 250.56 180.36 
+L 237.6 183.96 
+L 237.6 215.64 
+L 231.12 221.4 
+L 237.6 227.16 
+L 237.6 258.84 
+L 250.56 262.44 
+" clip-path="url(#p48acd219da)" style="fill: none; stroke: #3d3d3d; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 250.56 329.4 
+L 237.6 333 
+L 237.6 334.44 
+L 231.12 340.2 
+L 237.6 345.96 
+L 237.6 347.4 
+L 250.56 351 
+" clip-path="url(#p48acd219da)" style="fill: none; stroke: #3d3d3d; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #4d1434; font: 700 22px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: start" x="18" y="211.984375" transform="rotate(-0 18 211.984375)">Tumoral</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #3d3d3d; font: 16px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: end" x="219.6" y="106.225" transform="rotate(-0 219.6 106.225)">Cortical</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #3d3d3d; font: 15px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: start" x="262.8" y="90.907734" transform="rotate(-0 262.8 90.907734)">Adenoma productor de cortisol</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #3d3d3d; font: 15px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: start" x="262.8" y="121.118437" transform="rotate(-0 262.8 121.118437)">Carcinoma adrenocortical</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #3d3d3d; font: 16px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: end" x="219.6" y="225.025" transform="rotate(-0 219.6 225.025)">No cortical</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #3d3d3d; font: 15px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: start" x="262.8" y="194.638125" transform="rotate(-0 262.8 194.638125)">Metástasis (próstata)</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #3d3d3d; font: 15px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: start" x="262.8" y="224.798438" transform="rotate(-0 262.8 224.798438)">Feocromocitoma</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #3d3d3d; font: 15px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: start" x="262.8" y="255.107578" transform="rotate(-0 262.8 255.107578)">Mielolipoma / hematoma</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #3d3d3d; font: 16px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: end" x="219.6" y="343.91" transform="rotate(-0 219.6 343.91)">Ectópico</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #3d3d3d; font: 15px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: start" x="262.8" y="343.678125" transform="rotate(-0 262.8 343.678125)">ACTH ectópica (próstata NE)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p48acd219da">
+   <rect x="0" y="0" width="720" height="405"/>
+  </clipPath>
+ </defs>
+</svg>

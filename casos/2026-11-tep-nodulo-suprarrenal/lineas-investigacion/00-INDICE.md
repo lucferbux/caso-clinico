@@ -2,7 +2,9 @@
 
 > Una fila por línea de investigación, agrupadas por **categoría etiológica**. Estados: `abierta` → `en investigación` → `reforzada` / `debilitada` / `descartada`. Se sincroniza en cada ejecución de `/clinic-diagnose`.
 >
-> **Ronda 3 (2026-11-26) — convergido:** auditoría final de las citas del diagnóstico, el manejo y la prueba diagnóstica (14 hallazgos ampliados, 12 frases corregidas). El estrés agudo **puede** contribuir a la ACTH baja; el argumento fuerte es la cronología.
+> **Ronda 4 (2026-11-30) — Cushing confirmado por el equipo responsable `[clínico]`:** síndrome validado contra los datos (sin fenotipo clásico, como es habitual en el anciano; grave por complicaciones), adenoma **reforzado** como sustrato más probable, carcinoma a excluir, ectópico y causa farmacológica **descartados**, manejo reordenado. 198 referencias.
+>
+> **Ronda 3 (2026-11-26):** auditoría final de las citas del diagnóstico, el manejo y la prueba diagnóstica (14 hallazgos ampliados, 12 frases corregidas). El estrés agudo **puede** contribuir a la ACTH baja; el argumento fuerte es la cronología.
 >
 > **Ronda 2 (2026-11-26):** 158 referencias. Adenoma frente a carcinoma cuantificado (el adenoma es «probable por tamaño, improbable por comportamiento»), estrés agudo y unidades analizados, [revisión adversarial](../revision-adversarial.md) con auditoría de citas (3 corregidas) y plan de [manejo](../manejo.md).
 >
@@ -13,9 +15,9 @@
 ```mermaid
 flowchart TD
   N["Nódulo suprarrenal derecho 3,3 cm<br/>nuevo desde 2016"]:::src
-  C01["01 · Cushing ACTH-independiente<br/><b>síndrome unificador</b>"]:::ok
+  C01["01 · Cushing ACTH-independiente<br/><b>confirmado por el clínico</b>"]:::ok
   N --> C01
-  C03["03 · Adenoma productor de cortisol"]:::open
+  C03["03 · Adenoma productor de cortisol<br/><b>sustrato más probable</b>"]:::ok
   C02["02 · Carcinoma adrenocortical"]:::open
   C03 -. "sustrato" .-> N
   C02 -. "sustrato" .-> N
@@ -23,10 +25,10 @@ flowchart TD
   C01 --> C09["09 · TEP + TVP<br/>hipercoagulabilidad"]:::ok
   C01 --> C10["10 · «Demencia rápidamente progresiva»<br/>¿causa endocrina reversible?"]:::warn
   C01 --> C11["11 · Inmunosupresión<br/>linfopenia · ITU · tos"]:::ok
-  C05["05 · Cushing ectópico ACTH"]:::warn -. "rival: ACTH suprimida" .-> C01
+  C05["05 · Cushing ectópico ACTH"]:::bad -. "rival: ACTH suprimida" .-> C01
   C06["06 · Metástasis / feocromocitoma"]:::warn -. "rival de la masa" .-> N
   C07["07 · Hiperaldosteronismo primario"]:::bad -. "rival de la hipoK" .-> C04
-  C08["08 · Hipopotasemia farmacológica"]:::warn -. "rival de la hipoK" .-> C04
+  C08["08 · Hipopotasemia farmacológica"]:::bad -. "rival de la hipoK" .-> C04
   classDef src fill:#EDE9FE,stroke:#7C3AED,color:#3B0764,stroke-width:2px
   classDef ok fill:#DCFCE7,stroke:#15803D,color:#14532D
   classDef open fill:#E0F2FE,stroke:#0369A1,color:#0C4A6E
@@ -42,42 +44,42 @@ _Verde: reforzada · azul: en investigación · ámbar: debilitada · rojo: desc
 
 | Nº | Línea | Estado | Confianza | Clave |
 |----|-------|--------|-----------|-------|
-| 01 | [Síndrome de Cushing ACTH-independiente](01-cushing-acth-independiente.md) | reforzada | media | Cortisol 25,6 con ACTH 3,2; explica hipoK, DM, debilidad, linfopenia, TEV y deterioro. Falta la prueba de supresión |
-| 04 | [Exceso mineralocorticoide no aldosterónico](04-exceso-mineralocorticoide-no-aldosteronico.md) | reforzada | media-alta (mecanismo) | Renina y aldosterona bajas pese a IECA: el cortisol satura la 11β-HSD2; DOC como alternativa |
+| 01 | [Síndrome de Cushing ACTH-independiente](01-cushing-acth-independiente.md) | reforzada | alta | Cushing ACTH-independiente suprarrenal, confirmado por el clínico; grado (manifiesto o MACS) por documentar |
+| 04 | [Exceso mineralocorticoide no aldosterónico](04-exceso-mineralocorticoide-no-aldosteronico.md) | reforzada | alta (mecanismo) | El cortisol satura la 11β-HSD2; DOC solo como cofactor si es un carcinoma |
 | 07 | [Hiperaldosteronismo primario](07-hiperaldosteronismo-primario.md) | descartada | alta | Aldosterona 1 con renina baja: lo contrario de un HAP (reserva: unidades) |
 
 ### 🎗️ Tumoral / neoplásica
 
 | Nº | Línea | Estado | Confianza | Clave |
 |----|-------|--------|-----------|-------|
-| 03 | [Adenoma productor de cortisol](03-adenoma-productor-cortisol.md) | en investigación | media | Probable por tamaño; improbable por comportamiento: crecimiento ≥2,3 mm/año y hipoK solo en ~8 % de los Cushing por adenoma |
-| 02 | [Carcinoma adrenocortical](02-carcinoma-adrenocortical.md) | en investigación | media-baja | HipoK en ~81 % de los Cushing por ACC, crecimiento y ritmo compatibles; en contra, los 3,3 cm. No biopsiar |
-| 05 | [Cushing ectópico (ACTH)](05-cushing-ectopico-acth.md) | debilitada | baja | ACTH 3,2 suprimida; repetirla con unidades para cerrarla |
-| 06 | [Metástasis, feocromocitoma y otras masas](06-metastasis-feocromocitoma-otras-masas.md) | debilitada | baja | Metanefrinas normales; ninguna lesión no cortical da hipercortisolismo |
+| 03 | [Adenoma productor de cortisol](03-adenoma-productor-cortisol.md) | reforzada | media | Sustrato más probable: tamaño, frecuencia y edad. En contra, crecimiento y ritmo |
+| 02 | [Carcinoma adrenocortical](02-carcinoma-adrenocortical.md) | en investigación | media-baja | 4–25 % de los Cushing suprarrenales, pero raro a los 87 años y con 3,3 cm. Lo decide la TC sin contraste |
+| 05 | [Cushing ectópico (ACTH)](05-cushing-ectopico-acth.md) | descartada | muy baja | Cushing confirmado + ACTH suprimida; solo reabre si la ACTH estuviera en pmol/L |
+| 06 | [Metástasis, feocromocitoma y otras masas](06-metastasis-feocromocitoma-otras-masas.md) | debilitada | muy baja | Solo como colisión o coexistencia (PSA 0,38) |
 
 ### 🩸 Vascular / trombótica
 
 | Nº | Línea | Estado | Confianza | Clave |
 |----|-------|--------|-----------|-------|
-| 09 | [Tromboembolismo e hipercoagulabilidad](09-tromboembolismo-hipercoagulabilidad.md) | reforzada | media | TEV multifactorial con el Cushing como factor persistente; síncope por TEP |
+| 09 | [Tromboembolismo e hipercoagulabilidad](09-tromboembolismo-hipercoagulabilidad.md) | reforzada | alta-media | TEV multifactorial; el Cushing obliga a anticoagular hasta curarlo y 3 meses después |
 
 ### 💊 Farmacológica / tóxica
 
 | Nº | Línea | Estado | Confianza | Clave |
 |----|-------|--------|-----------|-------|
-| 08 | [Hipopotasemia farmacológica](08-hipopotasemia-farmacologica.md) | debilitada | baja | Ningún fármaco listado da hipoK con renina baja; preguntar por corticoides y regaliz |
+| 08 | [Hipopotasemia farmacológica](08-hipopotasemia-farmacologica.md) | descartada | alta (descarte) | La hipoK la explica el Cushing; excluir corticoides exógenos sigue siendo obligatorio |
 
 ### 🧠 Neurológica / funcional
 
 | Nº | Línea | Estado | Confianza | Clave |
 |----|-------|--------|-----------|-------|
-| 10 | [Demencia rápidamente progresiva](10-demencia-rapidamente-progresiva.md) | debilitada | media | DFT «probable» sin neuroimagen que la sostenga; estudio de demencia rápida incompleto (RM, LCR, EEG) |
+| 10 | [Demencia rápidamente progresiva](10-demencia-rapidamente-progresiva.md) | debilitada | media-alta | DFT «probable» a revisar tras tratar el Cushing; mejoría probable pero parcial |
 
 ### 🦠 Infecciosa
 
 | Nº | Línea | Estado | Confianza | Clave |
 |----|-------|--------|-----------|-------|
-| 11 | [Infección granulomatosa e inmunosupresión](11-infeccion-granulomatosa-inmunosupresion.md) | reforzada | media | La inmunosupresión, como consecuencia del cortisol. Como causa del nódulo no se sostiene: TB y micosis dan insuficiencia bilateral |
+| 11 | [Infección granulomatosa e inmunosupresión](11-infeccion-granulomatosa-inmunosupresion.md) | reforzada | alta | Inmunosupresión por el Cushing: cotrimoxazol antes de bajar el cortisol. Infección del nódulo: no |
 
 ### 🛡️ Autoinmune y 🧬 genética — sin línea propia
 

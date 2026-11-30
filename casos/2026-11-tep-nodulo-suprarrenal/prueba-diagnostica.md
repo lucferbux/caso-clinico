@@ -1,33 +1,36 @@
 # Prueba diagnóstica — qué pedir ante «Se solicita prueba diagnóstica»
 
-> Documento de apoyo (no es una línea de investigación). Responde a la pregunta literal del caso con el algoritmo endocrinológico del nódulo suprarrenal con sospecha de hipercortisolismo ACTH-independiente, y propone 2–3 respuestas defendibles ordenadas. Datos del paciente solo de [case-clinic.md](case-clinic.md). **Fecha:** 2026-11-26.
+> Documento de apoyo (no es una línea de investigación). Responde a la pregunta literal del caso con el algoritmo endocrinológico del nódulo suprarrenal con sospecha de hipercortisolismo ACTH-independiente, y propone una respuesta principal con sus alternativas. Datos del paciente solo de [case-clinic.md](case-clinic.md). **Fecha:** 2026-11-26 · **actualizado:** 2026-11-30 (ronda 4: el equipo responsable orienta el caso como síndrome de Cushing `[clínico]`; §6 reescrita).
+
+## Respuesta en una frase
+
+> **Test de supresión nocturna con 1 mg de dexametasona** (con dexametasona sérica), que confirma el hipercortisolismo y, con la ACTH ya suprimida, define un **Cushing suprarrenal**, acompañado de un **TC suprarrenal sin contraste** que caracteriza el nódulo (homogéneo y ≤10 UH = adenoma). `[ref: REF-020, REF-089]`
+
+_Si la pregunta se refiere a la prueba que identifica la **causa** (el síndrome ya se da por hecho), la respuesta es el TC suprarrenal sin contraste. La ACTH-independencia ya está demostrada en lo esencial (ACTH 3,2 `[caso]`). Justificación en §6._
 
 ## Algoritmo diagnóstico
 
 ```mermaid
 flowchart TD
-    A["Nódulo suprarrenal derecho 3,3 cm, nuevo desde 2016"] --> B["Metanefrinas normales: feocromocitoma improbable"]
-    A --> C["Cortisol 25,6 con ACTH 3,2: sospecha de hipercortisolismo"]
-    C --> D["Confirmar autonomía: supresión con 1 mg de dexametasona"]
-    D -->|"cortisol hasta 1,8 µg/dL"| E["Excluye exceso de cortisol"]
-    D -->|"cortisol 1,9 a 5 µg/dL"| F["Secreción autónoma leve MACS"]
-    D -->|"cortisol > 5 µg/dL"| G["Hipercortisolismo autónomo franco"]
-    G --> H["ACTH repetida < 10 pg/mL y DHEA-S baja: origen suprarrenal"]
-    F --> H
-    D -.->|"dudoso o discordante"| D2["Segunda prueba: CLU 24 h o cortisol salival nocturno, con limitaciones"]
-    A --> I["TC suprarrenal sin contraste"]
-    I -->|"HU hasta 10 y homogéneo"| J["Adenoma benigno"]
-    I -->|"HU > 10 o heterogeneo"| K["Indeterminado"]
-    K --> L["RM desplazamiento químico o FDG-PET TC"]
-    K --> M["Perfil de esteroides: DHEA-S, 11-desoxicortisol, DOC, andrógenos, metabolómica urinaria"]
-    L --> N["Comité multidisciplinar"]
-    M --> N
-    J --> N
-    H --> N
-    N --> O["Cirugía segun riesgo y estado general; NO biopsia si sospecha de carcinoma"]
+    A["DM de novo, alcalosis hipopotasémica, debilidad y ETV, con nódulo suprarrenal derecho de 3,3 cm nuevo desde 2016"] --> Q1
+    Q1["Paso 1: ¿hay hipercortisolismo? PRUEBA PRINCIPAL: supresión con 1 mg de dexametasona más dexametasona sérica"]
+    Q1 -->|"cortisol hasta 1,8 µg/dL"| N1["Excluye el exceso de cortisol: reabrir el diferencial de la hipopotasemia"]
+    Q1 -->|"cortisol 1,9 a 5 µg/dL"| N2["MACS: no explica la hipopotasemia; buscar un cofactor"]
+    Q1 -->|"cortisol mayor de 5 µg/dL con clínica"| Q2
+    Q1 -.->|"dudoso o en fase aguda"| R["Repetir en situación estable; segunda prueba: CLU con sondaje o cortisol nocturno"]
+    Q2["Paso 2: ¿es ACTH-independiente? Ya consta ACTH 3,2: confirmar unidades, repetir en frío y añadir DHEA-S"]
+    Q2 -->|"ACTH menor de 5 pg/mL"| Q3
+    Q2 -.->|"ACTH mayor de 15 pg/mL"| E["Reabrir el Cushing ectópico, línea 05"]
+    Q3["Paso 3: ¿qué es la lesión? TC suprarrenal sin contraste"]
+    Q3 -->|"homogéneo y hasta 10 UH"| AD["Adenoma productor de cortisol"]
+    Q3 -->|"más de 10 UH o heterogéneo"| IND["Perfil de esteroides: 11-desoxicortisol, DHEA-S, DOC y andrógenos; RM o PET-FDG"]
+    IND -->|"perfil normal"| AD
+    IND -->|"precursores o andrógenos altos, más de 20 UH"| ACC["Sospecha de carcinoma: estadificar y NO biopsiar"]
+    AD --> C["Comité multidisciplinar: cirugía según edad, fragilidad y TEP reciente"]
+    ACC --> C
 ```
 
-_Lectura: las dos ramas (hormonal e imagen) se piden **a la vez**; convergen en el comité. Las cifras de corte son las de las guías citadas abajo; en el diagrama se omiten los símbolos por compatibilidad con Mermaid._
+_Lectura: el paso 1 es la prueba que pide la pregunta si se lee como «diagnóstico del síndrome»; el paso 3, si se lee como «diagnóstico de la lesión». En la práctica se piden **a la vez** y convergen en el comité. Las cifras de corte son las de las guías citadas abajo `[ref: REF-020, REF-089, REF-124]`; en el diagrama se escriben con palabras por compatibilidad con Mermaid._
 
 ## 1. Qué pide el caso y qué está ya hecho
 
@@ -107,31 +110,65 @@ _Lectura: las dos ramas (hormonal e imagen) se piden **a la vez**; convergen en 
 - **No pedir el cortisol salival nocturno como prueba principal** en un paciente con ritmo circadiano alterado y tumor suprarrenal `[ref: REF-089]`.
 - **No pedir un cociente aldosterona/renina ni pruebas de confirmación de hiperaldosteronismo:** con aldosterona 1 la vía está agotada `[caso]` (ver [[07-hiperaldosteronismo-primario]]) `[razonamiento clínico — no verificado]`.
 
-## 6. Propuesta de respuesta a «Se solicita prueba diagnóstica»
+## 6. Propuesta de respuesta a «Se solicita prueba diagnóstica» (reescrita en la ronda 4)
 
-### Opción A (recomendada): **TC suprarrenal dedicado sin contraste (más lavado si es indeterminado) + supresión nocturna con 1 mg de dexametasona, con dexametasona sérica**
+**Dato nuevo.** El equipo responsable orienta el caso como **síndrome de Cushing** `[clínico]`. No se sabe qué prueba lo confirmó, su grado ni el sustrato del nódulo `[clínico]`. La pregunta del caso admite entonces **dos lecturas**, y la respuesta tiene que servir para las dos.
 
-- **Justificación:** es exactamente lo que la ESE 2023 pide para **todo** incidentaloma: imagen adrenal dedicada y DST 1 mg con corte 1,8 µg/dL (las metanefrinas ya están hechas) `[ref: REF-020]`. Ante sospecha de tumor adrenal, la DST es la prueba inicial `[ref: REF-089]`. Responde a las dos incógnitas del caso: si hay autonomía del cortisol y si la masa es benigna.
-- **A favor en este paciente:** la DST es barata, se hace en planta en una noche, no depende de recoger orina (incontinencia) ni del ritmo circadiano (demencia) `[caso]`; su VPN es alto `[ref: REF-089]`. La TC sin contraste tiene buena disponibilidad, es rápida (tolerable con agitación) y una lesión ≤10 HU zanja la benignidad `[ref: REF-020]`.
-- **En contra:** posibles falsos positivos por **edad** `[ref: REF-095]` y por **enfermedad aguda** o pseudo-Cushing `[ref: REF-089, REF-094]` → repetir en situación estable si sale positiva y la clínica es dudosa. La TC no distingue adenoma productor de carcinoma si la lesión es indeterminada (>10 HU): el 31 % de los adenomas mide ≥20 HU `[ref: REF-024]`.
+| Cómo se lee «prueba diagnóstica» | Qué pregunta responde | Prueba | Estado en el caso |
+|---|---|---|---|
+| **Diagnóstico del síndrome** | ¿Hay hipercortisolismo endógeno? | **Supresión con 1 mg de dexametasona** (alternativas: CLU, cortisol salival nocturno) | No hecha: solo un cortisol aislado sin hora `[caso]` |
+| Diagnóstico de la ACTH-independencia | ¿Es suprarrenal o dependiente de ACTH? | ACTH basal (más DHEA-S) | **Ya hecha:** ACTH 3,2 `[caso]` |
+| **Diagnóstico de la lesión** | ¿Qué es el nódulo: adenoma, carcinoma u otra cosa? | **TC suprarrenal sin contraste** (más RM, perfil de esteroides y PET si es indeterminado) | No hecha: solo angio-TC con contraste `[caso]` |
 
-### Opción B: **Confirmación bioquímica ampliada: DST 1 mg + ACTH basal repetida + DHEA-S + perfil de precursores (11-desoxicortisol, DOC, andrógenos) ± metabolómica esteroidea urinaria**
+### 6.1 Respuesta principal: supresión nocturna con 1 mg de dexametasona, con dexametasona sérica
 
-- **Justificación:** demuestra la ACTH-independencia (ACTH <10 pg/mL y DHEA-S baja en el hipercortisolismo suprarrenal `[ref: REF-090]`) y explica la **hipopotasemia con renina y aldosterona suprimidas** (cortisol masivo `[ref: REF-004]` frente a DOC tumoral `[ref: REF-096]`). Cribado de ACC por su «huella» esteroidea `[ref: REF-022, REF-093]`; la guía de ACC exige estudio hormonal completo `[ref: REF-021]`.
-- **A favor:** es la opción más **explicativa** (une DM, hipopotasemia, deterioro y masa) y ayuda a decidir entre [[03-adenoma-productor-cortisol]] y [[02-carcinoma-adrenocortical]] antes de la cirugía.
-- **En contra:** varias determinaciones son de laboratorio de referencia (DOC, metabolómica) y tardan; la DHEA-S fisiológicamente baja del anciano exige el cociente ajustado `[ref: REF-090]`; **no** caracteriza la imagen, así que no sustituye a la TC `[ref: REF-020]`. Como «una prueba» en examen, es menos nítida que la A.
+**Por qué es la principal:**
 
-### Opción C: **Si la TC sin contraste es indeterminada: RM con desplazamiento químico o FDG-PET/TC, y discusión en comité multidisciplinar (sin biopsia)**
+1. **Es la prueba que convierte la sospecha en el diagnóstico que da el clínico.** El cortisol 25,6 con ACTH 3,2 `[caso]` no basta. La guía pide una prueba de alta precisión, y una segunda si es anormal, antes de buscar la causa `[ref: REF-001]`. En pleno TEP, además, la enfermedad grave puede dar cortisol alto con ACTH baja `[ref: REF-094]`. La DST es lo que separa un Cushing de ese patrón de estrés.
+2. **Es la primera prueba cuando hay un tumor suprarrenal.** El consenso de 2021 dice que se empiece por la DST si se sospecha un Cushing de origen suprarrenal, y que el cortisol salival nocturno es menos específico en estos pacientes `[ref: REF-089]`. La ESE 2023 la pide en **todo** incidentaloma `[ref: REF-020]`.
+3. **Es la más sensible en el Cushing suprarrenal, que suele ser más leve.**
+   - En una cohorte moderna de 185 Cushing (60 % suprarrenales), la DST salió alterada en el 97,6 %, el cortisol salival nocturno en el 75,1 % y el CLU solo en el 58,0 % `[ref: REF-171]`. Esas cifras son del conjunto de la cohorte, no solo de los suprarrenales.
+   - En los suprarrenales, el CLU medio fue de 64,2 µg/24 h, con un límite normal de 45 `[ref: REF-171]`: un CLU normal no descarta un Cushing suprarrenal.
+4. **Es la que mejor se adapta al paciente** `[caso]`:
+   - no depende de recoger orina de 24 h, que la incontinencia urinaria y la dependencia total hacen poco fiable;
+   - no depende del ritmo circadiano, alterado por la demencia, el insomnio y la quetiapina de rescate;
+   - se hace en planta en una noche.
+5. **Su resultado ya decide el sustrato clínico:**
+   - **>5 µg/dL** con clínica y ACTH suprimida: Cushing suprarrenal, compatible con lo que orienta el equipo `[ref: REF-089]` `[clínico]`;
+   - **1,9-5 µg/dL**: MACS `[ref: REF-020]`, que **no** explicaría la alcalosis hipopotasémica ni el deterioro y obligaría a buscar otra causa ([[03-adenoma-productor-cortisol]]);
+   - **≤1,8 µg/dL**: excluye el exceso de cortisol `[ref: REF-089]`.
 
-- **Justificación:** la RM con desplazamiento químico identifica el adenoma rico en lípidos `[ref: REF-091, REF-092]`; la FDG-PET es la herramienta de resolución en lesiones indeterminadas o con neoplasia previa (próstata 1997) `[ref: REF-091, REF-092]`. Toda sospecha de ACC va a comité y, en su caso, a cirugía experta en bloque `[ref: REF-021]`.
-- **A favor:** evita la biopsia `[ref: REF-054, REF-092]` y distingue metástasis de lesión benigna si preocupa la próstata.
-- **En contra:** es un **segundo escalón**, no la primera prueba; la RM exige colaboración (demencia, agitación) `[caso]`; la PET es menos accesible y puede captar en adenomas funcionantes `[razonamiento clínico — no verificado]`. La decisión final pesará la edad (87 años), la dependencia total y el TEP reciente, como pide la ESE 2023: probabilidad de malignidad, grado de exceso hormonal, edad y estado general `[ref: REF-020]`.
+**Cautelas** (no cambian la elección, pero hay que decirlas):
+
+- Falsos positivos por la **edad** `[ref: REF-095]` y por la **enfermedad aguda** o un pseudo-Cushing `[ref: REF-089, REF-094]`. Si es posible, hacerla en situación estable tras el TEP.
+- Medir **dexametasona sérica** para descartar un metabolismo acelerado de la dexametasona `[ref: REF-089]`. En el tratamiento del paciente no figura ninguno de los inductores clásicos del CYP3A4 `[caso]` `[razonamiento clínico — no verificado]`.
+- Una sola prueba no basta según la guía `[ref: REF-001]`. La segunda puede ser un CLU con sondaje, más útil para **cuantificar** la intensidad (relación con la hipopotasemia `[ref: REF-004]`) que para diagnosticar `[ref: REF-171]`.
+
+### 6.2 Si la pregunta es por la lesión: TC suprarrenal sin contraste
+
+- **Cuándo es esta la respuesta:** si el examinador da el Cushing por confirmado y pregunta qué prueba diagnostica su **causa** `[clínico]`.
+- **Por qué:** una lesión homogénea con ≤10 UH en TC sin contraste es benigna sea cual sea el tamaño `[ref: REF-020]`. Todos los ACC tenían ≥20 UH `[ref: REF-024]`. Por el antecedente de cáncer de próstata se usa el corte de 10 UH `[ref: REF-091]`. **Es el dato que cierra la discusión adenoma frente a carcinoma**, que la ronda 4 deja así: adenoma más probable, carcinoma minoritario pero real ([[02-carcinoma-adrenocortical]], [[03-adenoma-productor-cortisol]]).
+- **Qué más aporta:** la heterogeneidad haría pensar en un tumor de colisión con una metástasis ([[06-metastasis-feocromocitoma-otras-masas]]), y en ese contexto el lavado no es fiable `[ref: REF-172]`.
+- **Límite:** si la lesión mide >10 UH, la TC no basta. El 31 % de los adenomas mide ≥20 UH `[ref: REF-024]`. Siguen la RM con desplazamiento químico o la PET-FDG `[ref: REF-091, REF-092]` y el perfil de esteroides (§4.2).
+
+### 6.3 La ACTH-independencia no es «la prueba» que falta
+
+- Con un Cushing confirmado `[clínico]`, una ACTH de 3,2 `[caso]` lo clasifica como suprarrenal: <5 pg/mL orienta a fuente suprarrenal y >15 pg/mL a ACTH-dependiente `[ref: REF-124]`. En una cohorte moderna, la ACTH media fue de 6,3 pg/mL en el Cushing suprarrenal y de 180 pg/mL en el ectópico `[ref: REF-171]`.
+- Solo hay que **leer las unidades del informe y repetir la ACTH en frío**, porque una ACTH suprimida debe confirmarse para excluir un error preanalítico `[ref: REF-124]`. Se añade la **DHEA-S** (baja en el hipercortisolismo suprarrenal `[ref: REF-090]`; alta haría pensar en un carcinoma `[ref: REF-103]`). Con eso, [[05-cushing-ectopico-acth]] queda descartada.
+
+### 6.4 Complementos que se piden a la vez (no son «la prueba»)
+
+- **Perfil de esteroides:** 11-desoxicortisol (el mejor discriminador entre carcinoma y adenoma `[ref: REF-109]`), DHEA-S, DOC, 17-OH-progesterona, androstenediona y, en un varón, 17β-estradiol `[ref: REF-106]`. En un varón de 87 años la cosecreción de andrógenos no se ve en la clínica, y la tienen entre la mitad y dos tercios de los carcinomas con Cushing `[ref: REF-166, REF-167]`. Por eso hay que medirla.
+- **Estadificación** solo si la TC o el perfil sugieren un carcinoma. **Sin biopsia** `[ref: REF-028, REF-092]`.
 
 ### Frase defendible ante el clínico
 
-> «Pediría un **TC suprarrenal sin contraste** (con lavado si es indeterminado) y un **test de supresión con 1 mg de dexametasona** con dexametasona sérica, y añadiría ACTH repetida, DHEA-S y 11-desoxicortisol/DOC. Un cortisol de 25,6 con ACTH 3,2 extraído en pleno TEP no confirma un Cushing, porque la enfermedad aguda da exactamente ese patrón; pero la DM de novo, la alcalosis hipopotasémica con renina y aldosterona suprimidas y el deterioro de meses previos hacen muy probable un hipercortisolismo ACTH-independiente por una masa suprarrenal nueva. No biopsiaría: si la TC es sospechosa, irían RM o PET y comité.» `[ref: REF-089, REF-020, REF-090, REF-094]`
+> «Si el diagnóstico es un síndrome de Cushing, la prueba que lo establece en un paciente con un nódulo suprarrenal es la **supresión nocturna con 1 mg de dexametasona**, con dexametasona sérica. Es la primera prueba en el tumor suprarrenal, la más sensible en el Cushing suprarrenal y la única factible en un paciente incontinente y con el ritmo circadiano alterado. El cortisol de 25,6 extraído en pleno TEP no basta, porque la enfermedad aguda da el mismo patrón. La ACTH de 3,2 ya lo sitúa en la suprarrenal: solo hay que repetirla con unidades y añadir DHEA-S. Si la pregunta es por la lesión, pediría un **TC suprarrenal sin contraste**: con ≤10 UH es un adenoma; si no, perfil de esteroides, RM o PET y comité, sin biopsia.» `[ref: REF-001, REF-020, REF-089, REF-094, REF-124, REF-171]`
 
-**Confianza en la opción A como respuesta esperada:** **media-alta**. Es lo que dictan las guías ante cualquier incidentaloma `[ref: REF-020]`. La incertidumbre es si el examinador busca la prueba **hormonal** (DST) o la de **imagen** (TC sin contraste); la opción A da ambas.
+**Confianza:**
+
+- **Media** en que la DST sea, exactamente, la prueba que espera el examinador. No sabemos qué prueba hizo el equipo responsable `[clínico]`.
+- **Alta** en que la pareja DST + TC sin contraste cubre las dos lecturas de la pregunta y es lo que dictan las guías `[ref: REF-020, REF-089]`.
 
 ## Búsquedas realizadas
 
@@ -151,11 +188,17 @@ _Lectura: las dos ramas (hormonal e imagen) se piden **a la vez**; convergen en 
 | 2026-11-26 | NCBI esearch pubmed | `hypokalemia Cushing syndrome 11beta-hydroxysteroid dehydrogenase` | 15 | [[referencias#REF-004]] / [[referencias#REF-097]] |
 | 2026-11-26 | NCBI esearch pubmed | `deoxycorticosterone secreting adrenocortical carcinoma hypokalemia` | 15 | [[referencias#REF-096]] |
 | 2026-11-26 | NCBI esearch pubmed | `dexamethasone suppression test elderly adrenal incidentaloma` | 157 | [[referencias#REF-095]] |
+| 2026-11-30 (R4) | Europe PMC /search + /fullTextXML | `("late-night salivary cortisol" OR "late night salivary cortisol") AND ("adrenal Cushing" OR "ACTH-independent" OR "adrenal CS") AND (sensitivity) AND (dexamethasone OR "urinary free cortisol")` → `PMC13043494` | 184 | [[referencias#REF-171]] |
+| 2026-11-30 (R4) | Europe PMC /search | `TITLE:"poor outcome of cortisol-secreting tumors"` y `ABSTRACT:"adrenocortical carcinoma" AND ABSTRACT:"cortisol and androgen" …` | 1 / 6 | [[referencias#REF-166]] / [[referencias#REF-167]] |
+| 2026-11-30 (R4) | Europe PMC /search + NCBI efetch | `TITLE:(collision) AND TITLE:(adrenal) AND (review OR systematic OR "literature review")` | 13 | [[referencias#REF-172]] |
 
 _No recuperados (no citados):_ textos completos de las guías ESE 2016/2023 y ACC 2018 (solo abstract), de la guía Endocrine Society 2008 (solo abstract) y del «Approach to the Patient With Adrenal Incidentaloma» (JCEM 2021, PMC8530736: BioC sin resultado). Las recomendaciones de esas guías que van más allá del abstract (p. ej., la recomendación explícita de la ESE contra la biopsia) **no se citan**; se sostienen con [[referencias#REF-054]] y [[referencias#REF-092]].
 
 ## Referencias clave
 
+- [[referencias#REF-171]] — Ronda 4: en el Cushing moderno (60 % suprarrenal), DST alterada en el 97,6 %, CLU en el 58 %; ACTH media de 6,3 pg/mL en el suprarrenal.
+- [[referencias#REF-166]] / [[referencias#REF-167]] — Ronda 4: entre la mitad y dos tercios de los carcinomas con Cushing cosecretan andrógenos.
+- [[referencias#REF-124]] — ACTH <5 pg/mL suprarrenal, >15 pg/mL dependiente; confirmar una ACTH suprimida.
 - [[referencias#REF-020]] — ESE 2023 incidentaloma: imagen dedicada, ≤10 HU, DST 1 mg con corte 1,8, MACS.
 - [[referencias#REF-089]] — Consenso 2021: umbrales 1,8/5, falsos positivos por fármacos o pseudo-Cushing, DST primero en tumor adrenal.
 - [[referencias#REF-001]] — Endocrine Society 2008: dos pruebas concordantes antes de buscar la causa.

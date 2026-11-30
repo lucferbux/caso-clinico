@@ -3,8 +3,8 @@
 ## Estado
 
 - **Estado:** reforzada
-- **Confianza:** media _(sin cambio en la ronda 2, pero más blindada: el estrés agudo y el pseudo-Cushing ya no explican la ACTH <5 pg/mL ni la renina suprimida. Sube a alta con un test de cribado anormal —1 mg de dexametasona, cortisol libre urinario o salival nocturno— y una ACTH matutina repetida con unidades y bien procesada. Su punto débil residual son las **unidades**: si la ACTH estuviera en pmol/L o la renina fuera actividad en ng/mL/h, la lectura cambia; ver «Unidades: tabla de escenarios»)_
-- **Última actualización:** 2026-11-26 (ronda 2)
+- **Confianza:** **alta** para el síndrome (hipercortisolismo endógeno ACTH-independiente de origen suprarrenal) _(ronda 4: el equipo responsable orienta a **síndrome de Cushing** `[clínico]`, y ese diagnóstico es coherente con la ACTH suprimida, la renina y aldosterona bajas pese al IECA, la DM de novo, la ETV, la clínica neuropsiquiátrica y el nódulo nuevo `[caso]`. **Lo que falta** y mantiene abiertas partes de la línea: (1) el **grado** —Cushing manifiesto frente a MACS, y si es «grave» según los criterios publicados—; (2) el **sustrato** —adenoma frente a carcinoma, ver [[02-carcinoma-adrenocortical]] y [[03-adenoma-productor-cortisol]]—; (3) la prueba concreta y la **exclusión documentada del corticoide exógeno**. Ver «Ronda 4»)_
+- **Última actualización:** 2026-11-30 (ronda 4)
 
 ## Hipótesis
 
@@ -174,6 +174,16 @@ flowchart TD
 | 2026-11-26 | Europe PMC /search + fullTextXML | `AUTH:"Araujo-Castro M" AND (aldosteronism OR aldosteronismo) AND OPEN_ACCESS:Y` → `PMC10940345` | 15 | [[referencias#REF-129]] |
 | 2026-11-26 | Europe PMC /search | `TITLE:"cortisol" AND TITLE:"immunoassay" AND (TITLE:"cross-reactivity" OR TITLE:"interference") AND (prednisolone OR steroid)` | 1 | [[referencias#REF-115]] |
 | 2026-11-26 | NCBI efetch (pubmed) + Crossref + elsevier.es | `27780614` → DOI 10.1016/j.nrl.2016.09.007 → PII S0213485316302122 (texto completo en español) | 1 | [[referencias#REF-009]] |
+| 2026-11-30 | NCBI efetch (db=pmc) + Europe PMC fullTextXML | `PMC2386281` (guía 2008: tabla de signos discriminantes) | — | (sin texto completo accesible; solo el abstract de [[referencias#REF-001]]) |
+| 2026-11-30 | Europe PMC /search + fullTextXML | `"facial plethora" "proximal myopathy" "easy bruising" striae discriminat* Cushing review` → `PMC9681610`, `PMC12031983` | 21 | [[referencias#REF-159]] / [[referencias#REF-160]] |
+| 2026-11-30 | NCBI BioC (pmcoa) | `PMC8743006` (consenso 2021; grep «exogenous», «severe», «hypokalemia», «life-threatening») | — | [[referencias#REF-089]] |
+| 2026-11-30 | Europe PMC /search + fullTextXML | `"severe Cushing" (hypokalemia OR hypokalaemia) (definition OR defined) urinary free cortisol` → `PMC11920866`, `PMC13053458` | 7 | [[referencias#REF-161]] / [[referencias#REF-164]] |
+| 2026-11-30 | Europe PMC /search | `TITLE:"severe" AND TITLE:"Cushing" AND (TITLE:management OR TITLE:emergency OR TITLE:treatment)` | 9 | (casos y protocolos de etomidato; sin refs nuevas de mayor nivel) |
+| 2026-11-30 | Europe PMC /search | `TITLE:"hypercortisolism" AND (TITLE:"severe" OR TITLE:"life-threatening") AND PUB_TYPE:"Review"` | 1 | [[referencias#REF-165]] |
+| 2026-11-30 | Europe PMC /search | `AUTH:"Young J" AND TITLE:"ectopic ACTH" AND TITLE:"operational"` | 1 | (ectópico; no se cita) |
+| 2026-11-30 | NCBI esearch + efetch (pubmed) | `severe cushing's syndrome[ti] AND consensus[ti]` | 1 | [[referencias#REF-162]] |
+| 2026-11-30 | Europe PMC /search | `TITLE:"Cushing" AND (TITLE:mortality OR TITLE:survival) AND (hypokalemia OR "severe hypercortisolism") AND (cohort OR registry)` | 2 | [[referencias#REF-163]] |
+| 2026-11-30 | Europe PMC /search | `TITLE:(hypokalemia OR hypokalaemia) AND TITLE:"Cushing" AND (prevalence OR "urinary free cortisol" OR severity)` | 1 | (caso clínico; sin refs útiles) |
 
 ## Evidencia de literatura
 
@@ -214,6 +224,8 @@ flowchart TD
 - Conversiones y umbrales de renina y aldosterona — `[ref: REF-127, REF-128]` ([[referencias#REF-127]] / [[referencias#REF-128]]). Unidades de un registro español multicéntrico — `[ref: REF-129]` ([[referencias#REF-129]]). Reactividad cruzada de la prednisolona y el 11-desoxicortisol en el inmunoanálisis de cortisol — `[ref: REF-115]` ([[referencias#REF-115]]).
 
 ## Síntesis de la línea
+
+**Ronda 4 (2026-11-30): reforzada, confianza alta.** El equipo responsable orienta a **síndrome de Cushing** `[clínico]`. Con la ACTH suprimida `[caso]`, eso sitúa el origen en la suprarrenal, y el diagnóstico cuadra con los datos del caso (ver la tabla de criterios de la sección «Ronda 4»). La confirmación cierra el «¿hay hipercortisolismo?», pero deja tres preguntas abiertas: el **grado** (manifiesto frente a MACS; ¿grave?), el **sustrato** (adenoma frente a carcinoma) y la **exclusión documentada del corticoide exógeno**. Por criterios bioquímicos publicados, con los datos disponibles, **no se puede llamar «grave»**: cortisol 25,6 µg/dL frente al umbral >41, K 3,2 frente a <3,0 y sin CLU. Por el criterio clínico de complicaciones graves (TEP con sobrecarga derecha, debilidad progresiva hasta la dependencia), en cambio, **sí podría cumplirlo** `[ref: REF-161, REF-162, REF-164]`. Lo que sigue es el texto de las rondas 1–3, que se conserva.
 
 **Reforzada; es la mejor candidata a síndrome unificador.** Ninguna otra línea explica a la vez: (1) la **ACTH suprimida con cortisol no bajo**, (2) la **alcalosis hipopotasémica con renina y aldosterona bajas** (cortisol como mineralocorticoide por saturación de la 11β-HSD2 `[ref: REF-004, REF-005]`), (3) la **diabetes de novo**, la **debilidad**, la **linfopenia con neutrofilia** `[ref: REF-003, REF-013]`, (4) el **deterioro cognitivo-conductual subagudo**, potencialmente reversible `[ref: REF-006, REF-007, REF-010]`, y (5) el **TEP/TVP** `[ref: REF-002, REF-011]`, todo ello con un **nódulo suprarrenal nuevo de 3,3 cm** como fuente. La ausencia de fenotipo cushingoide no la debilita: es lo típico a los 87 años `[ref: REF-011, REF-012]`.
 
@@ -258,3 +270,91 @@ En la ronda 1 solo se tenía el título. El texto completo de la versión españ
 - **Nuevos antagonistas analíticos:** una ACTH falsamente baja por error preanalítico `[ref: REF-124]` y la reactividad cruzada de la prednisolona o el 11-desoxicortisol en el inmunoanálisis de cortisol `[ref: REF-115]`.
 - **REF-009:** recuperado el texto completo, precedente directo de la demencia frontotemporal reversible con hipopotasemia y alcalosis.
 - **Prueba nueva de coste cero:** leer el informe original del laboratorio (unidades, hora, técnica) y la hoja de administración de fármacos.
+
+## Ronda 4 (2026-11-30) — con el Cushing confirmado por el clínico
+
+**Dato nuevo:** el equipo responsable orienta, de forma verbal y pendiente de confirmar por escrito, a que el diagnóstico es un **síndrome de Cushing** `[clínico]`. No sabemos el grado, el sustrato del nódulo ni qué prueba se hizo `[caso]`. Esta sección **valida** ese diagnóstico contra los datos del caso. No da por hechos los resultados que no conocemos.
+
+### 1. Criterios y signos del síndrome de Cushing frente al caso
+
+**Marco.** La guía de la Endocrine Society de 2008 recomienda estudiar el Cushing en pacientes con rasgos «multiple and progressive», «particularly those with a high discriminatory value», y en el incidentaloma suprarrenal `[ref: REF-001]`. Según la revisión de 2025 que la resume, los signos de alto valor discriminante son: «easy bruising, facial plethora, proximal myopathy, purple striae with width > 1 cm». Lo inusual para la edad incluye la osteoporosis y la HTA `[ref: REF-160]`. Una revisión «Approach to the Patient» de 2022 añade como característicos «ecchymoses, proximal myopathy, wide reddish-purple striae, facial plethora, recurrent infections, and osteopenia» `[ref: REF-159]`. El consenso de 2021 describe la miopatía así: «Proximal myopathy, with impaired stair climbing and straightening up, are characteristic of CS myopathy» `[ref: REF-089]`. La DM, la HTA, la obesidad y la dislipemia son «very frequent in patients with overt CS, but also in the general population and therefore poorly discriminating» `[ref: REF-160]`.
+
+| Signo / criterio | Valor discriminante | Prevalencia en el Cushing `[ref: REF-159]` | Dato del caso `[caso]` | Estado |
+|---|---|---|---|---|
+| **Plétora facial** | Alto `[ref: REF-160]` | 70–90 % | En Urgencias: «Normocoloración de piel y mucosas» | **No consta.** La descripción va más bien en contra, pero no se exploró de forma dirigida |
+| **Estrías rojo-violáceas >1 cm** | Alto `[ref: REF-160]` | 44–50 % | No se mencionan | **No consta** |
+| **Hematomas fáciles / equimosis** | Alto `[ref: REF-160]` | 35–65 % | Solo un hematoma frontal **postraumático** | **No consta.** El hematoma tiene una causa traumática |
+| **Miopatía proximal** | Alto `[ref: REF-160, REF-089]` | Debilidad o atrofia: 60–82 % | **Debilidad generalizada** durante 4 meses, ya no deambula, CK 46. Pero la exploración dice «Fuerza conservada en ambos hemicuerpos» y no separa la fuerza proximal de la distal | **Compatible, no documentada.** La fuerza conservada en la exploración va parcialmente en contra |
+| Cara de luna, obesidad central, giba | Intermedio | Obesidad: 70–95 %; cara de luna: 81–90 % | Peso 80 kg, sin talla ni perímetro abdominal | **No consta** |
+| **Diabetes** | Bajo `[ref: REF-160]` | Intolerancia o DM: 45–70 % | **DM2 de novo** en abril de 2026, HbA1c 7,3 %. Glucosa 91 al ingreso | **Presente** |
+| **HTA** | Bajo; solo cuenta si es inusual para la edad `[ref: REF-160]` | 70–85 % | HTA **previa**; TA 147/97 con enalapril | **Presente**, pero antigua y poco específica a los 87 años |
+| **Hipopotasemia** | Hallazgo de laboratorio de los criterios japoneses `[ref: REF-003]` | Complicación aguda en el 13 % de los Cushing benignos `[ref: REF-163]` | **K 3,2**; alcalosis hipopotasémica repetida en abril y mayo; renina y aldosterona bajas pese al IECA | **Presente** |
+| **Osteoporosis / fracturas** | Intermedio; alto si es inusual para la edad `[ref: REF-159, REF-160]` | 40–70 % | Fractura nasal **traumática**; cifosis dorsal con cambios degenerativos; 25-OH-vitamina D 16,4; sin densitometría | **No consta** |
+| **Infecciones** | Las recurrentes son características `[ref: REF-159]` | 21–51 % | **ITU** en mayo de 2026. Tos seca con roncus, PCR 25,5, PCT 0,03 | **Presente pero débil:** una ITU y una tos sin filiar |
+| **ETV** | — | Alrededor del 20 % | **TEP bilateral + TVP** pese a la profilaxis previa | **Presente** |
+| **Alteraciones neuropsiquiátricas** | — | 70–85 % | «Ansiedad», alteraciones conductuales, «demencia rápidamente progresiva» | **Presente** |
+| Linfopenia, neutrofilia, APTT corto | Laboratorio `[ref: REF-003]` | — | Linfocitos 0,7; neutrófilos 8,1; APTT 27 | **Presente**, pero el TEP agudo la confunde |
+| Edema | Síntoma `[ref: REF-003]` | — | Edemas hasta el 1/3 distal en Urgencias; sin edema en planta | **Presente pero discordante** |
+| Atrofia cutánea, hirsutismo, libido | — | — | No se mencionan | **No consta** |
+
+**Lectura honesta**
+- De los **cuatro signos más discriminantes**, el caso **no documenta ninguno**. La debilidad es compatible con la miopatía, pero no consta que sea proximal. La plétora tiene incluso una descripción en contra («normocoloración»). Lo que sí está presente son las comorbilidades **poco discriminantes** (DM, HTA), las de laboratorio (hipoK con renina suprimida, linfopenia) y las complicaciones (ETV, clínica neuropsiquiátrica, ITU).
+- Ese es exactamente el **fenotipo del anciano**: menos signos cutáneos y más debilidad, diabetes, HTA y ETV `[ref: REF-011]`. Además, «Older patients may lack classic cushingoid features» `[ref: REF-012]`. La falta de signos **no refuta** el diagnóstico del clínico. Pero significa que el Cushing de este paciente se apoya en la **bioquímica** y en la **constelación de complicaciones**, no en la exploración.
+- **Contrapeso:** la MACS se define precisamente «without clinical signs of CS such as striae rubrae, bruising, lunaris face, muscle weakness» `[ref: REF-160]`. Con la exploración que consta, la frontera entre el Cushing manifiesto y la MACS **no se puede trazar clínicamente**. La trazan la DST y el CLU (ver el apartado 2, hipótesis B).
+- Para la defensa conviene pedir que se reexploren de forma dirigida la plétora, las estrías, las equimosis y la fuerza proximal (levantarse de la silla, subir escaleras) `[razonamiento clínico — no verificado]`.
+
+### 2. Qué significa la confirmación para las hipótesis rivales (revisión adversarial)
+
+| Hipótesis | Qué dice el diagnóstico del clínico | Estado tras la ronda 4 |
+|---|---|---|
+| **A · Hickam** (incidentaloma no funcionante + estrés + demencia neurodegenerativa + hipoK de otra causa + DM2 + ETV provocada) | Si hay síndrome de Cushing `[clínico]` con la ACTH suprimida `[caso]`, el nódulo **es funcionante**. El estrés agudo no fabrica un síndrome de meses con la renina suprimida (rondas 1–3) | **Cae como alternativa global.** Sobrevive como **Hickam parcial** a la hora de atribuir cada manifestación: el cortisol puede **agravar** una demencia y no explicarla entera `[ref: REF-010]`; la ETV tiene factores provocadores añadidos (ingreso, ITU, inmovilidad) `[ref: REF-081]`; la HTA es anterior `[caso]` |
+| **B · MACS** que contribuye pero no explica la hipoK | «Síndrome de Cushing» designa, en sentido estricto, el hipercortisolismo **manifiesto**. La MACS se define sin signos clínicos de Cushing `[ref: REF-160]` | **Debilitada, no descartada.** No sabemos el grado ni la prueba `[caso]`, el término se usa a veces de forma laxa, y los signos discriminantes no constan (apartado 1). Su argumento central se vuelve **en su contra**: una hipoK con renina suprimida y sin otra causa exige una producción de cortisol considerable `[ref: REF-004, REF-005]`, lo que encaja mejor con el Cushing manifiesto. La cierra un CLU elevado o una DST >5 µg/dL `[ref: REF-089]` |
+| **C · Glucocorticoide exógeno o artefacto** | El diagnóstico del clínico **no informa de si se excluyó**. Las guías empiezan por ahí: «After excluding exogenous glucocorticoid use» `[ref: REF-001]` e «Initial workup should start with excluding local and systemic corticosteroid use» `[ref: REF-159]` | **Viva, con probabilidad baja; hay que excluirla siempre.** Un corticoide sintético que no reacciona con el inmunoanálisis (dexametasona) suprimiría la ACTH **y bajaría** el cortisol medido. Para que cuadre el cortisol de 25,6 haría falta hidrocortisona o prednisolona, que sí tiene reactividad cruzada `[ref: REF-115]`. Ninguna consta en el tratamiento `[caso]`. Un nódulo **nuevo** sería entonces casual. **El artefacto por estrés** cae si el equipo confirmó con una prueba dinámica o con el CLU fuera de la fase aguda. No sabemos cuál hizo `[caso]` |
+| **D · Neoplasia prostática** (recidiva o metástasis suprarrenal con ETV paraneoplásica) | Una metástasis no produce cortisol. El Cushing ectópico del cáncer de próstata neuroendocrino cursa con la **ACTH alta** `[ref: REF-017, REF-018, REF-019]`, al contrario de la ACTH de 3,2 `[caso]` | **Cae como explicación del Cushing y del nódulo.** Lo más parsimonioso es que el nódulo sea la fuente del cortisol `[razonamiento clínico — no verificado]`. **Sigue viva como problema paralelo:** el PSA de 0,38 tras la cirugía está en la zona de la recidiva bioquímica `[ref: REF-114]` y puede sumar riesgo trombótico. Se sigue por su cuenta |
+
+**Corolario para otras líneas.** La ACTH suprimida y el diagnóstico de Cushing dejan prácticamente cerrado [[05-cushing-ectopico-acth]], salvo que la ACTH fuera un artefacto preanalítico `[ref: REF-124]`. La pregunta que pasa a mandar es la del **sustrato**: [[02-carcinoma-adrenocortical]] frente a [[03-adenoma-productor-cortisol]].
+
+### 3. Gravedad: ¿es un Cushing grave?
+
+**Definiciones publicadas**
+- Revisión sistemática de 2025: «elevated serum cortisol levels (>41 µg/dL or 1100 nmol/L, when not due to physiological causes) or a 24-hour urinary free cortisol (UFC) level exceeding 5 times the upper limit of normal, often accompanied by severe hypokalemia (<3.0 mmol/L) and recent-onset complications such as sepsis, opportunistic infections, uncontrolled hypertension, heart failure, uncontrolled hyperglycemia, ... acute psychosis, progressive debilitating myopathy, and thromboembolism». Muy grave si el CLU supera 10 veces el LSN `[ref: REF-161]`.
+- Consenso de la SEEN (2025): «UFC levels above five times the upper limit of normal **or** associated with severe complications of hypercortisolism» `[ref: REF-162]`.
+- Una serie española admite que se puede tener un Cushing grave por las complicaciones «and maintain UFC < 5 the ULN» `[ref: REF-164]`. La gravedad se juzga mejor con la evaluación simultánea del curso clínico, el cortisol y las comorbilidades `[ref: REF-165]`.
+- El consenso de 2021 (enfermedad de Cushing, extrapolable con cautela) habla de «severe CD who have potentially life-threatening metabolic, psychiatric, infectious, or cardiovascular/thromboembolic complications» `[ref: REF-089]`.
+
+**Aplicación al caso**
+
+| Criterio de gravedad | Umbral | Caso `[caso]` | ¿Lo cumple? |
+|---|---|---|---|
+| Cortisol sérico | >41 µg/dL `[ref: REF-161]` | 25,6, sin unidades ni hora | **No** (leído en µg/dL) |
+| CLU de 24 h | >5 × LSN; muy grave >10 × `[ref: REF-161, REF-162]` | No consta | **Desconocido.** Es el dato que decide |
+| Hipopotasemia grave | <3,0 mmol/L `[ref: REF-161]` | K 3,2 ahora; los valores de abril y mayo no constan | **No** con el dato disponible |
+| **Tromboembolismo** | Complicación grave `[ref: REF-161, REF-089]` | TEP bilateral con VD/VI 1,18, infartos, SatO₂ 80 %, troponina 1348 y TVP | **Sí** |
+| Miopatía progresiva e incapacitante | `[ref: REF-161]` | De independiente a no deambular en 4 meses; no consta que sea miopatía proximal | **Posible** |
+| Complicación neuropsiquiátrica grave | Psicosis aguda `[ref: REF-161]`; complicación «psychiatric» `[ref: REF-089]` | Alteraciones conductuales y deterioro rápido; no se describe psicosis | **Posible**, sin psicosis |
+| Hiperglucemia no controlada | `[ref: REF-161]` | HbA1c 7,3 %; glucosa 91 | **No** |
+| Sepsis o infección oportunista | `[ref: REF-161]` | ITU; PCT 0,03 | **No** |
+| HTA no controlada / insuficiencia cardiaca | `[ref: REF-161]` | 147/97 con un fármaco; FEVI 60–65 % (NT-proBNP alto, en contexto de TEP) | **No** atribuible |
+
+**Veredicto de gravedad.** Con los datos del caso, **no cumple los criterios bioquímicos** de Cushing grave: el cortisol está por debajo de 41, el K por encima de 3,0 y no hay CLU. **Sí cumple el brazo clínico** del consenso de la SEEN («or associated with severe complications»), por un **TEP con repercusión hemodinámica derecha**, y posiblemente por el deterioro motor y cognitivo progresivo `[ref: REF-162, REF-164]`. La formulación defendible es: **«síndrome de Cushing suprarrenal con complicaciones graves (ETV); grado bioquímico pendiente del CLU»**. No se debe decir «Cushing grave» sin más mientras no tengamos el CLU `[razonamiento clínico — no verificado]`.
+
+**¿Qué dice la hipoK con renina suprimida sobre el grado?**
+- La hipoK sigue a la **cantidad** de cortisol (CLU) y no a la ACTH `[ref: REF-004]`. El grado de déficit funcional de la 11β-HSD2 se correlaciona de forma inversa con el potasio `[ref: REF-005]`. Una hipoK de origen mineralocorticoide **sin otra causa** apunta, por tanto, a una producción de cortisol **no trivial**, más que a una MACS `[razonamiento clínico — no verificado]`.
+- En el Cushing suprarrenal **benigno** la hipoK es poco frecuente: 8,3 %, frente al 81,3 % en el ACC, que además tuvo un CLU de 21,1 frente a 3,7 veces el LSN `[ref: REF-103]`. Una hipoK marcada es más propia del ectópico `[ref: REF-036, REF-042]`. En el ACC con Cushing manifiesto, la hipoK predice de forma independiente la recidiva o la progresión, y «hypercortisolism intensity may serve as a marker of aggressive disease» `[ref: REF-105]`.
+- **Pero el K es de 3,2**, una hipoK leve. Encaja mejor con un Cushing suprarrenal de grado moderado que con el perfil del ACC muy secretor. La hipoK **eleva la sospecha** de una producción alta o de un ACC, pero **no la demuestra** (ver [[04-exceso-mineralocorticoide-no-aldosteronico]] y [[02-carcinoma-adrenocortical]]).
+
+**Riesgo asociado (para la defensa y el manejo)**
+- **Mortalidad y complicaciones agudas:** en una cohorte terciaria, el **40 % de los Cushing suprarrenales benignos** tuvo complicaciones agudas que obligaron a ingresar. Las más frecuentes fueron las infecciones (25 %), los eventos tromboembólicos (17 %) y la hipoK (13 %). El 23 % había ingresado **antes de que se sospechara** el Cushing. La HbA1c y el CLU se correlacionaron con el número de complicaciones. La mortalidad fue del 2,8 % en el Cushing benigno y del 59 % en el maligno `[ref: REF-163]`. El paciente encaja con ese patrón: varias visitas a Urgencias y dos ingresos antes del diagnóstico `[caso]`. La mortalidad del Cushing aumenta «owing to pulmonary emboli, infection» `[ref: REF-002]`.
+- **Infecciones:** HR de 4,9 `[ref: REF-066]`; las ITU tienen un OR de 5,1 en el Cushing y de 3,7 incluso en la MACS `[ref: REF-065]`. «Susceptibility of infection correlates with degree of hypercortisolism» `[ref: REF-159]`. La neumonía por *Pneumocystis* se asocia a un cortisol extremo y a la reconstitución inmune tras el tratamiento `[ref: REF-067]`. La profilaxis frente a *Pneumocystis* «should be considered for patients with severe CS» `[ref: REF-138]`.
+- **ETV:** OR de 17,82 frente a la población sana `[ref: REF-073]`; riesgo de 10 a 20 veces mayor, máximo en el periodo perioperatorio y que puede persistir 3–6 meses tras la remisión `[ref: REF-075]`; HR de 2,6 `[ref: REF-066]`. El consenso de la SEEN recomienda «thrombo- and infection prophylaxis» en el Cushing grave `[ref: REF-162]`.
+- **Consecuencia práctica:** el **grado** (CLU) decide la profilaxis frente a *Pneumocystis* y la intensidad y duración de la anticoagulación. Por eso hay que preguntarle al equipo el resultado concreto y no solo el diagnóstico `[razonamiento clínico — no verificado]`. El manejo se desarrolla en manejo.md.
+
+### 4. Qué falta (y qué hay que preguntar al equipo responsable)
+
+1. **Qué prueba confirmó el Cushing y con qué resultado:** cortisol tras 1 mg de dexametasona (con la dexametasona sérica), CLU (cuántas veces el LSN), cortisol salival nocturno. Con eso se fijan el **grado** (MACS / manifiesto / grave) y se cierra o se revive la hipótesis B `[ref: REF-089, REF-161]`.
+2. **Exclusión documentada del corticoide exógeno**, por todas las vías y en todos los ingresos, incluidos posibles pulsos en Neurología `[ref: REF-001, REF-159]`.
+3. **Sustrato:** TC sin contraste (UH), lavado y DHEA-S. Si la imagen es dudosa, perfil de esteroides, que incluye la DOC `[ref: REF-020, REF-090]`.
+4. **ACTH repetida bien procesada**, si no se ha hecho, para cerrar [[05-cushing-ectopico-acth]] `[ref: REF-124]`.
+5. **Reexploración dirigida** de los signos discriminantes (apartado 1).
+
+**Estado tras la ronda 4:** reforzada, **confianza alta** para el síndrome de Cushing ACTH-independiente de origen suprarrenal (confirmación del clínico + coherencia bioquímica y clínica). La confianza es **media** para el grado «manifiesto» y **baja** para «grave» por criterios bioquímicos. El sustrato sigue abierto. Referencias nuevas de esta ronda: [[referencias#REF-159]] / [[referencias#REF-160]] / [[referencias#REF-161]] / [[referencias#REF-162]] / [[referencias#REF-163]] / [[referencias#REF-164]] / [[referencias#REF-165]].

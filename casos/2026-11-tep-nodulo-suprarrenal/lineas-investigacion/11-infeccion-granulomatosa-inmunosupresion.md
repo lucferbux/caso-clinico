@@ -4,9 +4,9 @@
 
 ## Estado
 
-- **Estado:** (a) descartada como explicación del nódulo y del cuadro hormonal · (b) reforzada como **consecuencia** del hipercortisolismo (no como causa primaria)
-- **Confianza:** (a) media-alta para descartar · (b) media (falta confirmar el hipercortisolismo y estudiar la tos)
-- **Última actualización:** 2026-11-26
+- **Estado:** (a) descartada como explicación del nódulo y del cuadro hormonal · (b) reforzada como **consecuencia** del hipercortisolismo, ya confirmado por el equipo responsable `[clínico]`; pasa a ser sobre todo una línea de **prevención** (profilaxis de *Pneumocystis*, vacunas, IGRA)
+- **Confianza:** (a) alta para descartar (un nódulo que produce cortisol no es una adrenalitis granulomatosa) · (b) alta en que hay un riesgo infeccioso aumentado; media en la indicación de profilaxis de *Pneumocystis*, que depende del grado, aún no comunicado; la tos y el vidrio deslustrado siguen sin estudiar
+- **Última actualización:** 2026-11-30
 
 ## Hipótesis
 
@@ -75,6 +75,14 @@
 | 2026-11-26 | Europe PMC /search | `TITLE:("rapidly progressive dementia") AND TITLE:(autoimmune OR "Hashimoto")` | 6 | [[referencias#REF-071]] |
 | 2026-11-26 | Europe PMC /search | `TITLE:(genetics OR genetic OR germline) AND TITLE:("adrenal Cushing" OR "cortisol-producing adenoma" ...)` | 5 | [[referencias#REF-072]] |
 | 2026-11-26 | Europe PMC /search | `TITLE:(ARMC5) AND (review OR prevalence) AND (macronodular)` | 53 | (casos de hiperplasia macronodular bilateral; no aplicables a un nódulo unilateral) |
+| 2026-11-30 | NCBI esearch + efetch | `Pneumocystis[ti] AND (Cushing*[tiab] OR hypercortisolism[tiab])` | 18 | [[referencias#REF-193]] ([[referencias#REF-067]] ya registrada) |
+| 2026-11-30 | Europe PMC fullTextXML | `PMC5414011` (texto completo de REF-067: umbrales y momento de la profilaxis) | — | [[referencias#REF-067]] |
+| 2026-11-30 | NCBI esearch + efetch | `(infection*[ti] OR infectious[ti] OR opportunistic[ti]) AND (Cushing*[ti] OR hypercortisolism[ti])` | 57 | [[referencias#REF-194]] / [[referencias#REF-195]] |
+| 2026-11-30 | Europe PMC fullTextXML | `PMC12031848` (revisión de infecciones raras y trombosis en el Cushing) | — | [[referencias#REF-195]] |
+| 2026-11-30 | Europe PMC fullTextXML | `PMC13167195` (REF-138: vacunas y profilaxis) | — | [[referencias#REF-138]] |
+| 2026-11-30 | Europe PMC fullTextXML | `PMC8743006` (REF-089: búsqueda de profilaxis y vacunas) | — | (no recuperado: error 500) |
+| 2026-11-30 | NCBI esearch + efetch | `("interferon-gamma release assay"[tiab] OR QuantiFERON[tiab]) AND indeterminate[ti] AND (lymphopenia[tiab] OR corticosteroid*[tiab] OR glucocorticoid*[tiab])` | 23 | [[referencias#REF-196]] / [[referencias#REF-197]] |
+| 2026-11-30 | NCBI esearch + efetch | `hypokalemia[ti] AND Cushing*[ti]` | 28 | [[referencias#REF-198]] (la hipopotasemia como marcador de gravedad) |
 
 ## Evidencia de literatura
 
@@ -98,6 +106,8 @@
 - **Genética del Cushing suprarrenal** — `[ref: REF-072]` — "CPAs mainly harbor somatic pathogenic variants in PRKACA and CTNNB1" y "germline predisposition is frequent in children, while it is rare in adults." ([[referencias#REF-072]]).
 
 ## Síntesis de la línea
+
+> **Actualización de la ronda 4 (2026-11-30).** Con el Cushing confirmado `[clínico]`, la rama (b) se convierte en una línea de **prevención**. El Cushing suprarrenal duplica las hospitalizaciones por infección (HR 2,3) y el riesgo **persiste tras la remisión** `[ref: REF-194]`. La neumonía por *Pneumocystis* aparece sobre todo **al empezar a bajar el cortisol** (en una serie francesa, en todos los casos tras iniciar bloqueantes, con una mediana de 5,5 días) y mata a 1 de cada 5 `[ref: REF-193]`. Propuesta: **cotrimoxazol antes de empezar la metirapona o de operar**, porque la hipopotasemia y la linfopenia del caso sugieren un hipercortisolismo importante `[ref: REF-067, REF-138, REF-004]` `[razonamiento clínico — no verificado]`; vacunas frente a neumococo, gripe y SARS-CoV-2 `[ref: REF-138]`; e **IGRA** sabiendo que la linfopenia y el cortisol alto aumentan los resultados indeterminados `[ref: REF-197]`. Ver la sección «Ronda 4».
 
 **(a) Infección granulomatosa como causa del nódulo: descartada (confianza media-alta).** La TB y las micosis afectan a la suprarrenal de forma bilateral y dan **insuficiencia** `[ref: REF-062]`. Es el fenotipo antagonista de un nódulo unilateral con cortisol alto y ACTH suprimida `[caso]`. Los granulomas hepáticos calcificados son, con toda probabilidad, una **cicatriz de una exposición tuberculosa antigua** `[ref: REF-063]` `[razonamiento clínico — no verificado]`. Su importancia práctica es otra: en un paciente con hipercortisolismo, que además se va a anticoagular y quizá a operar, conviene hacer un **IGRA** y vigilar una posible reactivación `[razonamiento clínico — no verificado]`.
 
@@ -129,3 +139,72 @@
 **Categoría genética (para que no quede sin tratar).** Los adenomas productores de cortisol llevan sobre todo mutaciones **somáticas** (PRKACA, CTNNB1), no germinales. La predisposición germinal al carcinoma adrenocortical (Li-Fraumeni, Lynch, MEN1) es rara en adultos `[ref: REF-072]`. La hiperplasia macronodular por ARMC5 es **bilateral** `[ref: REF-072]`, y aquí hay un nódulo unilateral `[caso]`. Para un primer tumor suprarrenal a los 87 años, sin historia familiar referida `[caso]`, el rendimiento del estudio genético germinal es muy bajo `[razonamiento clínico — no verificado]`. Solo se replantearía si la histología fuera de carcinoma adrenocortical (MMR/Lynch, TP53), si apareciera enfermedad contralateral o si constaran antecedentes familiares.
 
 **Relación con otras líneas:** refuerza [[01-cushing-acth-independiente]] y [[03-adenoma-productor-cortisol]] frente a [[02-carcinoma-adrenocortical]] (pendiente de imagen). Comparte con [[09-tromboembolismo-hipercoagulabilidad]] el mismo mecanismo sistémico (riesgo de ETV y de infección en el Cushing `[ref: REF-066]`). El nódulo no granulomatoso queda tratado en [[06-metastasis-feocromocitoma-otras-masas]].
+
+## Ronda 4 (2026-11-30) — con el Cushing confirmado por el clínico
+
+**Dato nuevo.** El equipo responsable orienta el caso como **síndrome de Cushing** `[clínico]`, sin grado, sustrato ni prueba conocidos.
+
+**Consecuencias para la línea:**
+- **(a) Queda descartada con más firmeza.** Un nódulo que **produce** cortisol es lo contrario de una adrenalitis granulomatosa, que da insuficiencia `[ref: REF-062]`. Los granulomas hepáticos calcificados importan ahora solo como **riesgo de reactivación tuberculosa** `[razonamiento clínico — no verificado]`.
+- **(b) Deja de ser un argumento diagnóstico y pasa a ser un problema de manejo:** cuánto riesgo infeccioso tiene el paciente, cuándo empezar la profilaxis de *Pneumocystis*, qué vacunas poner y cómo interpretar el IGRA.
+
+### 1. Riesgo infeccioso con el Cushing confirmado
+
+- **Hospitalizaciones por infección.** En 609 Cushing frente a 3018 controles emparejados, seguidos unos 13 años: «Patients with Cushing's syndrome had a higher risk of infection-related hospitalization (HR 2.5, 95% CI 1.9-3.2), observed in both Cushing's disease (HR 3.8, 95% CI 2.5-5.7) and adrenal disease (HR 2.3, 95% CI 1.5-3.6)» `[ref: REF-194]`.
+  - Las más frecuentes fueron **respiratorias y genitourinarias**, y las oportunistas fueron más habituales (12,5 % frente a 5,6 %) `[ref: REF-194]`. Encaja con la ITU de mayo y la tos del caso `[caso]`.
+  - **El riesgo persiste tras la remisión** («Patients in remission remained at increased risk (HR 2.5, 95% CI 1.6-3.8)»), y la **edad avanzada** lo predice de forma independiente `[ref: REF-194]`.
+- Lo confirman las cohortes ya registradas: HR de 4,9 para infecciones `[ref: REF-066]`, y odds de ITU de 5,1 en el Cushing y de 3,7 en el MACS `[ref: REF-065]`.
+- **Infecciones habituales con un curso grave:** «Other, more common, agents -such as mybacterium [sic] tuberculosis , cytomegalovirus and Herpes Zooster virus- may present an uncommonly severe course in patients with Cushing's syndrome» `[ref: REF-195]`.
+- **El cortisol enmascara la infección:** fiebre y reactantes bajos (PCT 0,03 `[caso]`) no la excluyen `[razonamiento clínico — no verificado]`.
+
+### 2. Profilaxis de *Pneumocystis*: a quién y cuándo
+
+**Lo que dice la evidencia:**
+- **La revisión de tratamiento médico (2026):** la profilaxis con cotrimoxazol (800/160 mg 3 veces por semana o 400/80 mg al día) «should be considered for patients with severe CS» `[ref: REF-138]`.
+- **La revisión sistemática de van Halem** (texto completo, ronda 4) es más amplia: «we recommend PCP chemoprophylaxis for all patients diagnosed with Cushing's syndrome, especially those with high 24-h UFCs» · «a patient with Cushing's syndrome should preferably start PCP chemoprophylaxis before initiation of cortisol-lowering therapy» · «The duration of prophylaxis should be extended to the time that the effects of hypercortisolism on the immune system have waned» `[ref: REF-067]`. Estima que el número necesario para tratar «is probably <50» `[ref: REF-067]`. En su serie, los 4 pacientes con un CLU por encima de 10 000 nmol/24 h (más de 67 veces el límite) desarrollaron la neumonía `[ref: REF-067]`.
+- **La serie multicéntrica francesa (25 casos):** «In all patients, PcP onset followed introduction of cortisol blockers, at a median 5.5 days», sobre todo con **metirapona (88 %)**. El CLU superaba 10 veces el límite en el 85 %, el 84 % tenía un Cushing de origen neoplásico, 7 enfermaron **pese a la profilaxis** y el 20 % murió. Los autores concluyen que «Prophylaxis remains controversial, requiring comparative studies» `[ref: REF-193]`.
+
+**Qué significa para este paciente:**
+- **No sabemos el grado** `[clínico]`. Pero hay dos indicios de un hipercortisolismo importante `[razonamiento clínico — no verificado]`:
+  1. **Hipopotasemia repetida a pesar de un IECA** `[caso]`. La hipopotasemia se relaciona con la cantidad de cortisol `[ref: REF-004, REF-198]` y es rara en el Cushing suprarrenal benigno (8,3 %) `[ref: REF-103]`.
+  2. **Linfopenia de 0,7** con neutrofilia `[caso]`, el patrón de Paja et al. `[ref: REF-068]`.
+- **El primer tratamiento previsto es la metirapona** ([manejo](../manejo.md)), justo el fármaco con el que se dieron la mayoría de los casos de la serie francesa `[ref: REF-193]`.
+- **Propuesta** `[razonamiento clínico — no verificado]`:
+  - Empezar **cotrimoxazol 400/80 mg al día** (o 800/160 mg 3 veces por semana) **antes** de la metirapona o de la cirugía `[ref: REF-067, REF-138]`.
+  - **Mantenerlo** hasta unos meses después de alcanzar la eucortisolemia y de que se corrija la linfopenia `[ref: REF-067]`.
+  - Si el grado resultara **leve** (CLU poco elevado, sin hipopotasemia una vez corregido el K), se podría reconsiderar.
+- **Precauciones** `[razonamiento clínico — no verificado]`:
+  - El trimetoprim sube el K. Con enalapril y espironolactona hay riesgo de hiperpotasemia, sobre todo cuando baje el cortisol: controlar el K a los 3–7 días y tras cada cambio.
+  - Vigilar la creatinina y el hemograma.
+  - Si no se tolera, las alternativas son la atovacuona o la dapsona (no verificado en lo recuperado).
+- **No basta con la profilaxis:** 7 de 25 pacientes enfermaron con ella `[ref: REF-193]`. Si aparecen fiebre, disnea o más desaturación tras empezar la metirapona, hay que buscar *Pneumocystis* de forma activa (TC, PCR en esputo inducido o lavado, β-D-glucano) `[razonamiento clínico — no verificado]`. El vidrio deslustrado actual `[caso]` es un punto de partida que conviene documentar antes de tratar `[razonamiento clínico — no verificado]`.
+
+### 3. Vacunas
+
+- **Recomendadas en el Cushing:** «vaccination against pneumococcus and influenza, strict hygiene measures, and, in some cases, antimicrobial prophylaxis are recommended» · «Therefore, vaccination against SARS-CoV-2 should also be considered for patients with CS» `[ref: REF-138]`.
+- **Herpes zóster:** vacuna **recombinante** (no viva), según el calendario del adulto mayor. Tiene sentido porque el zóster puede ser grave en el Cushing `[ref: REF-195]` `[razonamiento clínico — no verificado]`.
+- **Ninguna vacuna viva** mientras dure el hipercortisolismo `[razonamiento clínico — no verificado]`.
+- **Momento:** ya, sin esperar a la curación. La respuesta puede ser menor con el cortisol alto, pero el riesgo es inmediato `[razonamiento clínico — no verificado]`.
+
+### 4. IGRA (granulomas hepáticos calcificados)
+
+- **Indicación:** antes de bajar el cortisol o de operar, por la probable exposición tuberculosa antigua `[ref: REF-063]`. Los glucocorticoides y la diabetes son factores de riesgo independientes de tuberculosis `[ref: REF-158]` (datos de glucocorticoides exógenos; la extrapolación al cortisol endógeno es razonable, pero no está verificada).
+- **El resultado puede ser indeterminado o falsamente negativo en este paciente.**
+  - En 3391 pacientes, «systemic corticosteroid use, tuberculosis, lymphocytopenia, low serum albumin, and high serum C-reactive protein (CRP) levels were significantly associated with indeterminate QFT-GIT results»; la diabetes, en cambio, no se asoció `[ref: REF-197]`.
+  - En otra serie de 1258 pacientes, el resultado indeterminado se asoció con «age, sex, corticosteroid use, autoimmune disease, and inpatient setting» `[ref: REF-196]`.
+  - El paciente reúne casi todos estos factores: 87 años, ingresado, linfopenia de 0,7, albúmina de 3,5 y PCR de 25,5 `[caso]`, además del cortisol endógeno alto `[clínico]`.
+- **Propuesta** `[razonamiento clínico — no verificado]`:
+  1. IGRA ahora, más una radiografía o TC de tórax.
+  2. Si es **positivo**: tratamiento de la infección latente **sin rifampicina**, que induce CYP3A4 y anula el AOD `[ref: REF-134]`. La alternativa sería la isoniazida.
+  3. Si es **indeterminado**: repetirlo cuando mejoren la linfopenia y el cortisol, y mientras tanto vigilar la clínica.
+  4. Si es **negativo**: tranquiliza menos de lo habitual, por la linfopenia.
+
+### 5. Resumen para el manejo
+
+| Medida | Cuándo | Fuente |
+|---|---|---|
+| Cotrimoxazol profiláctico | **Antes** de la metirapona o la cirugía; hasta que pase el efecto inmunosupresor | [[referencias#REF-067]] / [[referencias#REF-138]] / [[referencias#REF-193]] |
+| Vacunas frente a neumococo, gripe y SARS-CoV-2 (y zóster recombinante) | Ya | [[referencias#REF-138]] |
+| IGRA + imagen de tórax | Ya, antes de bajar el cortisol | [[referencias#REF-063]] / [[referencias#REF-196]] / [[referencias#REF-197]] |
+| Vigilancia activa de *Pneumocystis* | Primeras semanas tras empezar a bajar el cortisol | [[referencias#REF-193]] |
+| Vigilancia infecciosa | También tras la remisión | [[referencias#REF-194]] |

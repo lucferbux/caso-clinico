@@ -73,6 +73,8 @@ caso-clinico/
 
 **Diagramas:** la web renderiza bloques ` ```mermaid ` (flowchart, timeline…). Úsalos para cronología, mapa del diferencial y fisiopatología; solo con datos del caso o ya citados en el texto.
 
+**Presentación:** los requisitos de estilo están en `plantilla-presentacion.md` (extraídos de la presentación del caso 1). Los recursos gráficos de cada caso se generan con `~/.venvs/casos/bin/python scripts/recursos.py casos/<caso>` en `casos/<caso>/imagenes/` (PNG + SVG) y la página `casos/<caso>/recursos.md`; cada cifra lleva su fuente. El entorno `~/.venvs/casos` tiene matplotlib, python-pptx y pymupdf.
+
 ## Flujo de trabajo (de principio a fin)
 
 1. **Alta del caso** (`/nuevo-caso`): transcribir el DOCX tal cual a `case-clinic.md` y preparar la carpeta.
@@ -130,6 +132,7 @@ https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=<pmid>&re
 1. **Nunca cites un artículo que no hayas recuperado en esta sesión.** Toda cita lleva un **PMID o PMCID/DOI real** obtenido de una llamada a la API. Si no hay ID verificable, no es una cita: es una idea sin fuente.
 2. **Etiqueta el origen de cada afirmación** en líneas y documento final:
    - `[caso]` — dato tomado de `case-clinic.md`.
+   - `[clínico]` — información aportada por el equipo responsable fuera del DOCX (anotada en `case-clinic.md`). Nunca se escriben nombres de profesionales en el repositorio, que es público.
    - `[ref: REF-NN]` — respaldado por una entrada del registro de referencias.
    - `[razonamiento clínico — no verificado]` — inferencia propia sin fuente recuperada. Permitido, pero **marcado** y nunca presentado como hecho citado.
 3. **Cita la frase textual** de la fuente que sustenta la afirmación (con la sección/figura si es posible). No parafrasees inventando precisión que la fuente no da.

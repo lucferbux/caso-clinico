@@ -5,6 +5,7 @@
 * [💊 Manejo](/casos/2026-11-tep-nodulo-suprarrenal/manejo.md)
 * [⚔️ Abogado del diablo](/casos/2026-11-tep-nodulo-suprarrenal/revision-adversarial.md)
 * [🎤 Guion de la presentación](/casos/2026-11-tep-nodulo-suprarrenal/guion-presentacion.md)
+* [🖼️ Hoja de recursos](/casos/2026-11-tep-nodulo-suprarrenal/recursos.md)
 
 * **🧭 Diferencial**
   * [Índice del diferencial](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/00-INDICE.md)

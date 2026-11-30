@@ -4,9 +4,9 @@
 
 ## Estado
 
-- **Estado:** debilitada _(la etiqueta de DFT «probable»: sin neuroimagen característica)_ / en investigación _(la causa endocrina-metabólica y el resto del estudio de demencia rápida: ECJ, Alzheimer rápido, encefalitis)_
-- **Confianza:** media en que la DFT **no** es la mejor explicación; baja-media en que el hipercortisolismo explique la mayor parte del deterioro (falta confirmar el Cushing y no hay RM, LCR, EEG ni evaluación neuropsicológica en el caso)
-- **Última actualización:** 2026-11-26
+- **Estado:** debilitada _(la etiqueta de «DFT probable»: con un Cushing confirmado `[clínico]`, pasa a ser un **diagnóstico a revisar tras tratar el Cushing**, no un diagnóstico establecido)_ / en investigación _(cuánto del deterioro revertirá: solo lo dirá la reevaluación tras la eucortisolemia; y el resto del estudio de demencia rápida si no mejora)_
+- **Confianza:** media-alta en que el hipercortisolismo **contribuye** al cuadro neuropsiquiátrico y en que la etiqueta de DFT es prematura; baja-media en que explique **la mayor parte** del deterioro; baja en que el paciente recupere la independencia previa (87 años, la recuperación cognitiva es más lenta con la edad y la evidencia viene de pacientes jóvenes)
+- **Última actualización:** 2026-11-30
 
 ## Hipótesis
 
@@ -70,6 +70,15 @@ El deterioro conductual y funcional subagudo (alrededor de 4 meses), etiquetado 
 | 2026-11-26 | Europe PMC /search | `Cushing syndrome myopathy muscle weakness prevalence glucocorticoid-induced myopathy endogenous` | 105 | (sin cifras de miopatía citables) |
 | 2026-11-26 | Europe PMC /search | `TITLE:benzodiazepine* AND TITLE:(dementia OR cognitive) AND (meta-analysis OR "systematic review") AND (elderly OR "older adults")` | 33 | [[referencias#REF-088]] |
 | 2026-11-26 | Europe PMC /search | `Cushing syndrome older patients elderly clinical presentation differences age` | 351 | (sin datos útiles del Cushing en mayores de 80 años) |
+| 2026-11-30 | Europe PMC /search | `Cushing syndrome cognitive aging older patients exacerbates` | 64 | (ruido) |
+| 2026-11-30 | Europe PMC /search | `cognitive function after surgical treatment Cushing syndrome persistence longitudinal` | 180 | (ruido; se pasa a NCBI) |
+| 2026-11-30 | NCBI esearch + efetch | `Cushing[ti] AND (cognitive[ti] OR cognition[ti] OR memory[ti]) AND (age[ti] OR aging[ti] OR elderly[ti] OR older[ti])` | 4 | [[referencias#REF-184]] / [[referencias#REF-185]] / [[referencias#REF-189]] |
+| 2026-11-30 | NCBI esearch + efetch | `Cushing[ti] AND (cognitive[ti] OR cognition[ti]) AND (treatment[ti] OR surgical[ti] OR remission[ti] OR longitudinal[ti] OR persistence[ti] OR persistent[ti])` | 10 | [[referencias#REF-186]] / [[referencias#REF-187]] / [[referencias#REF-190]] ([[referencias#REF-008]] ya registrada) |
+| 2026-11-30 | NCBI esearch + efetch | `Starkman[au] AND hippocampal[ti] AND Cushing[ti]` | 2 | [[referencias#REF-188]] |
+| 2026-11-30 | NCBI esearch | `(dementia[ti] OR "cognitive impairment"[ti]) AND (Cushing[ti] OR hypercortisolism[ti]) AND (reversible[ti] OR reversibility[ti] OR improvement[ti] OR improved[ti])` | 2 | [[referencias#REF-190]] (el otro, un adolescente, no aplica) |
+| 2026-11-30 | Europe PMC /search | `Cushing cognitive impairment meta-analysis remission` | 240 | [[referencias#REF-192]] |
+| 2026-11-30 | NCBI esearch + efetch | `Ducharme[au] AND frontotemporal[ti] AND psychiatric[ti]` | 14 | [[referencias#REF-191]] (texto completo no recuperable: error 500) |
+| 2026-11-30 | NCBI esearch | `(frontotemporal[ti] OR "behavioral variant"[ti] OR "behavioural variant"[ti]) AND (phenocopy[ti] OR mimic*[ti] OR misdiagnos*[ti] OR "diagnostic revision"[ti])` | 72 | (casos aislados; no incorporados) |
 
 ## Evidencia de literatura
 
@@ -102,7 +111,9 @@ El deterioro conductual y funcional subagudo (alrededor de 4 meses), etiquetado 
 
 ## Síntesis de la línea
 
-El diagnóstico de **«demencia rápidamente progresiva de probable causa frontotemporal» queda debilitado**. (1) El ritmo, de independiente a dependiente total en unos 4 meses, define una demencia rápidamente progresiva, cuyo estudio **no se ha completado**: 4 meses es compatible tanto con causas metabólicas o inflamatorias como con una ECJ o una neurodegenerativa rápida, y el Alzheimer es el diagnóstico no priónico más frecuente `[ref: REF-082]`. (2) La neuroimagen disponible (TC con retracción difusa, sin atrofia frontotemporal focal) no cumple el requisito de imagen de la DFT probable `[ref: REF-083]`. (3) El cuadro neurológico llega acompañado de un **síndrome sistémico** (DM2 de novo, alcalosis hipopotasémica, linfopenia, debilidad, TEV y masa suprarrenal) que la DFT no explica y el hipercortisolismo sí ([[01-cushing-acth-independiente]]). La literatura respalda que el exceso de cortisol produce depresión, ansiedad, deterioro cognitivo y lesión frontal e hipocampal `[ref: REF-085, REF-006]`, una «pseudoatrofia» con ventrículos aumentados que es en parte reversible `[ref: REF-007, REF-084]`, y una mejoría cognitiva tras la adrenalectomía `[ref: REF-086]`. La debilidad tiene un componente hipopotasémico tratable `[ref: REF-087]`.
+> **Actualización de la ronda 4 (2026-11-30).** Con el Cushing confirmado `[clínico]`, la etiqueta de «DFT probable» pasa a ser un **diagnóstico a revisar tras tratar el Cushing**. Lo que dice la literatura sobre la reversibilidad: la cognición **mejora pero no se normaliza** `[ref: REF-008]`, el volumen del hipocampo se recupera en parte y en proporción a la bajada del cortisol `[ref: REF-188]`, y la **edad retrasa la recuperación** («younger patients regained and sustained their improvement in cognitive functioning more quickly than older participants») `[ref: REF-184]`. Hay series negativas al año `[ref: REF-186]` y déficits que persisten tras años de remisión `[ref: REF-187]`. **Ninguna serie da una probabilidad para un paciente de 87 años**: la evidencia procede de pacientes jóvenes, sobre todo mujeres `[ref: REF-192]`. Estimación cualitativa `[razonamiento clínico — no verificado]`: mejoría probable de la conducta y la ansiedad, mejoría cognitiva **parcial y lenta** (de 12 a 18 meses) y recuperación de la independencia previa **poco probable**. Ver la sección «Ronda 4».
+
+**Texto de las rondas 1–3.** El diagnóstico de **«demencia rápidamente progresiva de probable causa frontotemporal» queda debilitado**. (1) El ritmo, de independiente a dependiente total en unos 4 meses, define una demencia rápidamente progresiva, cuyo estudio **no se ha completado**: 4 meses es compatible tanto con causas metabólicas o inflamatorias como con una ECJ o una neurodegenerativa rápida, y el Alzheimer es el diagnóstico no priónico más frecuente `[ref: REF-082]`. (2) La neuroimagen disponible (TC con retracción difusa, sin atrofia frontotemporal focal) no cumple el requisito de imagen de la DFT probable `[ref: REF-083]`. (3) El cuadro neurológico llega acompañado de un **síndrome sistémico** (DM2 de novo, alcalosis hipopotasémica, linfopenia, debilidad, TEV y masa suprarrenal) que la DFT no explica y el hipercortisolismo sí ([[01-cushing-acth-independiente]]). La literatura respalda que el exceso de cortisol produce depresión, ansiedad, deterioro cognitivo y lesión frontal e hipocampal `[ref: REF-085, REF-006]`, una «pseudoatrofia» con ventrículos aumentados que es en parte reversible `[ref: REF-007, REF-084]`, y una mejoría cognitiva tras la adrenalectomía `[ref: REF-086]`. La debilidad tiene un componente hipopotasémico tratable `[ref: REF-087]`.
 
 El **antagonista no se descarta**: a los 87 años puede haber una neurodegeneración de base, el TC no permite medir la atrofia y la reversibilidad tras curar el Cushing es solo parcial `[ref: REF-084]`. Las benzodiacepinas y el delirium sobreañadido agravan el cuadro, pero no lo explican por sí solos `[ref: REF-088]`.
 
@@ -116,3 +127,69 @@ Relación con otras líneas: [[01-cushing-acth-independiente]] (causa unificador
 - **Añadido al estudio pendiente:** RM con difusión, LCR con 14-3-3 y RT-QuIC, EEG y anticuerpos antineuronales, antes de atribuir la demencia al cortisol `[ref: REF-082]`.
 - **Matiz de REF-010:** el paciente descrito tenía **Alzheimer + Cushing**. Lo honesto es decir que el hipercortisolismo puede **agravar** una demencia y que tratarlo puede mejorarla en parte, no que la explique entera `[ref: REF-010, REF-084]`.
 - Ver la [revisión adversarial](../revision-adversarial.md).
+
+## Ronda 4 (2026-11-30) — con el Cushing confirmado por el clínico
+
+**Dato nuevo.** El equipo responsable orienta el caso como **síndrome de Cushing** `[clínico]`. No sabemos el grado, el sustrato ni la prueba realizada `[clínico]`. La pregunta cambia: ya no es «¿hay una causa endocrina?», sino **«¿cuánto del deterioro revertirá al curar el Cushing, en un paciente de 87 años?»**.
+
+### 1. Qué dice la literatura sobre la reversibilidad cognitiva
+
+| Estudio | Población | Resultado | Lectura para el caso |
+|---|---|---|---|
+| Hook 2007 `[ref: REF-184]` | 27 enfermedades de Cushing, seguidas hasta 18 meses tras la cirugía | Recuperan la fluidez verbal y el recuerdo, no la atención breve. «Age of participants was a significant factor as to when recovery of function occurred» | La edad **retrasa** la recuperación; la ventana de evaluación es larga (hasta 18 meses) |
+| Starkman 1999 `[ref: REF-188]` | 22 enfermedades de Cushing con RM antes y después | El volumen del hipocampo aumenta «by up to 10%», en relación con la bajada del CLU (la relación se mantiene ajustando por edad, duración y tiempo desde la cirugía) | La «pseudoatrofia» es en parte reversible y depende de cuánto baje el cortisol |
+| Broersen 2019 (ya registrada) `[ref: REF-008]` | Cushing tratados (metaanálisis) | «Cognitive functioning normalized in part, but not all, of the studied domains» | Mejoría **incompleta** |
+| Forget 2002 `[ref: REF-186]` | 13 Cushing, un año tras la cirugía | «the results showed little change in performance» | Serie **negativa**: al año puede no haber cambios |
+| Ragnarsson 2012 `[ref: REF-187]` | 55 pacientes en remisión (43 hipofisarios y 12 adenomas suprarrenales), mediana de 13 años, edad media 54 | Atención, memoria de trabajo y fluidez peores que en los controles. «No overall difference in outcome was seen between patients in long-term remission for Cushing's disease and cortisol-producing adrenal adenoma» | Los déficits pueden **persistir años**, también en el adenoma suprarrenal |
+| Michaud 2009 `[ref: REF-185]` | 10 Cushing frente a controles de su edad y controles 15 años mayores | Los Cushing rinden como los controles 15 años mayores: «hypersecretion of GCs has "aging-like" effects on cognitive performance» | En un anciano, el cortisol **se suma** al envejecimiento cerebral, y por eso cuesta separar ambos `[razonamiento clínico — no verificado]` |
+| MACS operados (ya registrada) `[ref: REF-086]` | MACS y Cushing suprarrenal | La memoria y la función visuoespacial mejoran a los 12 meses de la cirugía y no con el tratamiento conservador | Apoya reevaluar a los 12 meses |
+| Revisión sistemática de casos `[ref: REF-192]` | 74 casos de 66 estudios: «81% female; mean age 35.7 years, range 13-81» | El 32 % tenía quejas cognitivas y el 93 %, psiquiátricas | La evidencia de casos procede de **mujeres jóvenes**: no se puede trasladar tal cual a un varón de 87 años |
+
+**Casos de mayor edad o con deterioro profundo** (nivel de evidencia: casos aislados):
+- Mujer mayor con enfermedad de Cushing cuya «cognitive impairment and sarcopenia improved after transsphenoidal surgery». Los autores advierten que el deterioro cognitivo y la sarcopenia «in most older patients show resistance to treatment», lo que hace notable la mejoría `[ref: REF-189]`.
+- Deterioro cognitivo profundo y declive funcional tras al menos 10 años de enfermedad de Cushing, con «a significant recovery of her neurocognitive function» tras la cirugía, también visible en la imagen `[ref: REF-190]`.
+- Demencia rápida «de perfil frontotemporal» con recuperación de las funciones corticales en 2 semanas, pero en un Cushing **hipofisario** `[ref: REF-009]`.
+- Alzheimer con Cushing de inicio tardío: la cirugía «seems to have slowed the progression» del deterioro y mejoró los síntomas psiquiátricos, sin revertir la demencia de base `[ref: REF-010]`.
+
+### 2. Estimación para este paciente (cualitativa)
+
+No hay datos que permitan dar una cifra para un paciente de 87 años. Lo defendible es una estimación por dominios `[razonamiento clínico — no verificado]`, apoyada en la tabla:
+
+| Dominio | Probabilidad de mejora | Por qué |
+|---|---|---|
+| **Ansiedad, irritabilidad, agitación** | Moderada-alta | Son las manifestaciones típicas del Cushing `[ref: REF-085]`, y los trastornos psiquiátricos mejoran tras la curación `[ref: REF-085]` |
+| **Cognición** (memoria, fluidez, función ejecutiva) | Moderada, **parcial y lenta** | Mejora incompleta `[ref: REF-008]`, más lenta con la edad `[ref: REF-184]`; puede no notarse al año `[ref: REF-186]` |
+| **Atrofia en la imagen** | Baja-moderada | El volumen se recupera solo en parte `[ref: REF-007, REF-084, REF-188]`, y a los 87 años hay atrofia propia de la edad `[caso]` |
+| **Funcionalidad** (deambular, ABVD) | Baja | Depende también de la miopatía, el desacondicionamiento, el TEP y la rehabilitación; la recuperación muscular «depends on age, co-morbidities» `[ref: REF-153]` |
+| **Volver a vivir solo e independiente** | Muy baja | Suma de todo lo anterior `[razonamiento clínico — no verificado]` |
+
+**Modificadores conocidos o plausibles:**
+- **Edad:** retrasa la recuperación `[ref: REF-184]` y deja menos reserva `[razonamiento clínico — no verificado]`.
+- **Magnitud de la bajada del cortisol:** cuanto más baja, más se recupera el hipocampo `[ref: REF-188]`.
+- **Duración del hipercortisolismo:** aquí sería corta (síntomas desde abril de 2026, nódulo ausente en 2016) `[caso]`, lo que juega **a favor** de la reversibilidad `[razonamiento clínico — no verificado]`.
+- **Sustrato neurodegenerativo de base:** si existe, el cortisol solo lo habría acelerado, como en el caso de Alzheimer y Cushing `[ref: REF-010]`.
+
+### 3. Reformulación de la etiqueta de «DFT»
+
+**Propuesta de diagnóstico para el informe** `[razonamiento clínico — no verificado]`:
+
+> «Deterioro cognitivo-conductual subagudo (desde abril de 2026) en el contexto de un **síndrome de Cushing**, con probable contribución del hipercortisolismo, la hipopotasemia, los psicofármacos y episodios de delirium. La **demencia frontotemporal** queda como diagnóstico diferencial **no establecido**, a reevaluar con RM y valoración neuropsicológica tras al menos 6–12 meses de eucortisolemia.»
+
+**Argumentos:**
+- La DFT conductual «probable» exige neuroimagen característica `[ref: REF-083]`, que el TC no muestra `[caso]`.
+- El diagnóstico erróneo de DFT no es raro: «It is also not uncommon for patients with primary psychiatric disorders to be wrongly diagnosed with bvFTD» `[ref: REF-191]`. El mismo consenso pide una RM 3D-T1 con escalas visuales de atrofia `[ref: REF-191]`. Aquí el factor que imita una DFT no es psiquiátrico primario, sino endocrino, pero el principio es el mismo `[razonamiento clínico — no verificado]`.
+- El hipercortisolismo daña sobre todo el hipocampo y el **lóbulo frontal** `[ref: REF-006]`, así que puede producir un síndrome «frontal» `[razonamiento clínico — no verificado]`.
+
+**Cómo se revisa la etiqueta** `[razonamiento clínico — no verificado]`:
+1. **Ahora, antes de tratar:** situación basal objetiva (MMSE o MoCA, FAB, escala de Barthel), para tener con qué comparar.
+2. **Durante el tratamiento:** retirar el clonazepam y limitar la quetiapina `[caso]`, corregir el potasio y vigilar el delirium.
+3. **A los 6 y a los 12–18 meses de la eucortisolemia:** repetir las escalas y hacer RM con escalas visuales de atrofia `[ref: REF-184, REF-191]`.
+4. **Si no mejora o empeora:** completar el estudio de demencia rápida (RM con difusión, LCR con 14-3-3 y RT-QuIC, EEG, anticuerpos) `[ref: REF-082]`, y solo entonces reconsiderar una DFT u otra neurodegenerativa.
+
+### 4. Qué cambia en el manejo
+
+- **Prueba terapéutica explícita:** el tratamiento del Cushing es a la vez el tratamiento y la prueba diagnóstica del deterioro. La revisión del Cushing en el anciano pide fijar como objetivos «Preservation of mobility, cognition, independence, and quality of life» `[ref: REF-012]`.
+- **Expectativas para la familia:** «puede mejorar, pero despacio y probablemente no del todo» es más honesto que «es una demencia reversible» `[razonamiento clínico — no verificado]`.
+- **Fármacos anticortisol y cognición:** el mitotano causa confusión y pérdida de memoria `[ref: REF-138]`, así que solo se usaría si el sustrato es un carcinoma ([manejo](../manejo.md)).
+
+**Respuesta para la defensa, actualizada:** «No decimos que no haya demencia. Decimos que, con un Cushing confirmado, la etiqueta de DFT es prematura: el Cushing produce un síndrome frontal y amnésico que mejora en parte con la curación, más despacio cuanto mayor es el paciente. Lo correcto es tratar el Cushing, medir la cognición antes y después, y revisar el diagnóstico a los 6–12 meses.» `[ref: REF-184, REF-008, REF-191]`

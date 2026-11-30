@@ -4,9 +4,9 @@
 
 ## Estado
 
-- **Estado:** en investigación
-- **Confianza:** media _(se mantiene, pero con menos margen: sigue siendo la histología más probable por tamaño y frecuencia; la ronda 2 cuantifica sus puntos débiles: hipopotasemia en solo ~8 % de los Cushing por adenoma, crecimiento típico de 0,3-1 mm/año y un perfil demográfico, mujer de mediana edad, opuesto al del paciente; ver «Ronda 2»)_
-- **Última actualización:** 2026-11-26 (ronda 2)
+- **Estado:** reforzada
+- **Confianza:** media _(ronda 4: sube el estado, no la confianza. Con el Cushing confirmado por el clínico `[clínico]` y la ACTH suprimida, el nódulo pasa a ser casi con seguridad la **fuente** del cortisol y se cae la variante «adenoma testigo de otra causa». Entre los Cushing suprarrenales, el adenoma es entre 3 y más de 20 veces más frecuente que el carcinoma según la serie. Lo que no cambia es su debilidad: la hipopotasemia (~8 % de los adenomas con Cushing) y el crecimiento desde 2016; ver «Ronda 4»)_
+- **Última actualización:** 2026-11-30 (ronda 4)
 
 ## Hipótesis
 
@@ -69,6 +69,11 @@ El nódulo suprarrenal derecho de 3,3 cm es un **adenoma adrenocortical benigno 
 | 2026-11-26 (R2) | Europe PMC /search | `"adrenocortical carcinoma" AND (TITLE:sex OR TITLE:gender OR TITLE:"sex-related")` | 54 | [[referencias#REF-109]] |
 | 2026-11-26 (R2) | Europe PMC /search + /fullTextXML | `"adrenocortical carcinoma" AND (TITLE:elderly OR TITLE:"older" OR TITLE:age) AND (hormone OR secretion OR cortisol)` | 23 | [[referencias#REF-111]] |
 | 2026-11-26 (R2) | Europe PMC /search | `EXT_ID:40924856` (factores de aparición de adenoma, Han 2025) | 1 | (no citado: no demuestra aparición de novo con imagen previa negativa) |
+| 2026-11-30 (R4) | Europe PMC /search | `TITLE:"adrenal Cushing" AND (carcinoma) AND (adenoma)` | 12 | [[referencias#REF-170]] |
+| 2026-11-30 (R4) | Europe PMC /search | `Lindholm Cushing incidence late prognosis population-based Denmark` | 8 | [[referencias#REF-169]] |
+| 2026-11-30 (R4) | Europe PMC /search + /fullTextXML | `"adrenal Cushing" AND (etiology OR causes) AND ("adrenocortical carcinoma" AND "adrenocortical adenoma") AND (nationwide OR registry OR population)` → `PMC9282270` | 14 | [[referencias#REF-176]] |
+| 2026-11-30 (R4) | Europe PMC /search + /fullTextXML | `("late-night salivary cortisol" OR "late night salivary cortisol") AND ("adrenal Cushing" OR "ACTH-independent" OR "adrenal CS") AND (sensitivity) AND (dexamethasone OR "urinary free cortisol")` → `PMC13043494` | 184 | [[referencias#REF-171]] |
+| 2026-11-30 (R4) | Europe PMC /search | `TITLE:"poor outcome of cortisol-secreting tumors"` | 1 | [[referencias#REF-166]] |
 
 ## Evidencia de literatura
 
@@ -91,7 +96,9 @@ El nódulo suprarrenal derecho de 3,3 cm es un **adenoma adrenocortical benigno 
 
 ## Síntesis de la línea
 
-**En investigación; confianza media (con menos margen tras la ronda 2).** _Actualización de la ronda 2:_ en series de Cushing suprarrenal, la hipopotasemia aparece en ~8 % de los adenomas `[ref: REF-103, REF-104]`. Los adenomas crecen 0,3-1 mm/año, con un máximo descrito de 2,8 mm/año, y crecen menos cuanto mayor es el paciente `[ref: REF-099, REF-100, REF-112]`. El Cushing por adenoma es ~10 veces más frecuente en mujeres `[ref: REF-104]`. El adenoma sigue siendo la histología más probable por tamaño, pero explica peor que el ACC la dinámica del caso. Detalle en «Ronda 2». Por tamaño, edad y frecuencia, el adenoma productor de cortisol es la histología **más probable** del nódulo y encaja como sustrato del síndrome unificador [[01-cushing-acth-independiente]]: cortisol con ACTH suprimida, HTA, DM2 de novo, linfopenia y ETV `[ref: REF-035, REF-033]`. Su debilidad es **cinética y electrolítica**: un adenoma rara vez aparece y crece hasta 3,3 cm en pocos años `[ref: REF-034]`, casi nunca pasa a Cushing manifiesto en meses `[ref: REF-034]`, y la hipopotasemia con renina y aldosterona suprimidas apunta a un hipercortisolismo **muy intenso** o a DOC `[ref: REF-004, REF-036]`, rasgos que acercan el caso a [[02-carcinoma-adrenocortical]] o a [[05-cushing-ectopico-acth]] / [[04-exceso-mineralocorticoide-no-aldosteronico]]. Si se confirmara una **MACS** (y no un Cushing manifiesto), el adenoma quedaría como incidentaloma acompañante y **no** explicaría la alcalosis hipopotasémica ni el deterioro, lo que obligaría a buscar otra causa. **Lo que falta para cerrar:** HU sin contraste, 1 mg DST, CLU y cortisol salival nocturno, ACTH con unidades, DHEA-S y precursores. **La primera prueba que pediría es el TC suprarrenal sin contraste con una analítica hormonal completa**: es barata, rápida y separa las dos líneas.
+**Reforzada; confianza media (ronda 4).** _Actualización de la ronda 4 (Cushing confirmado por el clínico `[clínico]`):_ con ACTH suprimida, el nódulo es la fuente del Cushing y la discusión queda en adenoma frente a ACC. El adenoma es la causa de entre el 75 % y el 96 % de los Cushing suprarrenales según la serie `[ref: REF-169, REF-170, REF-104]`, y su tamaño típico en el Cushing manifiesto (~28 mm) coincide con el del nódulo `[ref: REF-035]`. El ACC con Cushing es además de pacientes más jóvenes `[ref: REF-168]`. Sigue sin explicar bien la hipopotasemia ni el crecimiento desde 2016. **El dato que lo confirma es una TC sin contraste con ≤10 UH y lesión homogénea** `[ref: REF-020]`. Detalle en «Ronda 4» y en [[02-carcinoma-adrenocortical]].
+
+_Síntesis de la ronda 2:_ en investigación; confianza media (con menos margen tras la ronda 2). _Actualización de la ronda 2:_ en series de Cushing suprarrenal, la hipopotasemia aparece en ~8 % de los adenomas `[ref: REF-103, REF-104]`. Los adenomas crecen 0,3-1 mm/año, con un máximo descrito de 2,8 mm/año, y crecen menos cuanto mayor es el paciente `[ref: REF-099, REF-100, REF-112]`. El Cushing por adenoma es ~10 veces más frecuente en mujeres `[ref: REF-104]`. El adenoma sigue siendo la histología más probable por tamaño, pero explica peor que el ACC la dinámica del caso. Detalle en «Ronda 2». Por tamaño, edad y frecuencia, el adenoma productor de cortisol es la histología **más probable** del nódulo y encaja como sustrato del síndrome unificador [[01-cushing-acth-independiente]]: cortisol con ACTH suprimida, HTA, DM2 de novo, linfopenia y ETV `[ref: REF-035, REF-033]`. Su debilidad es **cinética y electrolítica**: un adenoma rara vez aparece y crece hasta 3,3 cm en pocos años `[ref: REF-034]`, casi nunca pasa a Cushing manifiesto en meses `[ref: REF-034]`, y la hipopotasemia con renina y aldosterona suprimidas apunta a un hipercortisolismo **muy intenso** o a DOC `[ref: REF-004, REF-036]`, rasgos que acercan el caso a [[02-carcinoma-adrenocortical]] o a [[05-cushing-ectopico-acth]] / [[04-exceso-mineralocorticoide-no-aldosteronico]]. Si se confirmara una **MACS** (y no un Cushing manifiesto), el adenoma quedaría como incidentaloma acompañante y **no** explicaría la alcalosis hipopotasémica ni el deterioro, lo que obligaría a buscar otra causa. **Lo que falta para cerrar:** HU sin contraste, 1 mg DST, CLU y cortisol salival nocturno, ACTH con unidades, DHEA-S y precursores. **La primera prueba que pediría es el TC suprarrenal sin contraste con una analítica hormonal completa**: es barata, rápida y separa las dos líneas.
 
 **Datos ambiguos:** las unidades y condiciones del cortisol, la ACTH, la aldosterona y la renina `[caso]`. Si la renina 3,1 fuera actividad de renina plasmática (ng/mL/h) no estaría suprimida, y la interpretación del eje mineralocorticoide cambiaría `[razonamiento clínico — no verificado]`.
 
@@ -174,3 +181,27 @@ _Cifras de [ref: REF-099, REF-100]; la del nódulo es un cálculo propio `[razon
 | 87 años `[caso]` | Ligeramente adenoma | Débil | [[referencias#REF-103]] / [[referencias#REF-110]] |
 | ETV, DM2 de novo, HTA `[caso]` | Neutro | — | [[referencias#REF-035]] / [[referencias#REF-025]] / [[referencias#REF-033]] |
 | HU basales, DHEA-S y precursores no medidos `[caso]` | No valorable: son las pruebas que deciden | — | [[referencias#REF-020]] / [[referencias#REF-037]] / [[referencias#REF-109]] |
+
+## Ronda 4 (2026-11-30) — con el Cushing confirmado por el clínico
+
+**Qué cambia.** El equipo responsable orienta el caso como **síndrome de Cushing** `[clínico]`, sin que conste el grado, el sustrato ni la prueba realizada. Aquí se presume manifiesto `[razonamiento clínico — no verificado]`. El análisis cuantitativo completo (proporción de ACC entre los Cushing suprarrenales, secreción aislada o mixta y edad) está en la «Ronda 4» de [[02-carcinoma-adrenocortical]]; aquí se resume desde el punto de vista del adenoma.
+
+### 1. Lo que gana el adenoma
+
+- **Se cae la variante «testigo».** La hipótesis alternativa de esta línea era un adenoma no funcionante o con MACS acompañando a otra causa. Con un Cushing clínico y la ACTH en 3,2 `[caso]`, el Cushing ectópico queda descartado ([[05-cushing-ectopico-acth]]) y una lesión no cortical no fabrica cortisol ([[06-metastasis-feocromocitoma-otras-masas]]). El nódulo es la fuente `[razonamiento clínico — no verificado]`.
+- **Es la causa más frecuente del Cushing suprarrenal.** Adenoma frente a ACC: 0,6 frente a 0,2 casos/millón/año en Dinamarca `[ref: REF-169]`; 1127 frente a 72 en Corea `[ref: REF-170]`; 346 frente a 16 en China `[ref: REF-104]`. Es decir, el adenoma explica entre el ~75 % y el ~96 % de los Cushing suprarrenales (cálculo propio).
+- **El tamaño encaja de lleno:** media de 28,4 mm en un registro nacional de Cushing suprarrenal por adenoma `[ref: REF-035]`, frente a 152 mm de media en el ACC con Cushing `[ref: REF-103]`.
+- **La edad juega a su favor frente al ACC:** el ACC con Cushing se da en pacientes más jóvenes `[ref: REF-168]` y el ACC ≥80 años es el 4,6 % `[ref: REF-110]`. Los benignos de la cohorte con osilodrostat tenían 65,7 años de media, frente a 50,7 en el ACC `[ref: REF-103]`.
+- **El Cushing suprarrenal moderno es más leve y menos florido** que el de otras causas `[ref: REF-171]`, y en el anciano se presenta con debilidad, diabetes, ETV y deterioro más que con signos cutáneos `[ref: REF-011, REF-012]`. Que el caso no describa fenotipo cushingoide `[caso]` no va contra el adenoma.
+
+### 2. Lo que no cambia
+
+- **La hipopotasemia** sigue siendo el punto débil: 8,3 % `[ref: REF-103]` y 8,1 % `[ref: REF-104]` en el Cushing por adenoma. Si el adenoma se confirma, su cortisol tendrá que ser muy alto (CLU muy por encima de las 3-4 veces el límite superior típicas del benigno `[ref: REF-103]`). Si no lo es, hay que buscar un cofactor ([[04-exceso-mineralocorticoide-no-aldosteronico]], [[08-hipopotasemia-farmacologica]]).
+- **El crecimiento desde 2016** (≥2,3-3,3 mm/año como cota inferior) sigue en la cola alta de los adenomas `[ref: REF-099, REF-100]`.
+- **El perfil demográfico** (mujer joven) sigue siendo atípico `[ref: REF-104]`, pero lo es también para el ACC con Cushing `[ref: REF-113]`.
+
+### 3. Veredicto y dato que lo cierra
+
+- `[razonamiento clínico — no verificado]` **El adenoma productor de cortisol es el sustrato más probable del Cushing de este paciente.** El ACC queda como alternativa minoritaria que hay que excluir antes de operar.
+- **Confirmación:** TC sin contraste homogéneo con ≤10 UH `[ref: REF-020]`. **Apoyo bioquímico:** DHEA-S baja `[ref: REF-037, REF-090]` (con la cautela de la edad) y 11-desoxicortisol normal `[ref: REF-109]`.
+- **Qué lo rebatiría:** más de 20 UH o lesión heterogénea, DHEA-S normal o alta en un varón de 87 años, precursores elevados o un CLU de un orden de magnitud por encima del límite. En ese caso, se maneja como ACC (sin biopsia y con cirugía oncológica si procede) `[ref: REF-028, REF-021]`.

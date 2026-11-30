@@ -2,9 +2,9 @@
 
 ## Estado
 
-- **Estado:** reforzada _(como **mecanismo** de la alcalosis hipopotasémica; el agente causal más probable es el cortisol, que se discute en [[01-cushing-acth-independiente]])_
-- **Confianza:** media-alta para el mecanismo (pseudohiperaldosteronismo); baja-media para que haya co-secreción de DOC; baja para regaliz; muy baja para Liddle y para AME congénita
-- **Última actualización:** 2026-11-26
+- **Estado:** reforzada _(como **mecanismo** de la alcalosis hipopotasémica. Ronda 4: con el síndrome de Cushing confirmado por el clínico `[clínico]`, el agente es el **cortisol** que satura la 11β-HSD2, ± DOC si el sustrato fuera un carcinoma. Ver [[01-cushing-acth-independiente]])_
+- **Confianza:** **alta** para el mecanismo (pseudohiperaldosteronismo por cortisol). **Baja-media** para la co-secreción de DOC, que depende del sustrato. **Muy baja** para el regaliz como causa (secundario: solo como cofactor). Liddle y AME congénita **descartados**
+- **Última actualización:** 2026-11-30 (ronda 4)
 
 ## Hipótesis
 
@@ -77,6 +77,9 @@ La hipopotasemia con alcalosis metabólica e hipertensión, con **aldosterona y 
 | 2026-11-26 | Europe PMC /search | `"low-renin hypertension" review (Liddle OR "apparent mineralocorticoid excess") (deoxycorticosterone OR Cushing)` | 42 | [[referencias#REF-041]] |
 | 2026-11-26 | NCBI esearch + efetch | `Liddle[tiab] AND Cushing[tiab] AND (licorice[tiab] OR liquorice[tiab]) AND renin[tiab]` | 2 | [[referencias#REF-039]], [[referencias#REF-040]] |
 | 2026-11-26 | Europe PMC /search | `Liddle syndrome review phenotype age at diagnosis amiloride SCNN1B SCNN1G` | 43 | [[referencias#REF-046]], [[referencias#REF-047]] |
+| 2026-11-30 | Europe PMC /search + fullTextXML | `"severe Cushing" (hypokalemia OR hypokalaemia) (definition OR defined) urinary free cortisol` → `PMC11920866` | 7 | [[referencias#REF-161]] |
+| 2026-11-30 | Europe PMC /search | `TITLE:(hypokalemia OR hypokalaemia) AND TITLE:"Cushing" AND (prevalence OR "urinary free cortisol" OR severity)` | 1 | (caso clínico; sin refs útiles) |
+| 2026-11-30 | Europe PMC /search | `(hypokalemia OR hypokalaemia) "Cushing" ("urinary free cortisol" OR UFC) correlat* (adrenal OR "ACTH-independent") ABSTRACT:"hypokal*"` | 0 | (se reutilizan [[referencias#REF-004]] / [[referencias#REF-005]] / [[referencias#REF-103]]) |
 
 ## Evidencia de literatura
 
@@ -93,4 +96,47 @@ La hipopotasemia con alcalosis metabólica e hipertensión, con **aldosterona y 
 
 ## Síntesis de la línea
 
+**Ronda 4 (2026-11-30):** con el síndrome de Cushing confirmado por el equipo responsable `[clínico]`, el mecanismo de la hipoK queda establecido: es el **cortisol** que satura la 11β-HSD2 renal y ocupa el receptor mineralocorticoide, y por eso la renina y la aldosterona están suprimidas `[ref: REF-005, REF-042]`. La **DOC** solo se añade como cofactor si el sustrato es un carcinoma `[ref: REF-043, REF-096]`. **Liddle y AME congénita quedan descartados**, y el **regaliz pasa a cofactor secundario**: se pregunta, pero no hace falta para explicar el cuadro. Lo que sigue es el texto de la ronda 1.
+
 **Reforzada como mecanismo y subordinada a la línea 01.** El perfil del caso (hipopotasemia, alcalosis previa, HTA, **renina y aldosterona bajas a pesar del IECA**) es el de un **pseudohiperaldosteronismo** `[ref: REF-039, REF-041]`. El candidato que mejor lo explica todo junto es el **cortisol en exceso de un nódulo suprarrenal autónomo** (ACTH suprimida) que satura la 11β-HSD2 `[ref: REF-004, REF-042]`. Une así el eje electrolítico con la DM2 de novo, la linfopenia, la debilidad, la clínica neuropsiquiátrica y la trombosis ([[01-cushing-acth-independiente]]). La **co-secreción de DOC** es el refinamiento que haría sospechar un **carcinoma** ([[02-carcinoma-adrenocortical]]) y se estudia con LC-MS/MS `[ref: REF-043, REF-026]`. **Regaliz o fitoterapia:** no se ha preguntado y hay que hacerlo, pero no explicaría la ACTH suprimida ni el nódulo nuevo `[razonamiento clínico — no verificado]`. **Liddle y AME congénita:** prácticamente descartados por edad e historia `[ref: REF-046, REF-047]`. **Lo que falta para cerrarla:** CLU de 24 h, supresión con 1 mg de dexametasona, DHEA-S, perfil de esteroides con DOC, K urinario y gasometría con bicarbonato, además de saber las unidades de renina y aldosterona.
+
+## Ronda 4 (2026-11-30) — con el Cushing confirmado por el clínico
+
+**Dato nuevo:** el equipo responsable orienta a un **síndrome de Cushing** `[clínico]`, sin que conozcamos el grado, el sustrato ni la prueba `[caso]`. Con la ACTH suprimida `[caso]`, el origen es suprarrenal ([[01-cushing-acth-independiente]]).
+
+### Mecanismo de la hipoK: queda asignado
+
+```mermaid
+flowchart LR
+  N["Nódulo suprarrenal derecho 3,3 cm"] --> F["Cortisol en exceso, ACTH suprimida"]
+  F --> S["Saturación de la 11β-HSD2 renal"]
+  S --> RM["Cortisol sobre el receptor mineralocorticoide"]
+  RM --> K["HipoK + alcalosis + HTA"]
+  RM --> R["Renina y aldosterona suprimidas pese al IECA"]
+  N -. "solo si es carcinoma" .-> D["DOC y otros precursores"]
+  D -.-> RM
+```
+
+1. **Principal: el cortisol satura la 11β-HSD2.** Es el mecanismo de la hipoK en el Cushing de **cualquier** etiología, y el grado del defecto se correlaciona de forma inversa con el potasio (r = −0,57) `[ref: REF-005]`. La mayoría de los estudios coinciden en que la saturación «is the major mechanism for the development of hypokalemia» `[ref: REF-042]`. También está descrito en el Cushing ACTH-independiente `[ref: REF-097]`. La hipoK depende del CLU y no de la ACTH `[ref: REF-004]`, así que una fuente suprarrenal puede producirla si el cortisol es lo bastante alto. El cortisol actúa en el receptor mineralocorticoide sin pasar por el SRAA, y por eso la renina y la aldosterona están **suprimidas** a pesar del enalapril `[ref: REF-039, REF-048]` `[caso]`.
+2. **Cofactor posible: DOC (y corticosterona), solo si el sustrato es un ACC.** Los tumores productores de DOC tienen la aldosterona baja o normal en el 98 %, secretan varias hormonas en el 67 % y son carcinomas en el 45,7 %, con una mediana de 61,5 mm `[ref: REF-043]`. Los ACC productores de DOC son raros `[ref: REF-096]`. Con 3,3 cm, el nódulo está muy por debajo de esa mediana `[caso]`. La DOC **no hace falta** para explicar un K de 3,2. Solo se buscaría si el CLU resultara bajo para el grado de hipoK o si la imagen sugiriera un carcinoma (perfil de esteroides por LC-MS/MS) `[ref: REF-043, REF-026]`.
+3. **La hipoK como marcador del grado y del sustrato** (se desarrolla en [[01-cushing-acth-independiente]], apartado 3). En el Cushing suprarrenal benigno, la hipoK aparece en el 8,3 %, frente al 81,3 % en el ACC `[ref: REF-103]`. La hipoK grave (<3,0 mmol/L) forma parte de la definición del Cushing grave `[ref: REF-161]`. El K de 3,2 del caso **no llega** a ese umbral `[caso]`. Indica un cortisol suficiente para saturar la enzima, no necesariamente un Cushing grave ni un ACC `[razonamiento clínico — no verificado]`.
+
+### Rivales del mecanismo: se cierran como secundarios
+
+| Rival | Antes (ronda 1) | Ronda 4 | Motivo |
+|---|---|---|---|
+| **Liddle** | Muy baja | **Descartado** | Es genético y de inicio precoz; en el anciano es «exceptionally rare» `[ref: REF-046]`. Solo se plantea tras descartar el Cushing `[ref: REF-046]`, y aquí el Cushing está confirmado `[clínico]` |
+| **AME congénita** | Muy baja | **Descartado** | Debuta en la infancia; no explica el nódulo ni la ACTH suprimida `[razonamiento clínico — no verificado]` |
+| **Regaliz / glicirricina** | Baja | **Secundario (cofactor)** | Produce el mismo patrón con la renina y la aldosterona suprimidas, sobre todo en ancianos `[ref: REF-044, REF-045]`, pero no explica la ACTH suprimida ni el Cushing. Puede **sumarse** inhibiendo la 11β-HSD2, así que sigue mereciendo la pregunta dietética. No es la causa `[razonamiento clínico — no verificado]` |
+| **DOC sin Cushing** | Baja-media | **Absorbido** | Con el Cushing confirmado, la DOC solo puede ser un cofactor del mismo tumor (punto 2) |
+| **Fármacos** ([[08-hipopotasemia-farmacologica]]) | — | **Secundario** | No figuran diuréticos `[caso]`, y un fármaco no suprime la renina pese al IECA `[razonamiento clínico — no verificado]` |
+
+### Qué falta
+
+- **CLU** (cuantifica el cortisol y explica el grado de la hipoK) `[ref: REF-004]`.
+- **K urinario y gasometría con bicarbonato**, para documentar la pérdida renal y la alcalosis actuales `[caso]`.
+- **Perfil de esteroides con DOC**, solo si el sustrato apunta a un carcinoma o si la hipoK es desproporcionada para el CLU `[ref: REF-043]`.
+- **Unidades de la renina** (si fuera PRA, ver el escenario C de [[01-cushing-acth-independiente]]).
+- **Prueba terapéutica:** el bloqueo del receptor mineralocorticoide (espironolactona o eplerenona) corrige la hipoK de este mecanismo y sirve de puente `[ref: REF-042, REF-138]`.
+
+**Estado tras la ronda 4:** reforzada, confianza **alta** para el mecanismo (cortisol → 11β-HSD2 → receptor mineralocorticoide). La DOC se mantiene como cofactor condicionado al sustrato. Liddle y AME congénita quedan descartados, y el regaliz pasa a cofactor secundario.

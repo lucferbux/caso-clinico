@@ -243,6 +243,19 @@ _Lectura: las tres rivales comparten la misma prueba discriminante (DST + TC sin
 | 2026-11-26 | Europe PMC /search (core, verificación) | `EXT_ID:42701317 / 27797317 / 40294052 / 35943722 / 37318239 AND SRC:MED` | 1 c/u | REF-012 / REF-079 / REF-035 / REF-068 / REF-020 |
 | 2026-11-26 | Europe PMC fullTextXML | `PMC9067549` (frases de REF-082) | — | REF-082 |
 
+## Ronda 4 (2026-11-30) — qué queda del ataque con el Cushing confirmado
+
+El equipo responsable orienta a **síndrome de Cushing** `[clínico]`. Efecto sobre las alternativas de la §2:
+
+| Rival | Estado | Por qué |
+|---|---|---|
+| A · Hickam global | **cae** | Hay un hipercortisolismo real; queda un Hickam **parcial**: el TEP y la demencia siguen siendo multifactoriales ([[09-tromboembolismo-hipercoagulabilidad]], [[10-demencia-rapidamente-progresiva]]) |
+| B · MACS | **debilitada** | Sin CLU ni signos discriminantes no se puede separar del todo de un Cushing manifiesto ([[01-cushing-acth-independiente]]) |
+| C · Exógeno / artefacto | **viva** | La confirmación no la excluye: hay que documentar por escrito que no recibió corticoides `[ref: REF-001, REF-012]` |
+| D · Próstata | **cae como causa** | Un tumor que produce cortisol no es una metástasis; el PSA 0,38 sigue siendo un problema paralelo `[ref: REF-114]` |
+
+Las objeciones de la §3 sobre glucosa, pH y TSH siguen valiendo para el **grado**, no para el síndrome: la defensa las incorpora en la tabla de [diagnóstico final](diagnostico-final.md) §6.
+
 ## Referencias nuevas
 
 REF-114 a REF-116 se han fusionado en el [registro de referencias](referencias/referencias.md).

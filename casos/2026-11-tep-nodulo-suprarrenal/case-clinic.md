@@ -173,6 +173,10 @@ _El original no indica unidades, hora de extracción ni si el cortisol es basal 
 
 ---
 
+## 7 bis. Información posterior al DOCX
+
+> **30/11/2026 — orientación del equipo responsable (comunicación verbal, pendiente de confirmar por escrito):** el diagnóstico del caso sería un **síndrome de Cushing**. Se trabaja con ello como hipótesis confirmada por el clínico, sin conocer todavía el resultado concreto de las pruebas (grado, sustrato del nódulo ni prueba diagnóstica realizada). Etiqueta para citarlo: `[clínico]`.
+
 ## 8. Hallazgos pivote (para el diferencial)
 
 > Datos discriminantes extraídos del caso. **No son un diagnóstico.** Las inferencias van marcadas.

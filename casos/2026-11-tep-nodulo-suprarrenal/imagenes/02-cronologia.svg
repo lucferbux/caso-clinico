@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="324pt" viewBox="0 0 864 324" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-30T10:10:16.450469</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 324 
+L 864 324 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 44.64 284.4 
+L 153.36 284.4 
+Q 162 284.4 162 275.76 
+L 162 167.04 
+Q 162 158.4 153.36 158.4 
+L 44.64 158.4 
+Q 36 158.4 36 167.04 
+L 36 275.76 
+Q 36 284.4 44.64 284.4 
+z
+" clip-path="url(#pc7a73c8344)" style="fill: #969fa7"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 180 284.4 
+L 288.72 284.4 
+Q 297.36 284.4 297.36 275.76 
+L 297.36 167.04 
+Q 297.36 158.4 288.72 158.4 
+L 180 158.4 
+Q 171.36 158.4 171.36 167.04 
+L 171.36 275.76 
+Q 171.36 284.4 180 284.4 
+z
+" clip-path="url(#pc7a73c8344)" style="fill: #969fa7"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 315.36 284.4 
+L 424.08 284.4 
+Q 432.72 284.4 432.72 275.76 
+L 432.72 167.04 
+Q 432.72 158.4 424.08 158.4 
+L 315.36 158.4 
+Q 306.72 158.4 306.72 167.04 
+L 306.72 275.76 
+Q 306.72 284.4 315.36 284.4 
+z
+" clip-path="url(#pc7a73c8344)" style="fill: #903163"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 450.72 284.4 
+L 559.44 284.4 
+Q 568.08 284.4 568.08 275.76 
+L 568.08 167.04 
+Q 568.08 158.4 559.44 158.4 
+L 450.72 158.4 
+Q 442.08 158.4 442.08 167.04 
+L 442.08 275.76 
+Q 442.08 284.4 450.72 284.4 
+z
+" clip-path="url(#pc7a73c8344)" style="fill: #b2324b"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 586.08 284.4 
+L 694.8 284.4 
+Q 703.44 284.4 703.44 275.76 
+L 703.44 167.04 
+Q 703.44 158.4 694.8 158.4 
+L 586.08 158.4 
+Q 577.44 158.4 577.44 167.04 
+L 577.44 275.76 
+Q 577.44 284.4 586.08 284.4 
+z
+" clip-path="url(#pc7a73c8344)" style="fill: #b2324b"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 721.44 284.4 
+L 830.16 284.4 
+Q 838.8 284.4 838.8 275.76 
+L 838.8 167.04 
+Q 838.8 158.4 830.16 158.4 
+L 721.44 158.4 
+Q 712.8 158.4 712.8 167.04 
+L 712.8 275.76 
+Q 712.8 284.4 721.44 284.4 
+z
+" clip-path="url(#pc7a73c8344)" style="fill: #4d1434"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 28.8 136.8 
+L 835.2 136.8 
+" clip-path="url(#pc7a73c8344)" style="fill: none; stroke: #969fa7; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 93.6 146.16 
+C 96.082301 146.16 98.463268 145.173771 100.218519 143.418519 
+C 101.973771 141.663268 102.96 139.282301 102.96 136.8 
+C 102.96 134.317699 101.973771 131.936732 100.218519 130.181481 
+C 98.463268 128.426229 96.082301 127.44 93.6 127.44 
+C 91.117699 127.44 88.736732 128.426229 86.981481 130.181481 
+C 85.226229 131.936732 84.24 134.317699 84.24 136.8 
+C 84.24 139.282301 85.226229 141.663268 86.981481 143.418519 
+C 88.736732 145.173771 91.117699 146.16 93.6 146.16 
+z
+" clip-path="url(#pc7a73c8344)" style="fill: #969fa7; stroke: #969fa7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #969fa7; font: 700 12px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: middle" x="93.6" y="108" transform="rotate(-0 93.6 108)">2016</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #ffffff; font: 11px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(67.076797 217.942305)">TC sin nódulo</text>
+    <text style="fill: #ffffff; font: 11px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(73.565938 229.84207)">suprarrenal</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 228.96 146.16 
+C 231.442301 146.16 233.823268 145.173771 235.578519 143.418519 
+C 237.333771 141.663268 238.32 139.282301 238.32 136.8 
+C 238.32 134.317699 237.333771 131.936732 235.578519 130.181481 
+C 233.823268 128.426229 231.442301 127.44 228.96 127.44 
+C 226.477699 127.44 224.096732 128.426229 222.341481 130.181481 
+C 220.586229 131.936732 219.6 134.317699 219.6 136.8 
+C 219.6 139.282301 220.586229 141.663268 222.341481 143.418519 
+C 224.096732 145.173771 226.477699 146.16 228.96 146.16 
+z
+" clip-path="url(#pc7a73c8344)" style="fill: #969fa7; stroke: #969fa7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_3">
+    <text style="fill: #969fa7; font: 700 12px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: middle" x="228.96" y="108" transform="rotate(-0 228.96 108)">2022</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #ffffff; font: 11px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(199.55875 217.869258)">Prótesis aórtica</text>
+    <text style="fill: #ffffff; font: 11px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(214.82125 229.915117)">biológica</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 364.32 146.16 
+C 366.802301 146.16 369.183268 145.173771 370.938519 143.418519 
+C 372.693771 141.663268 373.68 139.282301 373.68 136.8 
+C 373.68 134.317699 372.693771 131.936732 370.938519 130.181481 
+C 369.183268 128.426229 366.802301 127.44 364.32 127.44 
+C 361.837699 127.44 359.456732 128.426229 357.701481 130.181481 
+C 355.946229 131.936732 354.96 134.317699 354.96 136.8 
+C 354.96 139.282301 355.946229 141.663268 357.701481 143.418519 
+C 359.456732 145.173771 361.837699 146.16 364.32 146.16 
+z
+" clip-path="url(#pc7a73c8344)" style="fill: #903163; stroke: #903163; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_5">
+    <text style="fill: #903163; font: 700 12px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: middle" x="364.32" y="108" transform="rotate(-0 364.32 108)">Abr 2026</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #ffffff; font: 11px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(332.711016 211.992422)">Independiente →</text>
+    <text style="fill: #ffffff; font: 11px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(324.159375 223.892187)">conducta y debilidad</text>
+    <text style="fill: #ffffff; font: 11px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(309.535391 235.791953)">«ansiedad» · DM2 de novo</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 499.68 146.16 
+C 502.162301 146.16 504.543268 145.173771 506.298519 143.418519 
+C 508.053771 141.663268 509.04 139.282301 509.04 136.8 
+C 509.04 134.317699 508.053771 131.936732 506.298519 130.181481 
+C 504.543268 128.426229 502.162301 127.44 499.68 127.44 
+C 497.197699 127.44 494.816732 128.426229 493.061481 130.181481 
+C 491.306229 131.936732 490.32 134.317699 490.32 136.8 
+C 490.32 139.282301 491.306229 141.663268 493.061481 143.418519 
+C 494.816732 145.173771 497.197699 146.16 499.68 146.16 
+z
+" clip-path="url(#pc7a73c8344)" style="fill: #b2324b; stroke: #b2324b; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_7">
+    <text style="fill: #b2324b; font: 700 12px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: middle" x="499.68" y="108" transform="rotate(-0 499.68 108)">May 2026</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #ffffff; font: 11px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(453.593125 211.971367)">Neurología: «demencia</text>
+    <text style="fill: #ffffff; font: 11px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(449.933047 224.017227)">rápidamente progresiva»</text>
+    <text style="fill: #ffffff; font: 11px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(458.736484 235.929883)">alcalosis hipoK · ITU</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 635.04 146.16 
+C 637.522301 146.16 639.903268 145.173771 641.658519 143.418519 
+C 643.413771 141.663268 644.4 139.282301 644.4 136.8 
+C 644.4 134.317699 643.413771 131.936732 641.658519 130.181481 
+C 639.903268 128.426229 637.522301 127.44 635.04 127.44 
+C 632.557699 127.44 630.176732 128.426229 628.421481 130.181481 
+C 626.666229 131.936732 625.68 134.317699 625.68 136.8 
+C 625.68 139.282301 626.666229 141.663268 628.421481 143.418519 
+C 630.176732 145.173771 632.557699 146.16 635.04 146.16 
+z
+" clip-path="url(#pc7a73c8344)" style="fill: #b2324b; stroke: #b2324b; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_9">
+    <text style="fill: #b2324b; font: 700 12px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: middle" x="635.04" y="108" transform="rotate(-0 635.04 108)">19/05/2026</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #ffffff; font: 11px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(603.699141 217.942305)">Alta a residencia</text>
+    <text style="fill: #ffffff; font: 11px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(600.937969 229.84207)">dependencia total</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 770.4 146.16 
+C 772.882301 146.16 775.263268 145.173771 777.018519 143.418519 
+C 778.773771 141.663268 779.76 139.282301 779.76 136.8 
+C 779.76 134.317699 778.773771 131.936732 777.018519 130.181481 
+C 775.263268 128.426229 772.882301 127.44 770.4 127.44 
+C 767.917699 127.44 765.536732 128.426229 763.781481 130.181481 
+C 762.026229 131.936732 761.04 134.317699 761.04 136.8 
+C 761.04 139.282301 762.026229 141.663268 763.781481 143.418519 
+C 765.536732 145.173771 767.917699 146.16 770.4 146.16 
+z
+" clip-path="url(#pc7a73c8344)" style="fill: #4d1434; stroke: #4d1434; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_11">
+    <text style="fill: #4d1434; font: 700 12px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: middle" x="770.4" y="108" transform="rotate(-0 770.4 108)">25–26/05/2026</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #ffffff; font: 11px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(717.484531 211.919375)">Caída + TCE · TEP + TVP</text>
+    <text style="fill: #ffffff; font: 11px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(716.848594 223.965234)">nódulo suprarrenal 3,3 cm</text>
+    <text style="fill: #ffffff; font: 11px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(719.783359 235.865)">cortisol 25,6 · ACTH 3,2</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #4d1434; font: 700 15px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: start" x="28.8" y="32.4" transform="rotate(-0 28.8 32.4)">4 meses: de independiente a dependiente total</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #969fa7; font: 8px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: end" x="853.2" y="313.5275" transform="rotate(-0 853.2 313.5275)">Fuente: caso clínico [caso]</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc7a73c8344">
+   <rect x="0" y="0" width="864" height="324"/>
+  </clipPath>
+ </defs>
+</svg>

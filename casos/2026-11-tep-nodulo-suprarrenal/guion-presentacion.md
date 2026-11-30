@@ -31,7 +31,7 @@ _«Un tumor suprarrenal que fabrica cortisol explica en un solo mecanismo casi t
 
 → Diagrama del mecanismo en el [diagnóstico final](diagnostico-final.md) §2.
 
-**Lo que decimos con honestidad:** el hipercortisolismo autónomo tiene confianza **media**; que un Cushing manifiesto lo explique **todo**, **media-baja** (K 3,2 leve, glucosa 91 en este ingreso). El TEP y la demencia son **multifactoriales**: el cortisol contribuye, no lo explica solo.
+**Lo que decimos:** síndrome de Cushing ACTH-independiente, **confirmado por el equipo responsable**. No tiene plétora, estrías ni hematomas: _«en el anciano, el Cushing se presenta por sus complicaciones, no por su aspecto»_. Es **grave por complicaciones** (TEP), aunque no por bioquímica. El TEP y la demencia son **multifactoriales**: el cortisol contribuye, no lo explica solo.
 
 ## 4 · El diferencial
 
@@ -45,7 +45,7 @@ _«Un tumor suprarrenal que fabrica cortisol explica en un solo mecanismo casi t
 
 ## 5 · ¿Adenoma o carcinoma?
 
-_«Probable por tamaño, improbable por comportamiento.»_
+_«Probable por tamaño, improbable por comportamiento.»_ Veredicto: **adenoma más probable**; el carcinoma (4–25 % de los Cushing suprarrenales, pero raro a los 87 años) hay que excluirlo.
 
 | A favor de adenoma | A favor de carcinoma |
 |---|---|
@@ -57,7 +57,7 @@ _«Probable por tamaño, improbable por comportamiento.»_
 
 ## 6 · La prueba diagnóstica (la respuesta)
 
-> **TC suprarrenal sin contraste (con lavado si es indeterminado) + supresión nocturna con 1 mg de dexametasona**, en situación estable, con ACTH repetida con unidades, DHEA-S y precursores en la misma extracción.
+> **Supresión nocturna con 1 mg de dexametasona + TC suprarrenal sin contraste** (con lavado si es indeterminado), en situación estable, con ACTH repetida con unidades, DHEA-S y precursores en la misma extracción. Si la pregunta es por la causa: **la TC sin contraste**.
 
 _«Responde a las dos preguntas del caso a la vez: si el nódulo fabrica cortisol de forma autónoma y si tiene aspecto benigno. Y discrimina entre nuestra hipótesis y todas sus rivales.»_
 
@@ -68,7 +68,8 @@ _«Responde a las dos preguntas del caso a la vez: si el nódulo fabrica cortiso
 
 → [Manejo](manejo.md)
 
-- Anticoagular (HBPM → apixabán), **prolongado** mientras persista el hipercortisolismo.
+- Anticoagular (HBPM → apixabán) **hasta curar el Cushing y 3 meses después**.
+- **Cotrimoxazol antes** de bajar el cortisol (riesgo de *Pneumocystis*).
 - Potasio con antagonista mineralocorticoide; glucemia sin objetivos estrictos.
 - Si Cushing confirmado: **metirapona** (pocas interacciones); cirugía solo si la fragilidad y los objetivos lo permiten.
 - Si sospecha de carcinoma: **comité experto, sin biopsia**.

@@ -10,11 +10,11 @@ Varón de 87 años, independiente hasta hace meses, con **deterioro conductual y
 
 | Concepto | Estado |
 |----------|--------|
-| **Diagnóstico** | Hipercortisolismo **ACTH-independiente** por un tumor corticosuprarrenal derecho de **comportamiento sospechoso** (descartar carcinoma); grado por confirmar |
-| **Confianza** | media para el hipercortisolismo autónomo; media-baja para que un Cushing manifiesto lo explique todo |
-| **Debate abierto** | adenoma («probable por tamaño, improbable por comportamiento») vs carcinoma adrenocortical |
-| **Prueba diagnóstica** | TC suprarrenal sin contraste + supresión con 1 mg de dexametasona |
-| **Evidencia** | 11 líneas · 158 referencias · 2 rondas + revisión adversarial |
+| **Diagnóstico** | **Síndrome de Cushing ACTH-independiente** (confirmado por el equipo responsable) por un tumor corticosuprarrenal derecho; probablemente adenoma, carcinoma a excluir |
+| **Confianza** | alta para el síndrome; media para el adenoma; media-baja para el carcinoma |
+| **Debate abierto** | el sustrato: adenoma («probable por tamaño») vs carcinoma («su comportamiento obliga a excluirlo») |
+| **Prueba diagnóstica** | supresión con 1 mg de dexametasona + TC suprarrenal sin contraste |
+| **Evidencia** | 11 líneas · 198 referencias · 4 rondas + revisión adversarial |
 
 → [Diagnóstico final y defensa](diagnostico-final.md) · [Índice del diferencial](lineas-investigacion/00-INDICE.md) · [Prueba diagnóstica](prueba-diagnostica.md)
 
@@ -27,5 +27,6 @@ Varón de 87 años, independiente hasta hace meses, con **deterioro conductual y
 - **[💊 Manejo](manejo.md)** — qué haría según el resultado.
 - **[⚔️ Abogado del diablo](revision-adversarial.md)** — hipótesis rivales, auditoría de citas y preguntas del tribunal.
 - **[🎤 Guion de la presentación](guion-presentacion.md)** — esquema diapositiva a diapositiva.
+- **[🖼️ Hoja de recursos](recursos.md)** — imágenes listas para las diapositivas (PNG y SVG).
 - **[📚 Registro de referencias](referencias/referencias.md)** — literatura citable del caso.
 - **[🔬 Metodología](../../metodologia.md)** — común a todos los casos.

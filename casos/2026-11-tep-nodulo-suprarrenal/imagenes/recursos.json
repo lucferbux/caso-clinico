@@ -243,5 +243,21 @@
   "descripcion": "Criterios bioquímicos y clínicos de gravedad frente al paciente.",
   "grupo": "Fisiopatología",
   "fuente": "REF-161, REF-162"
+ },
+ {
+  "archivo": "pegatina-tachon",
+  "titulo": "Pegatina: tachón",
+  "descripcion": "Tachón rojo a mano alzada, fondo transparente: pégalo encima de lo descartado.",
+  "grupo": "Plantilla",
+  "fuente": "",
+  "solo_png": true
+ },
+ {
+  "archivo": "pegatina-ovalo",
+  "titulo": "Pegatina: óvalo",
+  "descripcion": "Óvalo ciruela a mano alzada, fondo transparente: rodea lo que sobrevive.",
+  "grupo": "Plantilla",
+  "fuente": "",
+  "solo_png": true
  }
 ]

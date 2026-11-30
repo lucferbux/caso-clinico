@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-11-30T10:10:17.457199</dc:date>
+    <dc:date>2026-11-30T11:55:10.858796</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ Q 21.6 37.8 21.6 48.6
 L 21.6 181.8 
 Q 21.6 192.6 32.4 192.6 
 z
-" clip-path="url(#pb40313590a)" style="fill: #969fa7"/>
+" clip-path="url(#p2d24cb6353)" style="fill: #969fa7"/>
    </g>
    <g id="patch_3">
     <path d="M 378 192.6 
@@ -53,7 +53,7 @@ Q 367.2 37.8 367.2 48.6
 L 367.2 181.8 
 Q 367.2 192.6 378 192.6 
 z
-" clip-path="url(#pb40313590a)" style="fill: #66b1ce"/>
+" clip-path="url(#p2d24cb6353)" style="fill: #66b1ce"/>
    </g>
    <g id="patch_4">
     <path d="M 32.4 369 
@@ -66,7 +66,7 @@ Q 21.6 214.2 21.6 225
 L 21.6 358.2 
 Q 21.6 369 32.4 369 
 z
-" clip-path="url(#pb40313590a)" style="fill: #903163"/>
+" clip-path="url(#p2d24cb6353)" style="fill: #903163"/>
    </g>
    <g id="patch_5">
     <path d="M 378 369 
@@ -79,7 +79,7 @@ Q 367.2 214.2 367.2 225
 L 367.2 358.2 
 Q 367.2 369 378 369 
 z
-" clip-path="url(#pb40313590a)" style="fill: #b2324b"/>
+" clip-path="url(#p2d24cb6353)" style="fill: #b2324b"/>
    </g>
    <g id="text_1">
     <text style="fill: #ffffff; font: 700 17px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: start" x="39.6" y="70.2" transform="rotate(-0 39.6 70.2)">A · Hickam</text>
@@ -120,7 +120,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="pb40313590a">
+  <clipPath id="p2d24cb6353">
    <rect x="0" y="0" width="720" height="405"/>
   </clipPath>
  </defs>

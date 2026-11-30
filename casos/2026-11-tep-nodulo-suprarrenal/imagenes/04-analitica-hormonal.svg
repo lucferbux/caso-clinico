@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-11-30T10:10:16.549798</dc:date>
+    <dc:date>2026-11-30T11:55:09.882568</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ Q 28.8 30.6 28.8 41.4
 L 28.8 185.4 
 Q 28.8 196.2 39.6 196.2 
 z
-" clip-path="url(#p8e033ae307)" style="fill: #4d1434"/>
+" clip-path="url(#p3c19ca9679)" style="fill: #4d1434"/>
    </g>
    <g id="patch_3">
     <path d="M 267.6 196.2 
@@ -53,7 +53,7 @@ Q 256.8 30.6 256.8 41.4
 L 256.8 185.4 
 Q 256.8 196.2 267.6 196.2 
 z
-" clip-path="url(#p8e033ae307)" style="fill: #903163"/>
+" clip-path="url(#p3c19ca9679)" style="fill: #903163"/>
    </g>
    <g id="patch_4">
     <path d="M 495.6 196.2 
@@ -66,7 +66,7 @@ Q 484.8 30.6 484.8 41.4
 L 484.8 185.4 
 Q 484.8 196.2 495.6 196.2 
 z
-" clip-path="url(#p8e033ae307)" style="fill: #b2324b"/>
+" clip-path="url(#p3c19ca9679)" style="fill: #b2324b"/>
    </g>
    <g id="patch_5">
     <path d="M 39.6 383.4 
@@ -79,7 +79,7 @@ Q 28.8 217.8 28.8 228.6
 L 28.8 372.6 
 Q 28.8 383.4 39.6 383.4 
 z
-" clip-path="url(#p8e033ae307)" style="fill: #40619d"/>
+" clip-path="url(#p3c19ca9679)" style="fill: #40619d"/>
    </g>
    <g id="patch_6">
     <path d="M 267.6 383.4 
@@ -92,7 +92,7 @@ Q 256.8 217.8 256.8 228.6
 L 256.8 372.6 
 Q 256.8 383.4 267.6 383.4 
 z
-" clip-path="url(#p8e033ae307)" style="fill: #66b1ce"/>
+" clip-path="url(#p3c19ca9679)" style="fill: #66b1ce"/>
    </g>
    <g id="patch_7">
     <path d="M 495.6 383.4 
@@ -105,7 +105,7 @@ Q 484.8 217.8 484.8 228.6
 L 484.8 372.6 
 Q 484.8 383.4 495.6 383.4 
 z
-" clip-path="url(#p8e033ae307)" style="fill: #969fa7"/>
+" clip-path="url(#p3c19ca9679)" style="fill: #969fa7"/>
    </g>
    <g id="text_1">
     <text style="fill: #ffffff; font: 700 34px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: middle" x="132" y="101.231125" transform="rotate(-0 132 101.231125)">25,6</text>
@@ -167,7 +167,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p8e033ae307">
+  <clipPath id="p3c19ca9679">
    <rect x="0" y="0" width="720" height="405"/>
   </clipPath>
  </defs>

@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-11-30T10:10:17.695318</dc:date>
+    <dc:date>2026-11-30T11:55:11.115765</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -35,7 +35,7 @@ L 720 405
 L 720 0 
 L 0 0 
 z
-" clip-path="url(#pd95883facc)" style="fill: #f2f2f2; stroke: #f2f2f2; stroke-linejoin: miter"/>
+" clip-path="url(#p738b59dfaf)" style="fill: #f2f2f2; stroke: #f2f2f2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 259.2 333 
@@ -43,7 +43,7 @@ L 263.52 333
 L 263.52 73.8 
 L 259.2 73.8 
 z
-" clip-path="url(#pd95883facc)" style="fill: #903163; stroke: #903163; stroke-linejoin: miter"/>
+" clip-path="url(#p738b59dfaf)" style="fill: #903163; stroke: #903163; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 59.04 304.2 
@@ -56,7 +56,7 @@ Q 50.4 102.6 50.4 111.24
 L 50.4 295.56 
 Q 50.4 304.2 59.04 304.2 
 z
-" clip-path="url(#pd95883facc)" style="fill: #ffffff; stroke: #ebebeb; stroke-width: 1.5; stroke-linejoin: miter"/>
+" clip-path="url(#p738b59dfaf)" style="fill: #ffffff; stroke: #ebebeb; stroke-width: 1.5; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
     <text style="fill: #3d3d3d; font: 38px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(288 173.493406)">SE RECIBEN</text>
@@ -70,7 +70,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="pd95883facc">
+  <clipPath id="p738b59dfaf">
    <rect x="0" y="0" width="720" height="405"/>
   </clipPath>
  </defs>

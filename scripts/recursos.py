@@ -553,6 +553,31 @@ def r_gravedad():
     guardar(fig, '34-gravedad', '¿Es un Cushing grave?', 'Criterios bioquímicos y clínicos de gravedad frente al paciente.', 'Fisiopatología', 'REF-161, REF-162')
 
 
+def r_pegatinas():
+    """Tachón y óvalo «a mano» en PNG transparente, para pegar sobre cualquier diapositiva."""
+    # tachón
+    fig = plt.figure(figsize=(6, 1.2)); fig.patch.set_alpha(0)
+    ax = fig.add_axes([0, 0, 1, 1]); ax.set_xlim(0, 6); ax.set_ylim(0, 1.2); ax.axis('off')
+    random.seed(3)
+    for k, (lw, al) in enumerate(((7, 0.95), (3, 0.6))):
+        xs = [0.15 + 5.7 * i / 60 for i in range(61)]
+        ys = [0.25 + 0.7 * i / 60 + random.uniform(-0.04, 0.04) + 0.05 * k for i in range(61)]
+        ax.plot(xs, ys, color=TACHON, lw=lw, alpha=al, solid_capstyle='round')
+    fig.savefig(OUT / 'pegatina-tachon.png', dpi=200, transparent=True); plt.close(fig)
+    # óvalo
+    fig = plt.figure(figsize=(6, 3)); fig.patch.set_alpha(0)
+    ax = fig.add_axes([0, 0, 1, 1]); ax.set_xlim(-3, 3); ax.set_ylim(-1.5, 1.5); ax.axis('off')
+    t = [i / 200 * 2 * math.pi * 1.06 for i in range(201)]
+    for k, lw in enumerate((5, 2.5)):
+        xs = [(2.75 + 0.06 * k) * math.cos(a_ + 0.3) + random.uniform(-0.02, 0.02) for a_ in t]
+        ys = [(1.25 - 0.05 * k) * math.sin(a_ + 0.3) + random.uniform(-0.02, 0.02) for a_ in t]
+        ax.plot(xs, ys, color=CIR, lw=lw, alpha=0.9 if k == 0 else 0.6, solid_capstyle='round')
+    fig.savefig(OUT / 'pegatina-ovalo.png', dpi=200, transparent=True); plt.close(fig)
+    for f, t_, d in (('pegatina-tachon', 'Pegatina: tachón', 'Tachón rojo a mano alzada, fondo transparente: pégalo encima de lo descartado.'),
+                     ('pegatina-ovalo', 'Pegatina: óvalo', 'Óvalo ciruela a mano alzada, fondo transparente: rodea lo que sobrevive.')):
+        INDEX.append({'archivo': f, 'titulo': t_, 'descripcion': d, 'grupo': 'Plantilla', 'fuente': '', 'solo_png': True})
+
+
 def escribir_pagina():
     """Hoja de recursos para la web: casos/<caso>/recursos.md (se regenera entera)."""
     grupos = []
@@ -571,7 +596,7 @@ def escribir_pagina():
             f_ = r['fuente']
             fuente = (f" · Fuente: [ref: {f_}]" if f_.startswith('REF') else f" · Fuente: {f_}") if f_ else ''
             md += [f"### {r['titulo']}", '', f"![{r['titulo']}](imagenes/{f}.png)", '',
-                   f"{r['descripcion']}{fuente} · [PNG](imagenes/{f}.png ':ignore') · [SVG](imagenes/{f}.svg ':ignore')", '']
+                   f"{r['descripcion']}{fuente} · [PNG](imagenes/{f}.png ':ignore')" + ('' if r.get('solo_png') else f" · [SVG](imagenes/{f}.svg ':ignore')"), '']
     (CASE / 'recursos.md').write_text('\n'.join(md))
 
 
@@ -614,7 +639,7 @@ def main():
                    ['Ningún fármaco listado da hipoK con renina baja', 'Los diuréticos darían renina alta', 'La hipoK la explica el Cushing (sí: excluir corticoides)'],
                    'DESCARTADA', FRA, 'REF-039, REF-040, REF-048')
     r_rivales(); r_tep(); r_debate(); r_apuesta(); r_manejo(); r_pendiente(); r_transicion()
-    r_signos(); r_proporcion_acc(); r_gravedad()
+    r_signos(); r_proporcion_acc(); r_gravedad(); r_pegatinas()
     (OUT / 'recursos.json').write_text(json.dumps(INDEX, ensure_ascii=False, indent=1))
     escribir_pagina()
     print(f'✓ {len(INDEX)} recursos en {OUT}')

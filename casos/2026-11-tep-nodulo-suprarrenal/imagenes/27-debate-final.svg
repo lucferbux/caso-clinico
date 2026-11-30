@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-11-30T10:10:17.538333</dc:date>
+    <dc:date>2026-11-30T11:55:10.947016</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -35,7 +35,7 @@ L 241.44 23.04
 L 241.44 19.44 
 L 21.6 19.44 
 z
-" clip-path="url(#pedc249fad4)" style="fill: #4d1434; stroke: #4d1434; stroke-linejoin: miter"/>
+" clip-path="url(#p85893d80fa)" style="fill: #4d1434; stroke: #4d1434; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 247.2 23.04 
@@ -43,7 +43,7 @@ L 467.04 23.04
 L 467.04 19.44 
 L 247.2 19.44 
 z
-" clip-path="url(#pedc249fad4)" style="fill: #903163; stroke: #903163; stroke-linejoin: miter"/>
+" clip-path="url(#p85893d80fa)" style="fill: #903163; stroke: #903163; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 472.8 23.04 
@@ -51,7 +51,7 @@ L 692.64 23.04
 L 692.64 19.44 
 L 472.8 19.44 
 z
-" clip-path="url(#pedc249fad4)" style="fill: #969fa7; stroke: #969fa7; stroke-linejoin: miter"/>
+" clip-path="url(#p85893d80fa)" style="fill: #969fa7; stroke: #969fa7; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 21.6 75.6 
@@ -59,7 +59,7 @@ L 698.4 75.6
 L 698.4 32.4 
 L 21.6 32.4 
 z
-" clip-path="url(#pedc249fad4)" style="fill: #4d1434; stroke: #4d1434; stroke-linejoin: miter"/>
+" clip-path="url(#p85893d80fa)" style="fill: #4d1434; stroke: #4d1434; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
     <path d="M 41.76 291.24 
@@ -72,7 +72,7 @@ Q 28.8 160.2 28.8 173.16
 L 28.8 278.28 
 Q 28.8 291.24 41.76 291.24 
 z
-" clip-path="url(#pedc249fad4)" style="fill: #4d1434"/>
+" clip-path="url(#p85893d80fa)" style="fill: #4d1434"/>
    </g>
    <g id="patch_7">
     <path d="M 59.76 304.2 
@@ -85,7 +85,7 @@ Q 46.8 173.16 46.8 186.12
 L 46.8 291.24 
 Q 46.8 304.2 59.76 304.2 
 z
-" clip-path="url(#pedc249fad4)" style="fill: #f4f1f3; stroke: #903163; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p85893d80fa)" style="fill: #f4f1f3; stroke: #903163; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_8">
     <path d="M 268.56 291.24 
@@ -98,7 +98,7 @@ Q 255.6 160.2 255.6 173.16
 L 255.6 278.28 
 Q 255.6 291.24 268.56 291.24 
 z
-" clip-path="url(#pedc249fad4)" style="fill: #4d1434"/>
+" clip-path="url(#p85893d80fa)" style="fill: #4d1434"/>
    </g>
    <g id="patch_9">
     <path d="M 286.56 304.2 
@@ -111,7 +111,7 @@ Q 273.6 173.16 273.6 186.12
 L 273.6 291.24 
 Q 273.6 304.2 286.56 304.2 
 z
-" clip-path="url(#pedc249fad4)" style="fill: #f4f1f3; stroke: #903163; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p85893d80fa)" style="fill: #f4f1f3; stroke: #903163; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_10">
     <path d="M 495.36 291.24 
@@ -124,7 +124,7 @@ Q 482.4 160.2 482.4 173.16
 L 482.4 278.28 
 Q 482.4 291.24 495.36 291.24 
 z
-" clip-path="url(#pedc249fad4)" style="fill: #4d1434"/>
+" clip-path="url(#p85893d80fa)" style="fill: #4d1434"/>
    </g>
    <g id="patch_11">
     <path d="M 513.36 304.2 
@@ -137,7 +137,7 @@ Q 500.4 173.16 500.4 186.12
 L 500.4 291.24 
 Q 500.4 304.2 513.36 304.2 
 z
-" clip-path="url(#pedc249fad4)" style="fill: #f4f1f3; stroke: #903163; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p85893d80fa)" style="fill: #f4f1f3; stroke: #903163; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
     <text style="fill: #ffffff; font: 17px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: start" x="36" y="57.851562" transform="rotate(-0 36 57.851562)">SÍNDROME DE CUSHING… EL DEBATE ES EL SUSTRATO</text>
@@ -160,7 +160,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="pedc249fad4">
+  <clipPath id="p85893d80fa">
    <rect x="0" y="0" width="720" height="405"/>
   </clipPath>
  </defs>

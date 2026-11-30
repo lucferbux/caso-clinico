@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-11-30T10:10:16.342499</dc:date>
+    <dc:date>2026-11-30T11:55:09.660402</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ Q 21.6 36 21.6 46.8
 L 21.6 133.2 
 Q 21.6 144 32.4 144 
 z
-" clip-path="url(#pe81bc528fb)" style="fill: #4d1434"/>
+" clip-path="url(#p5e12a54128)" style="fill: #4d1434"/>
    </g>
    <g id="patch_3">
     <path d="M 131.76 144 
@@ -53,7 +53,7 @@ Q 120.96 36 120.96 46.8
 L 120.96 133.2 
 Q 120.96 144 131.76 144 
 z
-" clip-path="url(#pe81bc528fb)" style="fill: #903163"/>
+" clip-path="url(#p5e12a54128)" style="fill: #903163"/>
    </g>
    <g id="patch_4">
     <path d="M 231.12 144 
@@ -66,7 +66,7 @@ Q 220.32 36 220.32 46.8
 L 220.32 133.2 
 Q 220.32 144 231.12 144 
 z
-" clip-path="url(#pe81bc528fb)" style="fill: #b2324b"/>
+" clip-path="url(#p5e12a54128)" style="fill: #b2324b"/>
    </g>
    <g id="patch_5">
     <path d="M 330.48 144 
@@ -79,7 +79,7 @@ Q 319.68 36 319.68 46.8
 L 319.68 133.2 
 Q 319.68 144 330.48 144 
 z
-" clip-path="url(#pe81bc528fb)" style="fill: #969fa7"/>
+" clip-path="url(#p5e12a54128)" style="fill: #969fa7"/>
    </g>
    <g id="patch_6">
     <path d="M 429.84 144 
@@ -92,7 +92,7 @@ Q 419.04 36 419.04 46.8
 L 419.04 133.2 
 Q 419.04 144 429.84 144 
 z
-" clip-path="url(#pe81bc528fb)" style="fill: #66b1ce"/>
+" clip-path="url(#p5e12a54128)" style="fill: #66b1ce"/>
    </g>
    <g id="patch_7">
     <path d="M 529.2 144 
@@ -105,7 +105,7 @@ Q 518.4 36 518.4 46.8
 L 518.4 133.2 
 Q 518.4 144 529.2 144 
 z
-" clip-path="url(#pe81bc528fb)" style="fill: #40619d"/>
+" clip-path="url(#p5e12a54128)" style="fill: #40619d"/>
    </g>
    <g id="patch_8">
     <path d="M 628.56 144 
@@ -118,7 +118,7 @@ Q 617.76 36 617.76 46.8
 L 617.76 133.2 
 Q 617.76 144 628.56 144 
 z
-" clip-path="url(#pe81bc528fb)" style="fill: #c00000"/>
+" clip-path="url(#p5e12a54128)" style="fill: #c00000"/>
    </g>
    <g id="text_1">
     <text style="fill: #3d3d3d; font: 700 11px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: middle" x="64.8" y="164.16" transform="rotate(-0 64.8 164.16)">Ciruela</text>
@@ -186,7 +186,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="pe81bc528fb">
+  <clipPath id="p5e12a54128">
    <rect x="0" y="0" width="720" height="216"/>
   </clipPath>
  </defs>

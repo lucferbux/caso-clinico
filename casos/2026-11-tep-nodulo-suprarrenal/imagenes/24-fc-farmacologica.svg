@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-11-30T10:10:17.417570</dc:date>
+    <dc:date>2026-11-30T11:55:10.815841</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -35,7 +35,7 @@ L 241.44 23.04
 L 241.44 19.44 
 L 21.6 19.44 
 z
-" clip-path="url(#p15873039cd)" style="fill: #4d1434; stroke: #4d1434; stroke-linejoin: miter"/>
+" clip-path="url(#p89c0d4d4f1)" style="fill: #4d1434; stroke: #4d1434; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 247.2 23.04 
@@ -43,7 +43,7 @@ L 467.04 23.04
 L 467.04 19.44 
 L 247.2 19.44 
 z
-" clip-path="url(#p15873039cd)" style="fill: #903163; stroke: #903163; stroke-linejoin: miter"/>
+" clip-path="url(#p89c0d4d4f1)" style="fill: #903163; stroke: #903163; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 472.8 23.04 
@@ -51,7 +51,7 @@ L 692.64 23.04
 L 692.64 19.44 
 L 472.8 19.44 
 z
-" clip-path="url(#p15873039cd)" style="fill: #969fa7; stroke: #969fa7; stroke-linejoin: miter"/>
+" clip-path="url(#p89c0d4d4f1)" style="fill: #969fa7; stroke: #969fa7; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 21.6 75.6 
@@ -59,7 +59,7 @@ L 698.4 75.6
 L 698.4 32.4 
 L 21.6 32.4 
 z
-" clip-path="url(#p15873039cd)" style="fill: #4d1434; stroke: #4d1434; stroke-linejoin: miter"/>
+" clip-path="url(#p89c0d4d4f1)" style="fill: #4d1434; stroke: #4d1434; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
     <path d="M 568.8 145.8 
@@ -72,7 +72,7 @@ Q 547.2 102.6 547.2 124.2
 L 547.2 124.2 
 Q 547.2 145.8 568.8 145.8 
 z
-" clip-path="url(#p15873039cd)" style="fill: #b2324b"/>
+" clip-path="url(#p89c0d4d4f1)" style="fill: #b2324b"/>
    </g>
    <g id="text_1">
     <text style="fill: #ffffff; font: 17px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: start" x="36" y="57.851562" transform="rotate(-0 36 57.851562)">FARMACOLÓGICA: HIPOPOTASEMIA POR FÁRMACOS</text>
@@ -104,7 +104,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p15873039cd">
+  <clipPath id="p89c0d4d4f1">
    <rect x="0" y="0" width="720" height="405"/>
   </clipPath>
  </defs>

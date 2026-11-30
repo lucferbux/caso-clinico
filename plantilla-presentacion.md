@@ -4,10 +4,34 @@
 
 ## 0. Descargar la plantilla
 
-**[⬇ plantilla-caso-clinico.pptx](plantilla/plantilla-caso-clinico.pptx ':ignore')** — tema con esta paleta y Gill Sans MT, 8 diseños (PORTADA, CONTENIDO, SOLO TÍTULO, APARTADO, TRANSICIÓN, MAPA, MI APUESTA, BIBLIOGRAFÍA) y 22 diapositivas: una guía y un ejemplo completo con el caso de noviembre 2026 (borrador editable: gráfico nativo, tarjetas de doble marco y hipótesis a favor / en contra como texto, no como imagen). Se regenera con:
+**[⬇ plantilla-caso-clinico.pptx](plantilla/plantilla-caso-clinico.pptx ':ignore')** — tema con esta paleta y Gill Sans MT, 10 diseños y 27 diapositivas (guía + ejemplo del caso de noviembre 2026).
+
+| Diseño | Para qué |
+|---|---|
+| PORTADA | Título, autoría y hueco de foto opcional |
+| CONTENIDO / SOLO TÍTULO | Banda ciruela con el título; contenido libre |
+| **HIPÓTESIS** | ✓ A favor / ✗ En contra a la izquierda y **hueco de imagen o meme** a la derecha |
+| APARTADO | Columna ciruela con el título |
+| **TRANSICIÓN** | Frase grande + **hueco para meme** («Se reciben pruebas…», «¡Gracias!») |
+| **MEME** | Título arriba, **meme grande** y pie de foto |
+| MAPA | Mapa de categorías; con las **pegatinas** de tachón y óvalo |
+| **MI APUESTA** | Columna ciruela con **hueco para meme** y el diagnóstico en magenta |
+| BIBLIOGRAFÍA | Lista a 12 pt |
+
+- **Huecos de imagen:** los marcos discontinuos son marcadores de imagen de PowerPoint: haz clic en el icono, elige el meme y se recorta solo al hueco.
+- **Diagramas nativos con iconos** (cronología, síntomas guía, mecanismo, mapa radial, mapas de categorías, árbol de decisión, manejo, tarjetas de datos): son formas de PowerPoint, nítidas y editables. Los gráficos de barras son gráficos nativos (doble clic para editar los datos).
+- **Pegatinas** (tachón y óvalo a mano alzada, PNG transparentes): cópialas de las diapositivas de mapa o descárgalas en la [hoja de recursos del caso](casos/2026-11-tep-nodulo-suprarrenal/recursos.md).
+
+**Presentación de trabajo del caso de noviembre** (32 diapositivas): se genera en `Documents/Caso Clínico/Caso Clinico Noviembre 2026/Caso clinico noviembre 2026.pptx`, fuera del repositorio, y **el script nunca la sobrescribe** (solo con `FORZAR=1`).
+
+Regenerar:
 
 ```bash
 NODE_PATH=~/.cache/casos-node/node_modules node scripts/plantilla-pptx.js
+```
+
+```bash
+~/.venvs/casos/bin/python scripts/plantilla-huecos.py plantilla/plantilla-caso-clinico.pptx
 ```
 
 ## 1. Formato y tema

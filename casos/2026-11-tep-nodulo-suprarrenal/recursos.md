@@ -1,6 +1,6 @@
 # Hoja de recursos
 
-> Imágenes listas para la presentación, con la paleta y la tipografía de la [plantilla](../../plantilla-presentacion.md). Cada una está en **PNG (200 ppp)** para pegar en la diapositiva y en **SVG** para editar. Carpeta: `2026-11-tep-nodulo-suprarrenal/imagenes/` · se regeneran con `scripts/recursos.py`. **35 recursos.**
+> Imágenes listas para la presentación, con la paleta y la tipografía de la [plantilla](../../plantilla-presentacion.md). Cada una está en **PNG (200 ppp)** para pegar en la diapositiva y en **SVG** para editar. Carpeta: `2026-11-tep-nodulo-suprarrenal/imagenes/` · se regeneran con `scripts/recursos.py`. **37 recursos.**
 
 ## Plantilla
 
@@ -21,6 +21,18 @@ Triple raya, banda de título y bloque a favor / en contra, listo para rellenar.
 ![Transición](imagenes/31-transicion.png)
 
 Diapositiva de transición con hueco para foto o meme, como en el caso 1. · [PNG](imagenes/31-transicion.png ':ignore') · [SVG](imagenes/31-transicion.svg ':ignore')
+
+### Pegatina: tachón
+
+![Pegatina: tachón](imagenes/pegatina-tachon.png)
+
+Tachón rojo a mano alzada, fondo transparente: pégalo encima de lo descartado. · [PNG](imagenes/pegatina-tachon.png ':ignore')
+
+### Pegatina: óvalo
+
+![Pegatina: óvalo](imagenes/pegatina-ovalo.png)
+
+Óvalo ciruela a mano alzada, fondo transparente: rodea lo que sobrevive. · [PNG](imagenes/pegatina-ovalo.png ':ignore')
 
 ## El caso
 

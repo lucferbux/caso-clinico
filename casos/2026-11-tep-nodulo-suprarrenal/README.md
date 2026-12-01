@@ -14,7 +14,7 @@ Varón de 87 años, independiente hasta hace meses, con **deterioro conductual y
 | **Confianza** | alta para el síndrome; media para el adenoma; media-baja para el carcinoma |
 | **Debate abierto** | el sustrato: adenoma («probable por tamaño») vs carcinoma («su comportamiento obliga a excluirlo») |
 | **Prueba diagnóstica** | supresión con 1 mg de dexametasona + TC suprarrenal sin contraste |
-| **Evidencia** | 11 líneas · 198 referencias · 4 rondas + revisión adversarial |
+| **Evidencia** | 18 líneas · 318 referencias · 5 rondas + revisión adversarial |
 
 → [Diagnóstico final y defensa](diagnostico-final.md) · [Índice del diferencial](lineas-investigacion/00-INDICE.md) · [Prueba diagnóstica](prueba-diagnostica.md)
 

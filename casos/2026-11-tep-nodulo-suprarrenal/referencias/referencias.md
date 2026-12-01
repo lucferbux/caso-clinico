@@ -530,7 +530,7 @@
 - **URL:** https://europepmc.org/article/MED/41209753
 - **Tipo de evidencia:** revisión estructurada (41 artículos)
 - **Recuperado:** 2026-11-26 vía Europe PMC (endpoint: search, query: "TITLE:("adrenal hemorrhage" OR "adrenal haemorrhage") AND (anticoagulation OR heparin) AND (review OR series)")
-- **Hallazgo citado:** "Trauma accounted for the majority of AH cases. Nontraumatic etiologies included anticoagulation, infection, stress, and adrenal tumors, such as pheochromocytoma, adrenocortical carcinoma, and metastases."
+- **Hallazgo citado:** "Trauma accounted for the majority of AH cases. Nontraumatic etiologies included anticoagulation, infection, stress, and adrenal tumors, such as pheochromocytoma, adrenocortical carcinoma, and metastases." · "50–90 Hounsfield units" _(texto completo, ronda 5)_
 - **Usado en:** [[06-metastasis-feocromocitoma-otras-masas]]
 
 ### [REF-060] Clinical course of adrenal myelolipoma: A long-term longitudinal follow-up study.
@@ -1791,3 +1791,1083 @@
 - **Recuperado:** 2026-11-30 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "hypokalemia[ti] AND Cushing*[ti]")
 - **Hallazgo citado:** "The results show that 25.64% (50/195) of the patients had hypokalemia." · "Our current data suggest that cortisol level, instead of ACTH level, is correlated with plasma potassium level. A high cortisol level may be the principal cause of hypokalemia."
 - **Usado en:** [[08-hipopotasemia-farmacologica]] · [[11-infeccion-granulomatosa-inmunosupresion]] · manejo.md
+
+### [REF-199] Delirium.
+- **IDs:** PMID: 33184265 · PMCID: PMC9012267 · DOI: 10.1038/s41572-020-00223-4
+- **Autores:** Wilson JE, Mart MF, Cunningham C, Shehabi Y, Girard TD, MacLullich AMJ, Slooter AJC, et al. · **Revista:** Nature reviews. Disease primers · **Año:** 2020 · **Open Access:** sí (manuscrito de autor en PMC)
+- **URL:** https://europepmc.org/article/MED/33184265
+- **Tipo de evidencia:** revisión (Primer)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"Delirium\" AND JOURNAL:\"Nat Rev Dis Primers\"") + texto completo NCBI BioC PMC9012267
+- **Hallazgo citado:** "the presence of disturbances in attention and awareness (criterion A; for example, reduced orientation to the environment or altered arousal) and at least one other cognitive deficit (criterion C) that has developed over a short period, specified as “usually hours or days” (criterion B), are required for a delirium diagnosis." · "Delirium is variable in duration, with most episodes lasting a few days but with episodes persisting for weeks or months in up to 20% of individuals." · "in a large, 10-year prospective population study of people ≥85 years of age, delirium was strongly associated with incident dementia (OR 8.7; 95% CI 2.1–35) and with acceleration of dementia severity (OR 3.1; 95% CI 1.5–6.3)." · "precipitating factors (for example, urinary tract infection)"
+- **Usado en:** [[12-encefalopatia-septica-itu]]
+
+### [REF-200] Delirium in elderly people.
+- **IDs:** PMID: 23992774 · PMCID: PMC4120864 · DOI: 10.1016/S0140-6736(13)60688-1
+- **Autores:** Inouye SK, Westendorp RG, Saczynski JS · **Revista:** Lancet (London, England) · **Año:** 2014 · **Open Access:** sí (manuscrito de autor en PMC)
+- **URL:** https://europepmc.org/article/MED/23992774
+- **Tipo de evidencia:** revisión
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"Delirium in elderly people\" AND AUTH:\"Inouye\"") + texto completo NCBI BioC PMC4120864
+- **Hallazgo citado:** "Key diagnostic features include an acute onset and fluctuating course of symptoms, inattention, impaired level of consciousness, and disturbance of cognition (e.g., disorientation, memory impairment, alteration in language)." · "To differentiate delirium from dementia, obtaining the history is critical to establish the patient’s baseline, determine the acuity of mental status change and fluctuations typical of delirium, and to search for etiologic clues." · "In 263 patients with Alzheimer’s disease, delirium resulted in a fundamental alteration in the trajectory of cognitive decline with a 2-fold acceleration in rate of decline over the year following hospitalization"
+- **Usado en:** [[12-encefalopatia-septica-itu]]
+
+### [REF-201] Delirium superimposed on dementia: a systematic review.
+- **IDs:** PMID: 12366629 · DOI: 10.1046/j.1532-5415.2002.50468.x
+- **Autores:** Fick DM, Agostini JV, Inouye SK · **Revista:** Journal of the American Geriatrics Society · **Año:** 2002 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/12366629
+- **Tipo de evidencia:** revisión sistemática (14 estudios)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"delirium superimposed on dementia\" AND TITLE:\"systematic review\"")
+- **Hallazgo citado:** "The prevalence of delirium superimposed on dementia ranged from 22% to 89% of hospitalized and community populations aged 65 and older with dementia." · "adverse events are associated with delirium in persons with dementia, including accelerated and long-term cognitive and functional decline, need for institutionalization, rehospitalization, and increased mortality."
+- **Usado en:** [[12-encefalopatia-septica-itu]]
+
+### [REF-202] Delirium accelerates cognitive decline in Alzheimer disease.
+- **IDs:** PMID: 19414723 · PMCID: PMC2677515 · DOI: 10.1212/WNL.0b013e3181a4129a
+- **Autores:** Fong TG, Jones RN, Shi P, Marcantonio ER, Yap L, Rudolph JL, Yang FM, Kiely DK, et al. · **Revista:** Neurology · **Año:** 2009 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/19414723
+- **Tipo de evidencia:** cohorte prospectiva (análisis secundario; 408 pacientes con Alzheimer)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"delirium accelerates cognitive decline\"")
+- **Hallazgo citado:** "Among patients who developed delirium, the average decline at baseline for performance on the IMC was 2.5 points per year, but after an episode of delirium there was further decline to an average of 4.9 points per year (p = 0.001)." · "Delirium can accelerate the trajectory of cognitive decline in patients with Alzheimer disease (AD)."
+- **Usado en:** [[12-encefalopatia-septica-itu]]
+
+### [REF-203] Persistent delirium in older hospital patients: a systematic review of frequency and prognosis.
+- **IDs:** PMID: 19017678 · DOI: 10.1093/ageing/afn253
+- **Autores:** Cole MG, Ciampi A, Belzile E, Zhong L · **Revista:** Age and ageing · **Año:** 2009 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/19017678
+- **Tipo de evidencia:** revisión sistemática y metaanálisis (18 estudios, 1322 pacientes)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"persistent delirium\" AND TITLE:\"older\" AND TITLE:\"systematic review\"")
+- **Hallazgo citado:** "the combined proportions with PerD at discharge, 1, 3 and 6 months were 44.7% (95% CI 26.8%, 63.7%), 32.8% (95% CI 18.4%, 47.2%), 25.6% (95% CI 7.9%, 43.4%) and 21% (95% CI 1.4%, 40.6%), respectively. The outcomes (mortality, nursing home placement, function, cognition) of patients with PerD were consistently worse than the outcomes of patients who had recovered from delirium."
+- **Usado en:** [[12-encefalopatia-septica-itu]]
+
+### [REF-204] Persistent delirium in older hospital patients: an updated systematic review and meta-analysis.
+- **IDs:** PMID: 36936539 · PMCID: PMC7614331 · DOI: 10.56392/001c.36822
+- **Autores:** Whitby J, Nitchingham A, Caplan G, Davis D, Tsui A · **Revista:** Delirium (Bielefeld, Germany) · **Año:** 2022 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/36936539
+- **Tipo de evidencia:** revisión sistemática y metaanálisis (23 estudios, 3186 pacientes; edad media 82 años)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"persistent delirium\" AND TITLE:\"older\" AND TITLE:\"systematic review\"")
+- **Hallazgo citado:** "Pooled delirium prevalence estimates at discharge were 36% (95% CI 22% to 51%, 13 studies)." · "Margins estimates for this model indicate a prevalence of persistent delirium of 16% (95% CI 6% to 25%) at 12 months." · "raising questions on chronic delirium as a clinical entity and how it might evolve into dementia."
+- **Usado en:** [[12-encefalopatia-septica-itu]]
+
+### [REF-205] Sepsis-associated encephalopathy.
+- **IDs:** PMID: 22986430 · DOI: 10.1038/nrneurol.2012.183
+- **Autores:** Gofton TE, Young GB · **Revista:** Nature reviews. Neurology · **Año:** 2012 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/22986430
+- **Tipo de evidencia:** revisión
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"sepsis-associated encephalopathy\" AND AUTH:\"Gofton\"")
+- **Hallazgo citado:** "Sepsis-associated encephalopathy (SAE) is a diffuse brain dysfunction that occurs secondary to infection in the body without overt CNS infection. SAE is frequently encountered in critically ill patients in intensive care units, and in up to 70% of patients with severe systemic infection. The severity of SAE can range from mild delirium to deep coma." · "Substantial neurological and psychological morbidities often occur in survivors."
+- **Usado en:** [[12-encefalopatia-septica-itu]]
+
+### [REF-206] Current knowledge and challenges of sepsis-associated encephalopathy.
+- **IDs:** PMID: 42301312 · DOI: 10.1007/s00134-026-08489-0
+- **Autores:** Shankar-Hari M, Benghanem S, Bourhy L, Cunningham C, Ehler J, Girard TD, Gofton TE, et al. · **Revista:** Intensive care medicine · **Año:** 2026 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/42301312
+- **Tipo de evidencia:** revisión
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"sepsis-associated encephalopathy\" AND AUTH:\"Gofton\"")
+- **Hallazgo citado:** "Encephalopathy is a common complication of sepsis, occurring in up to 70% of patients admitted to the intensive care unit. It is primarily characterized by a deterioration in condition, ranging from delirium to coma" · "is frequently followed by long-term cognitive impairment and functional disability." · "management relies primarily on controlling sepsis and applying recommendations for delirium"
+- **Usado en:** [[12-encefalopatia-septica-itu]]
+
+### [REF-207] The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3).
+- **IDs:** PMID: 26903338 · PMCID: PMC4968574 · DOI: 10.1001/jama.2016.0287
+- **Autores:** Singer M, Deutschman CS, Seymour CW, Shankar-Hari M, Annane D, Bauer M, Bellomo R, et al. · **Revista:** JAMA · **Año:** 2016 · **Open Access:** sí (PMC)
+- **URL:** https://europepmc.org/article/MED/26903338
+- **Tipo de evidencia:** consenso internacional
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch db=pubmed, term: "\"Third International Consensus Definitions for Sepsis\"[ti]"; efetch rettype=abstract)
+- **Hallazgo citado:** "Sepsis should be defined as life-threatening organ dysfunction caused by a dysregulated host response to infection. For clinical operationalization, organ dysfunction can be represented by an increase in the Sequential [Sepsis-related] Organ Failure Assessment (SOFA) score of 2 points or more"
+- **Usado en:** [[12-encefalopatia-septica-itu]]
+
+### [REF-208] The scientific evidence for a potential link between confusion and urinary tract infection in the elderly is still confusing - a systematic literature review.
+- **IDs:** PMID: 30717706 · PMCID: PMC6360770 · DOI: 10.1186/s12877-019-1049-7
+- **Autores:** Mayne S, Bowden A, Sundvall PD, Gunnarsson R · **Revista:** BMC geriatrics · **Año:** 2019 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/30717706
+- **Tipo de evidencia:** revisión sistemática (22 estudios)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"confusion\" AND TITLE:\"urinary tract infection\" AND TITLE:\"evidence\"") + texto completo NCBI BioC PMC6360770
+- **Hallazgo citado:** "Non-specific symptoms, such as confusion, are often suspected to be caused by urinary tract infection (UTI) and continues to be the most common reason for suspecting a UTI despite many other potential causes. This leads to significant overdiagnosis of UTI, inappropriate antibiotic use and potential harmful outcomes." · "The diagnosis of UTI is further complicated by the high prevalence of asymptomatic bacteriuria, particularly in nursing home residents, varying between 25 and 50% for women and 15–40% for men, without an indwelling urinary catheter." · "Current evidence appears insufficient to accurately determine if UTI and confusion are associated, with estimates varying widely."
+- **Usado en:** [[12-encefalopatia-septica-itu]]
+
+### [REF-209] Associations of delirium with urinary tract infections and asymptomatic bacteriuria in adults aged 65 and older: A systematic review and meta-analysis.
+- **IDs:** PMID: 34448496 · PMCID: PMC9292354 · DOI: 10.1111/jgs.17418
+- **Autores:** Krinitski D, Kasina R, Klöppel S, Lenouvel E · **Revista:** Journal of the American Geriatrics Society · **Año:** 2021 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/34448496
+- **Tipo de evidencia:** revisión sistemática y metaanálisis (29 estudios, 16 618 participantes)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"asymptomatic bacteriuria\" AND TITLE:\"delirium\"")
+- **Hallazgo citado:** "The association between delirium and UTI was found to be significant (OR 2.67; 95% CI 2.12-3.36; p < 0.001) and persisted regardless of potential confounders. The association between delirium and AB in older adults in the only eligible study found (192 participants) was insignificant (OR 1.62; 95% CI 0.57-4.65; p = 0.37). All included studies were of moderate quality."
+- **Usado en:** [[12-encefalopatia-septica-itu]]
+
+### [REF-210] Clinical Practice Guideline for the Management of Asymptomatic Bacteriuria: 2019 Update by the Infectious Diseases Society of America.
+- **IDs:** PMID: 30895288 · DOI: 10.1093/cid/ciy1121
+- **Autores:** Nicolle LE, Gupta K, Bradley SF, Colgan R, DeMuri GP, Drekonja D, Eckert LO, et al. · **Revista:** Clinical infectious diseases · **Año:** 2019 · **Open Access:** no (solo resumen recuperado)
+- **URL:** https://europepmc.org/article/MED/30895288
+- **Tipo de evidencia:** guía de práctica clínica (IDSA)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"Clinical Practice Guideline for the Management of Asymptomatic Bacteriuria\""). Texto completo no recuperable (acceso bloqueado).
+- **Hallazgo citado:** "Treatment was not recommended for healthy women; older women or men; or persons with diabetes, indwelling catheters, or spinal cord injury." · "where relevant, addresses the interpretation of nonlocalizing clinical symptoms in populations with a high prevalence of ASB."
+- **Usado en:** [[12-encefalopatia-septica-itu]]
+
+### [REF-211] Investigation and treatment of asymptomatic bacteriuria in older patients with delirium: a cross-sectional survey of Canadian physicians.
+- **IDs:** PMID: 34181215 · DOI: 10.1007/s43678-021-00148-1
+- **Autores:** Laguë A, Boucher V, Joo P, Yadav K, Morasse C, Émond M · **Revista:** CJEM · **Año:** 2022 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/34181215
+- **Tipo de evidencia:** encuesta transversal (297 médicos)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"asymptomatic bacteriuria\" AND TITLE:\"delirium\"")
+- **Hallazgo citado:** "Current guidelines suggest assessing non-infectious causes and careful observation before giving antibiotics to delirious patients with asymptomatic bacteriuria." · "If bacteriuria is found in delirious but afebrile patients without urinary symptoms, 38% of physicians immediately treat with antibiotics"
+- **Usado en:** [[12-encefalopatia-septica-itu]]
+
+### [REF-212] Procalcitonin for diagnosis of infection and guide to antibiotic decisions: past, present and future.
+- **IDs:** PMID: 21936959 · PMCID: PMC3186747 · DOI: 10.1186/1741-7015-9-107
+- **Autores:** Schuetz P, Albrich W, Mueller B · **Revista:** BMC medicine · **Año:** 2011 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/21936959
+- **Tipo de evidencia:** revisión
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"Procalcitonin for diagnosis of infection and guide to antibiotic decisions\"") + texto completo NCBI BioC PMC3186747
+- **Hallazgo citado:** "A PCT cut off of 0.25 ug/L was most helpful to exclude bacteremic disease with a high negative predictive value in both settings." · "the production of PCT seems not to be attenuated by corticosteroids and PCT production does not rely on white blood cells. A study including 102 critically ill patients with systemic infections in a medical intensive care unit (ICU) found significantly lower CRP and IL-6 levels, but similar PCT levels, in patients treated with systemic corticosteroids" · "PCT correlates with bacterial load and severity of infection."
+- **Usado en:** [[12-encefalopatia-septica-itu]]
+
+### [REF-213] Procalcitonin as a diagnostic marker for sepsis: a systematic review and meta-analysis.
+- **IDs:** PMID: 23375419 · DOI: 10.1016/S1473-3099(12)70323-7
+- **Autores:** Wacker C, Prkno A, Brunkhorst FM, Schlattmann P · **Revista:** The Lancet. Infectious diseases · **Año:** 2013 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/23375419
+- **Tipo de evidencia:** revisión sistemática y metaanálisis (30 estudios, 3244 pacientes críticos)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"Procalcitonin as a diagnostic marker for sepsis\" AND TITLE:\"meta-analysis\"")
+- **Hallazgo citado:** "Bivariate analysis yielded a mean sensitivity of 0 · 77 (95% CI 0 · 72-0 · 81) and specificity of 0 · 79 (95% CI 0 · 74-0 · 84). The area under the receiver operating characteristic curve was 0 · 85 (95% CI 0 · 81-0 · 88)." · "the results of the test must be interpreted carefully in the context of medical history, physical examination, and microbiological assessment."
+- **Usado en:** [[12-encefalopatia-septica-itu]]
+
+### [REF-214] The Diagnostic Accuracy Of Procalcitonin for Urinary Tract Infection in Hospitalized Older Adults: a Prospective Study.
+- **IDs:** PMID: 34997392 · PMCID: PMC8741546 · DOI: 10.1007/s11606-021-07265-8
+- **Autores:** Choi JJ, McCarthy MW, Meltzer KK, Cornelius-Schecter A, Jabri A, Reshetnyak E, et al. · **Revista:** Journal of general internal medicine · **Año:** 2022 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/34997392
+- **Tipo de evidencia:** cohorte prospectiva (229 pacientes ≥65 años con piuria; mediana 82,6 años)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:procalcitonin AND TITLE:\"urinary tract infection\" AND (TITLE:elderly OR TITLE:older OR TITLE:bacteremia OR TITLE:bacteraemia)")
+- **Hallazgo citado:** "The AUC of PCT for the diagnosis of UTI was 0.56 (95% CI, 0.46-0.65)." · "Our findings demonstrate that PCT has limited value in the diagnosis of UTI among hospitalized older adults."
+- **Usado en:** [[12-encefalopatia-septica-itu]]
+
+### [REF-215] C-reactive Protein and Risk of Right Ventricular Dysfunction and Mortality in Patients With Acute Symptomatic Pulmonary Embolism.
+- **IDs:** PMID: 38644151 · DOI: 10.1016/j.arbres.2024.03.024
+- **Autores:** Najarro M, Rodríguez C, Morillo R, Jara-Palomares L, Vinson DR, Muriel A, et al. · **Revista:** Archivos de bronconeumologia · **Año:** 2024 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/38644151
+- **Tipo de evidencia:** cohorte (633 pacientes estables con TEP agudo)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"C-reactive protein\" AND TITLE:\"pulmonary embolism\"")
+- **Hallazgo citado:** "Patients without RV dysfunction had significantly lower median (IQR) CRP levels compared with patients with RV dysfunction (n=509, 31.7 [10.0-76.4]mg/L vs n=124, 45.4 [16.0-111.4]mg/L; P=0.018). CRP showed a statistically significant positive association with the presence of RV dysfunction (P<0.01)."
+- **Usado en:** [[12-encefalopatia-septica-itu]]
+
+### [REF-216] The importance of ongoing international surveillance for Creutzfeldt-Jakob disease.
+- **IDs:** PMID: 33972773 · PMCID: PMC8109225 · DOI: 10.1038/s41582-021-00488-7
+- **Autores:** Watson N, Brandel JP, Green A, Hermann P, Ladogana A, Lindsay T, et al. · **Revista:** Nature reviews. Neurology · **Año:** 2021 · **Open Access:** sí (texto completo consultado)
+- **URL:** https://europepmc.org/article/MED/33972773
+- **Tipo de evidencia:** revisión
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"importance of ongoing international surveillance\""; fullTextXML PMC8109225)
+- **Hallazgo citado:** "has a global incidence of 1–2 per million, although the reported incidence varies between nations and is influenced by the methods and extent of surveillance performed" · "the age distribution seen in sCJD (median age at onset 67 years)" · "The median survival for individuals with sCJD is 5 months from symptom onset" · "Myoclonus is common and patients eventually progress to an akinetic, mute, fully dependent state." · "The aetiology of sCJD is unknown; however, the leading hypothesis is of an endogenous origin via a somatic mutation in PRNP or, alternatively, the spontaneous misfolding of PrP C into PrP Sc" · "All forms of CJD are transmissible and thus pose serious public health challenges." · (Box 1) "Probable sCJD: Rapidly progressive cognitive impairment; two of myoclonus, visual or cerebellar problems, pyramidal or extrapyramidal features, and akinetic mutism; and typical EEG" · "OR Progressive neuropsychiatric syndrome and positive real-time quaking-induced conversion (RT-QuIC) in cerebrospinal fluid or other tissues." · (nota b) "High signal in caudate and/or putamen on MRI brain scan or at least two cortical regions (temporal, parietal, occipital) either on diffusion-weighted imaging or fluid-attenuated inversion recovery." · "RT-QuIC) (an aggregation assay with almost 100% specificity for the diagnosis of sCJD)" · "14-3-3 protein in the CSF, which is a biomarker with 75–90% sensitivity for sCJD"
+- **Usado en:** [[13-enfermedad-prionica]]
+
+### [REF-217] Validation of Revised International Creutzfeldt-Jakob Disease Surveillance Network Diagnostic Criteria for Sporadic Creutzfeldt-Jakob Disease.
+- **IDs:** PMID: 35099544 · PMCID: PMC8804913 · DOI: 10.1001/jamanetworkopen.2021.46319
+- **Autores:** Watson N, Hermann P, Ladogana A, Denouel A, Baiardi S, Colaizzo E, et al. · **Revista:** JAMA network open · **Año:** 2022 · **Open Access:** sí (texto completo consultado)
+- **URL:** https://europepmc.org/article/MED/35099544
+- **Tipo de evidencia:** estudio de validación diagnóstica clínico-patológico (multicéntrico)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"Creutzfeldt-Jakob\" AND (AUTH:\"Denouel\" OR AUTH:\"Peden A\")"; fullTextXML PMC8804913)
+- **Hallazgo citado:** "In 2017, the International CJD Surveillance Network diagnostic criteria were revised to incorporate cortical ribboning on magnetic resonance imaging and the real-time quaking-induced conversion (RT-QuIC) assay" · "Sensitivity of revised criteria in in-life diagnosis (450 of 488 [92.2%] diagnoses; 95% CI, 89.5%-94.4%) was increased compared with prior criteria" · "In 455 cases and 111 noncases, cortical ribboning was 67.9% sensitive (95% CI, 63.4%-72.2%) and 86.5% specific" · "In 274 cases and 77 noncases, RT-QuIC was 91.6% sensitive (95% CI, 87.7%-94.6%) and 100% specific (95% CI, 96.2%-100%)." · "Investigation sensitivity varied with genetic and pathological features, disease duration, and age." · "Clinical features include rapidly progressive cognitive decline with associated motor features and myoclonus progressing to akinetic mutism." · "Median survival is 5 months." · (casos, mediana de duración) "118 [74.8-222.3] days" · (tabla 1, casos) "Myoclonus 334 (68.4)" · "Cerebellar 360 (73.8)" · "Akinetic mutism 217 (44.5)"
+- **Usado en:** [[13-enfermedad-prionica]]
+
+### [REF-218] Updated clinical diagnostic criteria for sporadic Creutzfeldt-Jakob disease.
+- **IDs:** PMID: 19773352 · PMCID: PMC2759336 · DOI: 10.1093/brain/awp191
+- **Autores:** Zerr I, Kallenberg K, Summers DM, Romero C, Taratuto A, Heinemann U, et al. · **Revista:** Brain : a journal of neurology · **Año:** 2009 · **Open Access:** sí (texto completo consultado)
+- **URL:** https://europepmc.org/article/MED/19773352
+- **Tipo de evidencia:** estudio diagnóstico multicéntrico
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"Updated clinical diagnostic criteria for sporadic Creutzfeldt-Jakob disease\""; fullTextXML PMC2759336)
+- **Hallazgo citado:** "Diagnostic MRI abnormalities for sCJD, as defined by our analyses, were observed in 83% of such patients with a specificity of 83%. For CSF 14-3-3 protein detection, test sensitivity was 86% but specificity was 68%. EEG had the lowest sensitivity (44%) and highest specificity (92%)." · "By inclusion of the MRI as an additional parameter for 'probable' CJD, the sensitivity of clinical criteria rises substantially to 98%, but specificity drops marginally." · "Cerebral cortical signal increase and high signal in caudate nucleus and putamen on fluid attenuated inversion recovery or diffusion-weight imaging magnetic resonance imaging are useful in the diagnosis of sporadic Creutzfeldt–Jakob disease."
+- **Usado en:** [[13-enfermedad-prionica]]
+
+### [REF-219] Diffusion-weighted MRI hyperintensity patterns differentiate CJD from other rapid dementias.
+- **IDs:** PMID: 21471469 · PMCID: PMC3100134 · DOI: 10.1212/wnl.0b013e31821a4439
+- **Autores:** Vitali P, Maccagnano E, Caverzasi E, Henry RG, Haman A, Torres-Chae C, et al. · **Revista:** Neurology · **Año:** 2011 · **Open Access:** no (resumen consultado)
+- **URL:** https://europepmc.org/article/MED/21471469
+- **Tipo de evidencia:** estudio diagnóstico (cohorte de demencias rápidas)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"Diffusion-weighted MRI hyperintensity patterns differentiate\"")
+- **Hallazgo citado:** "Gray matter hyperintensities (DWI > FLAIR) were found in all sCJD cases" · "After consensus review, the readers' combined MRI sensitivity and specificity for sCJD was 96% and 93%, respectively." · "isolated limbic hyperintensities (FLAIR > DWI) were common" (en las demencias rápidas no priónicas)
+- **Usado en:** [[13-enfermedad-prionica]]
+
+### [REF-220] Multidimensional features of sporadic Creutzfeldt-Jakob disease in the elderly: a case report and systematic review.
+- **IDs:** PMID: 38655431 · PMCID: PMC11035806 · DOI: 10.3389/fnagi.2024.1379011
+- **Autores:** Liao J, Hu W, Chen S, Huang C, Dong S, Chen W, et al. · **Revista:** Frontiers in aging neuroscience · **Año:** 2024 · **Open Access:** sí (texto completo consultado). Corrigendum publicado (PMID 39990103), no revisado.
+- **URL:** https://europepmc.org/article/MED/38655431
+- **Tipo de evidencia:** caso clínico + revisión sistemática (15 casos ≥ 80 años)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"Creutzfeldt-Jakob\" AND (TITLE:elderly OR TITLE:\"older\" OR TITLE:\"very old\" OR TITLE:age) AND TITLE:sporadic"; fullTextXML PMC11035806)
+- **Hallazgo citado:** "The typical clinical manifestations of sCJD feature rapidly progressive dementia, psychiatric disorders, ataxia, visual symptoms, myoclonus, and akinetic mutism, while the atypical ones include limb weakness, dizziness, speech impairment, and sleep disorder." · "Although sCJD occurs most commonly in the sixth and seventh decades of life, it also affects much older individuals, up to 6.1% of those aged 80 years and over" · "In the elderly sCJD cohort, the onset age was 84.9 ± 4.5 years and the median disease duration was 6.8 months" · "cognitive impairment (mainly memory decline) (13/15, 86.7%), myoclonus (10/15, 66.7%), ataxia (8/15, 53.3%), extrapyramidal (mainly bradykinesia and rigidity) or akinetic mutism (7/15, 46.7%, for both), pyramidal signs (6/15, 40.0%), visual impairment (5/15, 33.3%)" · "Restricted hyperintensities were reported in 60.0% cases on DWI, periodic sharp wave complexes in 73.3% cases on electroencephalogram" · "The sensitive cerebrospinal fluid biomarkers were total tau (83.3%), 14-3-3 protein (75.0%), and PrP RT-QuIC (75.0%)." · "blood tests and head CT scanning did not reveal specific changes." · "there is a high risk of misdiagnosing sCJD as a variety of other illnesses"
+- **Usado en:** [[13-enfermedad-prionica]]
+
+### [REF-221] Creutzfeldt-Jakob disease: a systematic review of global incidence, prevalence, infectivity, and incubation.
+- **IDs:** PMID: 31876504 · DOI: 10.1016/s1473-3099(19)30615-2
+- **Autores:** Uttley L, Carroll C, Wong R, Hilton DA, Stevenson M. · **Revista:** The Lancet. Infectious diseases · **Año:** 2020 · **Open Access:** no (resumen consultado)
+- **URL:** https://europepmc.org/article/MED/31876504
+- **Tipo de evidencia:** revisión sistemática
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"Creutzfeldt-Jakob\" AND TITLE:\"systematic review\" AND TITLE:incidence")
+- **Hallazgo citado:** "Creutzfeldt-Jakob disease (CJD) is a fatal disease presenting with rapidly progressive dementia, and most patients die within a year of clinical onset." · "the incidence of sporadic CJD is increasing" · "Awareness is particularly relevant for sporadic CJD, which occurs in older people in whom clinical presentation could resemble rapidly developing dementia."
+- **Usado en:** [[13-enfermedad-prionica]]
+
+### [REF-222] Predictors of survival in sporadic Creutzfeldt-Jakob disease and other human transmissible spongiform encephalopathies.
+- **IDs:** PMID: 15361416 · DOI: 10.1093/brain/awh249
+- **Autores:** Pocchiari M, Puopolo M, Croes EA, Budka H, Gelpi E, Collins S, et al. · **Revista:** Brain : a journal of neurology · **Año:** 2004 · **Open Access:** no (resumen consultado)
+- **URL:** https://europepmc.org/article/MED/15361416
+- **Tipo de evidencia:** cohorte multinacional de registros (n = 2304 ECJ esporádicas)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"Predictors of survival\" AND TITLE:\"Creutzfeldt-Jakob\"")
+- **Hallazgo citado:** "In sporadic disease, longer survival was correlated with younger age at onset of illness, female gender, codon 129 heterozygosity, presence of CSF 14-3-3 protein and type 2a prion protein type."
+- **Usado en:** [[13-enfermedad-prionica]]
+
+### [REF-223] Improving Early Recognition of Creutzfeldt-Jakob Disease Mimics.
+- **IDs:** PMID: 36540139 · PMCID: PMC9757107 · DOI: 10.1212/cpj.0000000000200097
+- **Autores:** Lazar EB, Porter AL, Prusinski CC, Dunham SR, Lopez-Chiriboga AS, Hammami MB, et al. · **Revista:** Neurology. Clinical practice · **Año:** 2022 · **Open Access:** no (resumen consultado)
+- **URL:** https://europepmc.org/article/MED/36540139
+- **Tipo de evidencia:** serie de casos y controles
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"Creutzfeldt-Jakob\" AND (TITLE:mimics OR TITLE:chameleons)")
+- **Hallazgo citado:** "Mimics were ultimately diagnosed with autoimmune encephalitis (n = 6), neurosarcoidosis, frontotemporal lobar degeneration with motor neuron disease, dural arteriovenous fistula, cerebral amyloid angiopathy with related inflammation, and systemic lupus erythematous with polypharmacy." · "Positive RT-QuIC (77/80, 0/9) and total tau >1149 pg/mL (74/82, 2/10) were more common in CJD cases" · "Protein 14-3-3 was elevated in 64/89 CJD cases and 4/10 mimics"
+- **Usado en:** [[13-enfermedad-prionica]]
+
+### [REF-224] Profound hypokalaemia in a patient with Creutzfeldt-Jakob disease.
+- **IDs:** PMID: 12151492 · PMCID: PMC1279967 · DOI: 10.1177/014107680209500808 (Europe PMC; el XML de PMC da 10.1258/jrsm.95.8.403)
+- **Autores:** Abdelgabar AM. · **Revista:** Journal of the Royal Society of Medicine · **Año:** 2002 · **Open Access:** no (sin resumen; PDF escaneado en PMC, texto no recuperado)
+- **URL:** https://europepmc.org/article/MED/12151492
+- **Tipo de evidencia:** case report
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"Creutzfeldt-Jakob\" AND (TITLE:hyponatremia OR ... OR TITLE:endocrine OR TITLE:hypokal*)")
+- **Hallazgo citado:** solo el título: "Profound hypokalaemia in a patient with Creutzfeldt-Jakob disease." Contenido (mecanismo, causalidad) **no verificado**.
+- **Usado en:** [[13-enfermedad-prionica]]
+
+### [REF-225] Biomarkers and diagnostic guidelines for sporadic Creutzfeldt-Jakob disease.
+- **IDs:** PMID: 33609480 · PMCID: PMC8285036 · DOI: 10.1016/s1474-4422(20)30477-4
+- **Autores:** Hermann P, Appleby B, Brandel JP, Caughey B, Collins S, Geschwind MD, et al. · **Revista:** The Lancet. Neurology · **Año:** 2021 · **Open Access:** no (resumen consultado; texto completo no disponible en Europe PMC)
+- **URL:** https://europepmc.org/article/MED/33609480
+- **Tipo de evidencia:** revisión (consenso de expertos)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"sporadic Creutzfeldt-Jakob\" AND TITLE:(biomarkers AND diagnostic) AND PUB_YEAR:[2020 TO 2022]")
+- **Hallazgo citado:** "Clinical diagnostic criteria use a combination of characteristic neuropsychiatric symptoms, CSF proteins 14-3-3, MRI, and EEG." · "Development and clinical application of disease-specific protein aggregation and amplification assays, such as real-time quaking induced conversion (RT-QuIC), have constituted major breakthroughs for the confident pre-mortem diagnosis of sporadic Creutzfeldt-Jakob disease."
+- **Usado en:** [[13-enfermedad-prionica]]
+
+### [REF-226] Enhanced Creutzfeldt-Jakob disease surveillance in the older population: Assessment of a protocol for screening brain tissue donations for prion disease.
+- **IDs:** PMID: 37771100 · PMCID: PMC10901620 · DOI: 10.1111/bpa.13214
+- **Autores:** Peden AH, Libori A, Ritchie DL, Yull H, Smith C, Kanguru L, et al. · **Revista:** Brain pathology (Zurich, Switzerland) · **Año:** 2024 · **Open Access:** sí (resumen consultado)
+- **URL:** https://europepmc.org/article/MED/37771100
+- **Tipo de evidencia:** estudio neuropatológico de cribado (banco de cerebros, n = 331)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"Creutzfeldt-Jakob\" AND (AUTH:\"Denouel\" OR AUTH:\"Peden A\")")
+- **Hallazgo citado:** "There is a concern that UK national surveillance mechanisms might miss some CJD cases (including vCJD), particularly in the older population where other neurodegenerative disorders are more prevalent." · "No other cases tested positive; our analysis uncovered no overlooked prion disease cases."
+- **Usado en:** [[13-enfermedad-prionica]]
+
+### [REF-227] A systematic review comparing the diagnostic value of 14-3-3 protein in the cerebrospinal fluid, RT-QuIC and RT-QuIC on nasal brushing in sporadic Creutzfeldt-Jakob disease.
+- **IDs:** PMID: 30097826 · DOI: 10.1007/s13760-018-0995-8
+- **Autores:** Behaeghe O, Mangelschots E, De Vil B, Cras P. · **Revista:** Acta neurologica Belgica · **Año:** 2018 · **Open Access:** no (resumen consultado)
+- **URL:** https://europepmc.org/article/MED/30097826
+- **Tipo de evidencia:** revisión sistemática
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"RT-QuIC\" AND TITLE:\"cerebrospinal fluid\" AND TITLE:\"diagnostic\" AND TITLE:Creutzfeldt")
+- **Hallazgo citado:** "In 14-3-3 and RT-QuIC the sensitivity was comparable, respectively, 88% and 86%. Specificity however was higher in RT-QuIC 99.5% compared to 80% in 14-3-3."
+- **Usado en:** [[13-enfermedad-prionica]]
+
+### [REF-228] A clinical approach to diagnosis of autoimmune encephalitis.
+- **IDs:** PMID: 26906964 · PMCID: PMC5066574 · DOI: 10.1016/s1474-4422(15)00401-9
+- **Autores:** Graus F, Titulaer MJ, Balu R, Benseler S, Bien CG, Cellucci T, Cortese I, Dale RC, et al. · **Revista:** The Lancet. Neurology · **Año:** 2016 · **Open Access:** sí (manuscrito de autor en PMC)
+- **URL:** https://europepmc.org/article/MED/26906964
+- **Tipo de evidencia:** guía de consenso / documento de posición
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"clinical approach to diagnosis of autoimmune encephalitis\"") + texto completo NCBI BioC PMC5066574
+- **Hallazgo citado:** "Diagnosis can be made when all three of the following criteria have been met: Subacute onset (rapid progression of less than 3 months) of working memory deficits (short-term memory loss), altered mental status*, or psychiatric symptoms At least one of the following: New focal CNS findings Seizures not explained by a previously known seizure disorder CSF pleocytosis (white blood cell count of more than five cells per mm3) MRI features suggestive of encephalitis† Reasonable exclusion of alternative causes" · "clinical assessment of autoimmune encephalitis in elderly people (aged over 65 years) has another set of challenges imposed by the high frequency of brain changes in this group caused by systemic and non-immune-mediated disorders, or the coexistence of age-related disorders that can affect memory and cognition." · "patients with LGI1 antibodies present with a lower frequency of CSF pleocytosis (41%) or elevated CSF protein concentrations (47%)" · (tabla) Hu: "Limbic encephalitis ... >95% Small-cell lung carcinoma"; Ma2: ">95% Testicular seminoma"
+- **Usado en:** [[14-causas-autoinmunes]]
+
+### [REF-229] Autoimmune encephalitis in older adults: Atypical presentation, therapeutic approaches and implication for diagnostic criteria.
+- **IDs:** PMID: 42567003 · DOI: 10.1016/j.jns.2026.126126
+- **Autores:** Gupta A, Probasco J, Singh SK, Habis R, Wu S, Venkatesan A, Hasbun R, et al. · **Revista:** Journal of the neurological sciences · **Año:** 2026 · **Open Access:** no (resumen)
+- **URL:** https://europepmc.org/article/MED/42567003
+- **Tipo de evidencia:** cohorte retrospectiva (183 pacientes, 2 centros)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"autoimmune encephalitis\" AND (TITLE:elderly OR TITLE:\"older\" OR TITLE:\"late-onset\" OR TITLE:\"older adults\")")
+- **Hallazgo citado:** "In our retrospective cohort of 183 AE patients, 23% (n = 42) were older adults." · "Older adults had a lower prevalence of CSF pleocytosis (p < 0.001). Younger adults had a higher proportion of anti-NMDAR encephalitis, while older adults were more likely to have anti-LGI1, and anti-CASPR2 antibody encephalitis." · "Older adults with autoimmune encephalitis are less likely to have headaches and CSF pleocytosis"
+- **Usado en:** [[14-causas-autoinmunes]]
+
+### [REF-230] Antibodies to Kv1 potassium channel-complex proteins leucine-rich, glioma inactivated 1 protein and contactin-associated protein-2 in limbic encephalitis, Morvan's syndrome and acquired neuromyotonia.
+- **IDs:** PMID: 20663977 · PMCID: PMC2929337 · DOI: 10.1093/brain/awq213
+- **Autores:** Irani SR, Alexander S, Waters P, Kleopa KA, Pettingill P, Zuliani L, Peles E, et al. · **Revista:** Brain · **Año:** 2010 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/20663977
+- **Tipo de evidencia:** serie clínica e inmunológica (96 pacientes; 55 LGI1, 19 CASPR2)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"Antibodies to Kv1 potassium channel-complex proteins\"") + texto completo NCBI BioC PMC2929337
+- **Hallazgo citado:** "Among the 55 patients with Lgi1-antibodies, 49 developed amnesia, confusion, neuropsychiatric disturbance and/or seizures typical of limbic encephalitis. Thirty-one had medial temporal lobe high signal on MRI and 34 had serum hyponatraemia (<135 mM)." · "None had active tumours, as determined by whole body MRI/PET/CT imaging." · (tabla 2) Seizures: Lgi1 49/55 · "detection of contactin-associated protein-2 antibodies should help identify the risk of an underlying tumour"
+- **Usado en:** [[14-causas-autoinmunes]]
+
+### [REF-231] Updated Diagnostic Criteria for Paraneoplastic Neurologic Syndromes.
+- **IDs:** PMID: 34006622 · PMCID: PMC8237398 · DOI: 10.1212/nxi.0000000000001014
+- **Autores:** Graus F, Vogrig A, Muñiz-Castrillo S, Antoine JG, Desestret V, Dubey D, Giometto B, et al. · **Revista:** Neurology(R) neuroimmunology & neuroinflammation · **Año:** 2021 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/34006622
+- **Tipo de evidencia:** guía de consenso (criterios PNS-Care)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"Updated Diagnostic Criteria for Paraneoplastic Neurologic Syndromes\"") + texto completo NCBI BioC PMC8237398
+- **Hallazgo citado:** "in the elderly population, where the prevalence of some tumors is high (e.g., prostate cancer), the use of criteria that rely on generic tumor association may overestimate the real burden of PNS." · "the evidence from the literature showing that a vast majority of the tumors are diagnosed within 2 years after PNS onset" · "With the exception of opsoclonus-myoclonus, the diagnosis of definite PNS requires the presence of high- or intermediate-risk antibodies."
+- **Usado en:** [[14-causas-autoinmunes]]
+
+### [REF-232] Paraneoplastic Syndromes in Neuroendocrine Prostate Cancer: A Systematic Review.
+- **IDs:** PMID: 38534956 · PMCID: PMC10969281 · DOI: 10.3390/curroncol31030123
+- **Autores:** Abufaraj M, Ramadan R, Alkhatib A · **Revista:** Current oncology (Toronto, Ont.) · **Año:** 2024 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/38534956
+- **Tipo de evidencia:** revisión sistemática (17 estudios, casos)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"prostate\" AND TITLE:(paraneoplastic) AND (neurologic* OR encephalitis)")
+- **Hallazgo citado:** "Cushing's Syndrome (CS) due to ectopic Adrenocorticotropic hormone (ACTH) secretion was the most commonly reported PNS. Other PNS included syndrome of inappropriate Anti-Diuretic Hormone secretion (SIADH), Anti-Hu-mediated chronic intestinal pseudo-obstruction (CIPO), limbic encephalitis" · "Many patients had a history of prostate adenocarcinoma treated with androgen deprivation therapy (ADT) before neuroendocrine features developed." · "with a maximum survival of 9 months post-diagnosis."
+- **Usado en:** [[14-causas-autoinmunes]]
+
+### [REF-233] Thyrotropin levels during hydrocortisone infusions that mimic fasting-induced cortisol elevations: a clinical research center study.
+- **IDs:** PMID: 9360528 · DOI: 10.1210/jcem.82.11.4376
+- **Autores:** Samuels MH, McDaniel PA · **Revista:** The Journal of clinical endocrinology and metabolism · **Año:** 1997 · **Open Access:** no (resumen)
+- **URL:** https://europepmc.org/article/MED/9360528
+- **Tipo de evidencia:** estudio experimental en voluntarios sanos (n = 8)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:(glucocorticoid* OR cortisol OR dexamethasone OR hydrocortisone) AND TITLE:(TSH OR thyrotropin) AND (suppress* OR inhibit*)")
+- **Hallazgo citado:** "Both short term fasting and administration of high doses of glucocorticoids lead to marked suppression of serum TSH levels in healthy subjects." · "HC infusions decreased mean and pulsatile TSH levels 51% from baseline" · "near-physiological doses of HC and resulting changes in serum cortisol levels within the normal range can cause significant decreases in serum TSH levels."
+- **Usado en:** [[14-causas-autoinmunes]]
+
+### [REF-234] Age-specific distribution of serum thyrotropin and antithyroid antibodies in the US population: implications for the prevalence of subclinical hypothyroidism.
+- **IDs:** PMID: 17911171 · DOI: 10.1210/jc.2007-1499
+- **Autores:** Surks MI, Hollowell JG · **Revista:** The Journal of clinical endocrinology and metabolism · **Año:** 2007 · **Open Access:** no (resumen)
+- **URL:** https://europepmc.org/article/MED/17911171
+- **Tipo de evidencia:** estudio poblacional transversal (NHANES III)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"Age-specific distribution of serum thyrotropin\"")
+- **Hallazgo citado:** "The 97.5 centiles for the 20-29 and 80+ groups were 3.56 and 7.49 mIU/liter, respectively." · "TSH distribution progressively shifts toward higher concentrations with age."
+- **Usado en:** [[14-causas-autoinmunes]]
+
+### [REF-235] Older subjects with hyperthyroidism present with a paucity of symptoms and signs: a large cross-sectional study.
+- **IDs:** PMID: 20392869 · DOI: 10.1210/jc.2009-2495
+- **Autores:** Boelaert K, Torlinska B, Holder RL, Franklyn JA · **Revista:** The Journal of clinical endocrinology and metabolism · **Año:** 2010 · **Open Access:** no (resumen)
+- **URL:** https://europepmc.org/article/MED/20392869
+- **Tipo de evidencia:** estudio transversal (3.049 pacientes)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"Older subjects with hyperthyroidism present with a paucity of symptoms\"")
+- **Hallazgo citado:** "Classical symptoms and signs of hyperthyroidism are significantly less prevalent in older patients" · "We propose a lower threshold for performing thyroid function tests in patients older than 60 yr, especially in those presenting with atrial fibrillation, weight loss, or shortness of breath."
+- **Usado en:** [[14-causas-autoinmunes]]
+
+### [REF-236] Subclinical hyperthyroidism and the risk of dementia: A meta-analysis.
+- **IDs:** PMID: 39295103 · PMCID: PMC11410877 · DOI: 10.1002/brb3.70037
+- **Autores:** Liu Q, Lu C, Chen M, Feng P · **Revista:** Brain and behavior · **Año:** 2024 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/39295103
+- **Tipo de evidencia:** metaanálisis (9 cohortes, 49.218 participantes)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"subclinical hyperthyroidism\" AND (TITLE:dementia OR TITLE:cognitive) AND (meta-analysis OR \"pooled\")")
+- **Hallazgo citado:** "During a mean follow-up of 10.2 years, 4044 participants developed dementia. The pooled results showed that compared to the participants with euthyroidism, those with subclinical hyperthyroidism had a higher incidence of dementia (risk ratio: 1.38, 95% confidence interval: 1.09 to 1.74"
+- **Usado en:** [[14-causas-autoinmunes]]
+
+### [REF-237] International consensus statement on an update of the classification criteria for definite antiphospholipid syndrome (APS).
+- **IDs:** PMID: 16420554 · DOI: 10.1111/j.1538-7836.2006.01753.x
+- **Autores:** Miyakis S, Lockshin MD, Atsumi T, Branch DW, Brey RL, Cervera R, Derksen RH, et al. · **Revista:** Journal of thrombosis and haemostasis · **Año:** 2006 · **Open Access:** no (resumen)
+- **URL:** https://europepmc.org/article/MED/16420554
+- **Tipo de evidencia:** consenso internacional (criterios de Sídney)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"International consensus statement on an update of the classification criteria for definite antiphospholipid syndrome\"") + NCBI efetch (resumen)
+- **Hallazgo citado:** "Based on this, we propose amendments to the Sapporo criteria." _(el resumen no detalla los criterios; el requisito de positividad persistente a ≥12 semanas se cita desde [REF-241])_
+- **Usado en:** [[14-causas-autoinmunes]]
+
+### [REF-238] 2023 ACR/EULAR antiphospholipid syndrome classification criteria.
+- **IDs:** PMID: 37640450 · DOI: 10.1136/ard-2023-224609
+- **Autores:** Barbhaiya M, Zuily S, Naden R, Hendry A, Manneville F, Amigo MC, Amoura Z, et al. · **Revista:** Annals of the rheumatic diseases · **Año:** 2023 · **Open Access:** no (resumen)
+- **URL:** https://europepmc.org/article/MED/37640450
+- **Tipo de evidencia:** criterios de clasificación (consenso + validación)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"2023 ACR/EULAR Antiphospholipid Syndrome Classification Criteria\" AND AUTH:\"Barbhaiya\"")
+- **Hallazgo citado:** "an entry criterion of at least one positive antiphospholipid antibody (aPL) test within 3 years of identification of an aPL-associated clinical criterion, followed by additive weighted criteria (score range 1-7 points each) clustered into six clinical domains" · "Patients accumulating at least three points each from the clinical and laboratory domains are classified as having APS." · "the new APS criteria vs the 2006 revised Sapporo classification criteria had a specificity of 99% vs 86%, and a sensitivity of 84% vs 99%."
+- **Usado en:** [[14-causas-autoinmunes]]
+
+### [REF-239] Development of the 2023 ACR/EULAR Antiphospholipid Syndrome Classification Criteria, Phase III-C Report: Assessment of Patient Scenarios (Derivation Cohort) and Refinement of Definitions.
+- **IDs:** PMID: 40621809 · DOI: 10.1002/acr.25599
+- **Autores:** Barbhaiya M, Zuily S, Jannat-Khah D, Amigo MC, Andrade D, Avcin T, Bertolaccini ML, et al. · **Revista:** Arthritis care & research · **Año:** 2026 · **Open Access:** no (resumen)
+- **URL:** https://europepmc.org/article/MED/40621809
+- **Tipo de evidencia:** desarrollo de criterios (cohorte de derivación, 314 casos)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"2023 ACR/EULAR Antiphospholipid Syndrome Classification Criteria\" AND AUTH:\"Barbhaiya\"")
+- **Hallazgo citado:** "Provoking venous thromboembolism (VTE) or arterial thrombosis (AT) risk factors reduced the size of the association with highly likely APS (RR 4.31 [95% CI 2.11-8.78] to RR 1.56 [95% CI 0.89-2.75] for VTE"
+- **Usado en:** [[14-causas-autoinmunes]]
+
+### [REF-240] American Society of Hematology 2023 guidelines for management of venous thromboembolism: thrombophilia testing.
+- **IDs:** PMID: 37195076 · PMCID: PMC10709681 · DOI: 10.1182/bloodadvances.2023010177
+- **Autores:** Middeldorp S, Nieuwlaat R, Baumann Kreuziger L, Coppens M, Houghton D, James AH, et al. · **Revista:** Blood advances · **Año:** 2023 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/37195076
+- **Tipo de evidencia:** guía de práctica clínica (GRADE)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"American Society of Hematology 2023 guidelines for management of venous thromboembolism: thrombophilia testing\"") + texto completo NCBI BioC PMC10709681
+- **Hallazgo citado:** "For patients with VTE provoked by a nonsurgical major transient risk factor who have completed primary short-term treatment, the ASH guideline panel suggests testing for thrombophilia to guide anticoagulant treatment duration." · "Nonsurgical major transient risk factors: for example, confinement to bed in hospital for at least 3 days with an acute illness" · (tabla de recomendaciones) "R1 Unprovoked VTE Do not test for thrombophilia Conditional" · "R2 VTE provoked by surgery Do not test for thrombophilia" · "a full thrombophilia panel (consisting of simultaneously testing for factor V Leiden [FVL], prothrombin 20210A gene mutation [PGM], deficiencies of antithrombin, protein C, or protein S, and antiphospholipid antibodies [APLAs])" · "the median prevalence for antiphospholipid antibodies or lupus anticoagulants was 9.7%" · "Nearly all recommendations are based on very low certainty in the evidence due to modeling assumptions."
+- **Usado en:** [[14-causas-autoinmunes]]
+
+### [REF-241] EULAR recommendations for the management of antiphospholipid syndrome in adults.
+- **IDs:** PMID: 31092409 · PMCID: PMC11034817 · DOI: 10.1136/annrheumdis-2019-215213
+- **Autores:** Tektonidou MG, Andreoli L, Limper M, Amoura Z, Cervera R, Costedoat-Chalumeau N, et al. · **Revista:** Annals of the rheumatic diseases · **Año:** 2019 · **Open Access:** sí (manuscrito de autor en PMC)
+- **URL:** https://europepmc.org/article/MED/31092409
+- **Tipo de evidencia:** recomendaciones EULAR (revisión sistemática + consenso)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"EULAR recommendations for the management of antiphospholipid syndrome in adults\" AND AUTH:\"Tektonidou\"") + texto completo NCBI BioC PMC11034817
+- **Hallazgo citado:** "Rivaroxaban should not be used in patients with APS with triple aPL positivity." · "In patients with provoked first venous thrombosis, therapy should be continued for a duration recommended for patients without APS according to international guidelines. Longer anticoagulation could be considered in patients with high-risk aPL profile in repeated measurements or other risk factors for recurrence." · "High-risk aPL profile. The presence (in 2 or more occasions at least 12 weeks apart) of lupus anticoagulant (measured according to ISTH guidelines), or of double ... or triple (all three subtypes) aPL positivity, or the presence of persistently high aPL titres."
+- **Usado en:** [[14-causas-autoinmunes]]
+
+### [REF-242] Lupus anticoagulant detection in anticoagulated patients. Guidance from the Scientific and Standardization Committee for lupus anticoagulant/antiphospholipid antibodies of the International Society on Thrombosis and Haemostasis.
+- **IDs:** PMID: 32619349 · DOI: 10.1111/jth.14846
+- **Autores:** Tripodi A, Cohen H, Devreese KMJ · **Revista:** Journal of thrombosis and haemostasis · **Año:** 2020 · **Open Access:** no (resumen)
+- **URL:** https://europepmc.org/article/MED/32619349
+- **Tipo de evidencia:** guía (ISTH-SSC)
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch: "Devreese[au] AND lupus anticoagulant[ti] AND guidance[ti]"; efetch resumen)
+- **Hallazgo citado:** "Anticoagulants are able to interfere with the tests used for LA detection, giving rise to occasional false-positive or false-negative LA." · "Direct oral anticoagulants (DOACs) affect LA detection. Hence, it is not recommended to attempt LA detection in those patients." · "LA detection during anticoagulation remains a challenge, especially for VKAs."
+- **Usado en:** [[14-causas-autoinmunes]]
+
+### [REF-243] Characteristics and prognosis of elderly-onset antiphospholipid syndrome: An observational cohort study.
+- **IDs:** PMID: 39033374 · DOI: 10.1177/09612033241266875
+- **Autores:** Luo L, Cai Q, Liu X, Yun Z, Li X, Yan R, Li C · **Revista:** Lupus · **Año:** 2024 · **Open Access:** no (resumen)
+- **URL:** https://europepmc.org/article/MED/39033374
+- **Tipo de evidencia:** cohorte observacional (161 pacientes con SAF trombótico)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "(TITLE:antiphospholipid OR TITLE:anticardiolipin) AND (TITLE:elderly OR TITLE:\"older\" OR TITLE:aging OR TITLE:\"late-onset\" OR TITLE:age)") + NCBI efetch (resumen)
+- **Hallazgo citado:** "A total of 161 APS patients were included in this study, 45 (28.0%) were elderly-onset APS." · "it is hard to differentiate APS from other acquired thrombophilia disorders in elderly-onset APS patients." · "Elderly-onset APS patients showed significantly lower positive rate (51.1% vs. 71.6%, p = .014) ... of lupus anticoagulant."
+- **Usado en:** [[14-causas-autoinmunes]]
+
+### [REF-244] Autoimmune primary adrenal insufficiency -current diagnostic approaches and future perspectives.
+- **IDs:** PMID: 38027140 · PMCID: PMC10667925 · DOI: 10.3389/fendo.2023.1285901
+- **Autores:** Wolff ASB, Kucuka I, Oftedal BE · **Revista:** Frontiers in endocrinology · **Año:** 2023 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/38027140
+- **Tipo de evidencia:** revisión
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "(\"small atrophic adrenal\" OR \"atrophic adrenals\" OR \"adrenal glands are small\" OR \"small or normal-sized adrenal\" OR \"atrophic adrenal glands\") AND (autoimmune) AND OPEN_ACCESS:Y AND PUB_TYPE:\"review\"") + texto completo Europe PMC/BioC PMC10667925
+- **Hallazgo citado:** "In routine laboratory assessments, hyponatremia, hyperkalemia, and hypoglycemia increase clinical suspicion of PAI." · "Morning cortisol concentration <140 nmol/L and an ACTH concentration twice the upper reference limit verifies a PAI diagnosis" · "Low aldosterone and high renin concentrations (or high plasma renin activity) indicate mineralocorticoid deficiency" · "raised TSH commonly seen in PAI due to the lack of the inhibitory effect of glucocorticoids on pituitary TSH secretion" · "histological studies of adrenal glands from deceased Addison's disease patients show significant mononuclear cell infiltration into the adrenal gland" · (tabla de causas) "Adrenal Hemorrhage Anti-phospholipid syndrome"
+- **Usado en:** [[14-causas-autoinmunes]]
+
+### [REF-245] Diagnosis and management of adrenal insufficiency.
+- **IDs:** PMID: 36958832 · PMCID: PMC11046533 · DOI: 10.7861/clinmed.2023-0067
+- **Autores:** Lewis A, Thant AA, Aslam A, Aung PPM, Azmi S · **Revista:** Clinical medicine (London, England) · **Año:** 2023 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/36958832
+- **Tipo de evidencia:** revisión
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: igual que [REF-244]) + texto completo PMC11046533
+- **Hallazgo citado:** "In the Western world, autoimmune adrenalitis accounts for more than 70% of all cases of primary adrenal insufficiency." · "In primary adrenal insufficiency, high 21-hydroxylase autoantibody titres indicate autoimmune adrenalitis (Addison's disease)." · (Box 1, bioquímica) "Hyponatraemia • Hyperkalaemia • ↑Urea • Metabolic acidosis • ↑TSH ... • Lymphocytosis • Eosinophilia"
+- **Usado en:** [[14-causas-autoinmunes]]
+
+### [REF-246] Diagnosis and Treatment of Primary Adrenal Insufficiency: An Endocrine Society Clinical Practice Guideline.
+- **IDs:** PMID: 26760044 · PMCID: PMC4880116 · DOI: 10.1210/jc.2015-1710
+- **Autores:** Bornstein SR, Allolio B, Arlt W, Barthel A, Don-Wauchope A, Hammer GD, et al. · **Revista:** The Journal of clinical endocrinology and metabolism · **Año:** 2016 · **Open Access:** sí (solo se recuperó el resumen)
+- **URL:** https://europepmc.org/article/MED/26760044
+- **Tipo de evidencia:** guía de práctica clínica
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch: "primary adrenal insufficiency[ti] AND Endocrine Society[ti] AND guideline[ti]"; efetch db=pmc, resumen)
+- **Hallazgo citado:** "Diagnosis of the underlying cause should include a validated assay of autoantibodies against 21-hydroxylase. In autoantibody-negative individuals, other causes should be sought."
+- **Usado en:** [[14-causas-autoinmunes]]
+
+### [REF-247] Case Report: Primary aldosteronism coexisting with adrenal insufficiency in a 73-year-old woman with paradoxical hyponatremia.
+- **IDs:** PMID: 42851567 · PMCID: PMC13646053 · DOI: 10.3389/fimmu.2026.1954159
+- **Autores:** Luo M, Qin Z, Tian Y, Tu Q, Zhao H, Li X, Zeng W, et al. · **Revista:** Frontiers in immunology · **Año:** 2026 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/42851567
+- **Tipo de evidencia:** caso clínico (con discusión de la literatura)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "\"autoimmune adrenalitis\" AND (\"atrophic adrenal\" OR \"adrenal atrophy\" OR \"small adrenal glands\") AND OPEN_ACCESS:Y") + texto completo NCBI BioC PMC13646053
+- **Hallazgo citado:** "In autoimmune Addison's disease, adrenal atrophy is the characteristic CT finding, whereas adrenal glands may appear normal or enlarged in early or non-atrophic stages" · "Primary aldosteronism (PA) and autoimmune polyglandular syndrome type 2 (APS-2) represent opposing ends of adrenal pathology-hyperfunction versus hypofunction. Their coexistence is exceptionally rare and diagnostically challenging."
+- **Usado en:** [[14-causas-autoinmunes]]
+
+### [REF-248] Autoimmune Addison's disease.
+- **IDs:** PMID: 32063488 · DOI: 10.1016/j.beem.2020.101379
+- **Autores:** Saverino S, Falorni A · **Revista:** Best practice & research. Clinical endocrinology & metabolism · **Año:** 2020 · **Open Access:** no (resumen)
+- **URL:** https://europepmc.org/article/MED/32063488
+- **Tipo de evidencia:** revisión
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch: "(autoimmune adrenalitis[ti] OR autoimmune Addison*[ti]) AND (review[pt] OR guideline[pt])"; efetch resumen)
+- **Hallazgo citado:** "Autoimmune Addison's disease (AAD) is the major cause of PAI" · "Presence of 21-hydroxylase autoantibodies (21OHAb) identifies subjects with ongoing clinical or pre-clinical adrenal autoimmunity." · "AAD requires life-long substitutive therapy"
+- **Usado en:** [[14-causas-autoinmunes]]
+
+### [REF-249] Vascular dementia: diagnostic criteria for research studies. Report of the NINDS-AIREN International Workshop.
+- **IDs:** PMID: 8094895 · DOI: 10.1212/wnl.43.2.250
+- **Autores:** Román GC, Tatemichi TK, Erkinjuntti T, Cummings JL, Masdeu JC, Garcia JH, Amaducci L, Orgogozo JM, Brun A, Hofman A, et al. · **Revista:** Neurology · **Año:** 1993 · **Open Access:** no (solo resumen)
+- **URL:** https://europepmc.org/article/MED/8094895
+- **Tipo de evidencia:** guía / criterios de consenso
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"Vascular dementia: diagnostic criteria for research studies\"") + NCBI efetch (resumen)
+- **Hallazgo citado:** "the variability in clinical course, which may be static, remitting, or progressive" · "specific clinical findings early in the course (eg, gait disorder, incontinence, or mood and personality changes) that support a vascular rather than a degenerative cause" · "the need to establish a temporal relationship between stroke and dementia onset for a secure diagnosis" · "the importance of brain imaging to support clinical findings"
+- **Usado en:** [[15-causas-vasculares]]
+
+### [REF-250] Diagnostic criteria for vascular cognitive disorders: a VASCOG statement.
+- **IDs:** PMID: 24632990 · PMCID: PMC4139434 · DOI: 10.1097/WAD.0000000000000034
+- **Autores:** Sachdev P, Kalaria R, O'Brien J, Skoog I, Alladi S, Black SE, Blacker D, Blazer DG, Chen C, Chui H, Ganguli M, Jellinger K, Jeste DV, Pasquier F, Paulsen J, Prins N, Rockwood K, Roman G, Scheltens P; International Society for Vascular Behavioral and Cognitive Disorders · **Revista:** Alzheimer Disease and Associated Disorders · **Año:** 2014 · **Open Access:** sí (manuscrito de autor en PMC; texto completo consultado)
+- **URL:** https://europepmc.org/article/MED/24632990
+- **Tipo de evidencia:** guía / criterios de consenso
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"Diagnostic criteria for vascular cognitive disorders\" AND VASCOG") + texto completo NCBI BioC PMC4139434
+- **Hallazgo citado:** "Evidence for significant vascular pathology in the brain usually relies on computed tomography (CT) or structural magnetic resonance imaging (MRI), with the latter being more sensitive" · "On a CT scan, lacunes are seen as small discrete hypodensities, but because of poorer spatial resolution of CT, they are more likely to be missed." · "On MRI, which is much more sensitive to white matter pathology than CT" · "For a diagnosis of probable VCD, both the clinical and neuroimaging criteria must be met. If the clinical criteria are met but neuroimaging is not available, a possible VCD diagnosis is made." · "[Onset is often abrupt with a stepwise or fluctuating course owing to multiple such events, with cognitive deficits persisting beyond three months after the event." · "Many individuals with VCD do not, however, present this picture and show a gradual onset with slow progress" · "WMLs are highly prevalent in the brains of elderly and even middle-aged individuals, and the lesions have to be extensive to be clinically significant." · "Early urinary frequency, urgency, and other urinary symptoms not explained by urologic disease" · exclusión: "Toxic and metabolic abnormalities, all of which may require specific investigations"
+- **Usado en:** [[15-causas-vasculares]]
+
+### [REF-251] Vascular dementia: Diagnostic criteria and supplementary exams. Recommendations of the Scientific Department of Cognitive Neurology and Aging of the Brazilian Academy of Neurology. Part I.
+- **IDs:** PMID: 29213752 · PMCID: PMC5619038 · DOI: 10.1590/S1980-57642011DN05040003
+- **Autores:** Engelhardt E, Tocquer C, André C, Moreira DM, Okamoto IH, Cavalcanti JLS; Working Group on Alzheimer's Disease and Vascular Dementia of the Brazilian Academy of Neurology · **Revista:** Dementia & Neuropsychologia · **Año:** 2011 · **Open Access:** sí (texto completo consultado)
+- **URL:** https://europepmc.org/article/MED/29213752
+- **Tipo de evidencia:** guía (recomendaciones de sociedad científica)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"vascular dementia\" AND (TITLE:criteria OR TITLE:diagnostic) AND (NINDS OR VASCOG OR VICCCS)") + fullTextXML PMC5619038
+- **Hallazgo citado:** "Class I cliniconeuropathological studies in possible and probable VaD diagnosed by NINDS-AIREN have shown low sensitivity and high specificity for probable VaD (43%/95%)" · "MRI is the method of choice for reaching a diagnosis of VaD (and vascular CIND), given its high sensitivity and spatial resolution" · "CT should be used when no MRI device is available and in special situations" · NINDS-AIREN: "the technique is essential for diagnosing probable VaD, where lack of the method leads to a default diagnosis of the \"possible\" category"
+- **Usado en:** [[15-causas-vasculares]]
+
+### [REF-252] Adrenal hemorrhage: a 25-year experience at the Mayo Clinic.
+- **IDs:** PMID: 11213304 · DOI: 10.1016/S0025-6196(11)63123-6
+- **Autores:** Vella A, Nippoldt TB, Morris JC 3rd · **Revista:** Mayo Clinic Proceedings · **Año:** 2001 · **Open Access:** no (solo resumen)
+- **URL:** https://europepmc.org/article/MED/11213304
+- **Tipo de evidencia:** serie retrospectiva (141 pacientes)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"Adrenal hemorrhage\" AND TITLE:\"Mayo Clinic\"") + NCBI efetch (resumen)
+- **Hallazgo citado:** "AH is a heterogeneous entity that occurs in the postoperative period, in the antiphospholipid-antibody syndrome, in heparin-associated thrombocytopenia, or in the setting of severe physical stress and multiorgan failure." · "Of the 141 cases of AH, 78 were bilateral, and 63 were unilateral." · "Fever and hypotension in the appropriate clinical setting necessitate further investigation."
+- **Usado en:** [[15-causas-vasculares]]
+
+### [REF-253] Clinical presentation and outcomes in patients with antiphospholipid syndrome-associated adrenal hemorrhage. A multicenter cohort study and systematic literature review.
+- **IDs:** PMID: 38244823 · DOI: 10.1016/j.clim.2024.109906
+- **Autores:** Meade-Aguilar JA, Figueroa-Parra G, Yang JX, Langenfeld HE, González-Treviño M, Dogra P, Bancos I, Moynagh MR, Murad MH, Prokop LJ, Hanson AC, Crowson CS, Duarte-García A · **Revista:** Clinical Immunology · **Año:** 2024 · **Open Access:** no (solo resumen)
+- **URL:** https://europepmc.org/article/MED/38244823
+- **Tipo de evidencia:** cohorte multicéntrica + revisión sistemática (256 pacientes)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"adrenal hemorrhage\" AND (TITLE:\"10-year\" OR TITLE:experience OR TITLE:series OR TITLE:cohort)") + NCBI efetch (resumen)
+- **Hallazgo citado:** "69% of patients had bilateral adrenal involvement and 64% presented adrenal insufficiency. The most common symptoms at presentation were abdominal pain in 79%, and nausea and vomiting 46%. Hyponatremia (77%) was the most common electrolyte abnormality." · "Factors associated with primary adrenal insufficiency were bilateral adrenal involvement at initial imaging (OR 3.73, CI; 95%, 1.47-9.46)"
+- **Usado en:** [[15-causas-vasculares]]
+
+### [REF-254] Acute spontaneous unilateral adrenal hemorrhage: etiology and imaging findings in six cases.
+- **IDs:** PMID: 30804610 · PMCID: PMC6383530 · DOI: 10.1590/0100-3984.2018.0041
+- **Autores:** Adôrno IF, Tibana TK, de Lima GCS, Martins LA, Gutierrez Junior W, Goldman SM, Nunes TF · **Revista:** Radiologia Brasileira · **Año:** 2019 · **Open Access:** sí (texto completo consultado)
+- **URL:** https://europepmc.org/article/MED/30804610
+- **Tipo de evidencia:** serie de casos (6) con revisión
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:adrenal AND (TITLE:hemorrhage OR TITLE:haemorrhage) AND TITLE:(imaging OR CT OR radiolog*)") + fullTextXML PMC6383530
+- **Hallazgo citado:** "only large bilateral hemorrhage will affect adrenal function severely enough to lead to adrenal insufficiency." · "Up to 50% of patients with bilateral adrenal hemorrhage eventually develop adrenal insufficiency with an increased risk of death" · "The laboratory test results showed cortisol within the limits of normality in five patients and alterations characteristic of adrenal insufficiency in the remaining patient." · "The adrenal mass attenuation values ranged from 45 HU to 70 HU in noncontrast scans; in cases in which nonionic iodinated contrast agent was injected, no enhancement was observed." · "The clinical features of adrenal hemorrhage are nonspecific, including abdominal pain, nausea, vomiting, hypotension, hypertension, low-grade fever, agitation, and decreased hematocrit"
+- **Usado en:** [[15-causas-vasculares]]
+
+### [REF-255] Imaging of nontraumatic adrenal hemorrhage.
+- **IDs:** PMID: 22733936 · DOI: 10.2214/AJR.11.7973
+- **Autores:** Jordan E, Poder L, Courtier J, Sai V, Jung A, Coakley FV · **Revista:** AJR. American Journal of Roentgenology · **Año:** 2012 · **Open Access:** no (solo resumen)
+- **URL:** https://europepmc.org/article/MED/22733936
+- **Tipo de evidencia:** revisión pictórica
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"nontraumatic adrenal\" AND (TITLE:imaging OR TITLE:hemorrhage)") + NCBI efetch (resumen)
+- **Hallazgo citado:** "Rapid development or evolution of a nonenhancing adrenal mass or masses with an adreniform shape or high T1 signal intensity on MR images of a patient under stress or with a bleeding diathesis, including anticoagulant use, suggests acute adrenal hemorrhage. Chronic hemorrhage appears as a thin-walled pseudocyst or atrophy. Imaging findings that may indicate underlying tumor include intralesional calcification, enhancement, and hypermetabolic activity on PET images."
+- **Usado en:** [[15-causas-vasculares]]
+
+### [REF-256] Bilateral Adrenal Hemorrhage and Acute Adrenal Insufficiency Secondary to Heparin-Induced Thrombocytopenia After Coronary Artery Bypass Graft Surgery.
+- **IDs:** PMID: 41467150 · PMCID: PMC12744800 · DOI: 10.1016/j.aed.2025.08.009
+- **Autores:** Yeh H, Shrestha S, Corpuz KAH, Paudel S · **Revista:** AACE Endocrinology and Diabetes · **Año:** 2025 · **Open Access:** sí (texto completo consultado)
+- **URL:** https://europepmc.org/article/MED/41467150
+- **Tipo de evidencia:** case report con revisión de casos previos
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "(TITLE:\"heparin-induced thrombocytopenia\") AND TITLE:adrenal") + fullTextXML PMC12744800
+- **Hallazgo citado:** "The adrenal glands have up to 60 arterioles but only a single central vein for venous drainage, which is susceptible to obstruction in the prothrombotic status of HIT." · "The subsequent increased capillary pressure due to venous obstruction leads to hemorrhage within the glands." · "Bilateral adrenal hemorrhage (BAH) induced by HIT is a rare but significant complication, primarily observed in patients who underwent orthopedic procedures and were associated with UFH." · "In the previously reported cases, the onset of thrombocytopenia and symptoms was 5-8 days after initial heparin exposure." · "The platelet counts dropped from 219,000/uL on day 1 to 53,000/uL on day 4 of hospitalization, with a nadir of 39,000/uL on day 5."
+- **Usado en:** [[15-causas-vasculares]]
+
+### [REF-257] Heparin-Induced Thrombocytopenia: A Review of New Concepts in Pathogenesis, Diagnosis, and Management.
+- **IDs:** PMID: 33578859 · PMCID: PMC7916628 · DOI: 10.3390/jcm10040683
+- **Autores:** Marchetti M, Zermatten MG, Bertaggia Calderara D, Aliotta A, Alberio L · **Revista:** Journal of Clinical Medicine · **Año:** 2021 · **Open Access:** sí (texto completo consultado)
+- **URL:** https://europepmc.org/article/MED/33578859
+- **Tipo de evidencia:** revisión narrativa
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"heparin-induced thrombocytopenia\" AND (PUB_TYPE:review) AND OPEN_ACCESS:y AND (TITLE:diagnosis)") + fullTextXML PMC7916628
+- **Hallazgo citado:** "compared to unfractionated heparin (UFH), far fewer ULCs are formed with low molecular weight heparins (LMWH), and none with fondaparinux" · "This explains the lower risk to develop HIT with LMWH." · "the 4T score (thrombocytopenia, timing, thrombosis, other causes of thrombocytopenia; 0–8 points) has been developed [ 47 ], and its use is currently recommended by the American Society of Hematology (ASH)" · "a low (0–3 points) 4T score can rule out HIT, while an intermediate (4–5) or high (6–8) score requires laboratory testing"
+- **Usado en:** [[15-causas-vasculares]]
+
+### [REF-258] Liddle Syndrome: Review of the Literature and Description of a New Case.
+- **IDs:** PMID: 29534496 · PMCID: PMC5877673 · DOI: 10.3390/ijms19030812
+- **Autores:** Tetti M, Monticone S, Burrello J, Matarazzo P, Veglio F, Pasini B, Jeunemaitre X, Mulatero P · **Revista:** International Journal of Molecular Sciences · **Año:** 2018 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/29534496
+- **Tipo de evidencia:** revisión narrativa + caso
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"Liddle syndrome\" AND PUB_TYPE:\"review\"") + texto completo fullTextXML PMC5877673
+- **Hallazgo citado:** "The most common clinical presentation of the disease is early onset hypertension, hypokalemia, metabolic alkalosis, suppressed plasma renin activity and low plasma aldosterone." · "A great variability in clinical features (hypertension severity, age at onset, plasma potassium concentration, urinary aldosterone excretion levels) suggested a variable penetrance of the disease" · "The specific treatment of LS is represented by K + -sparing diuretics amiloride and triamterene, that are ENaC blockers." · "Neither hypertension nor hypokalemia improve under treatment with spironolactone (since activation of the mineralocorticoid receptor is not implicated in Na + reabsorption) and this might represent an additional clinical criterion to suspect Liddle syndrome"
+- **Usado en:** [[16-causas-geneticas]]
+
+### [REF-259] Reverse Phenotypes of Patients with Genetically Confirmed Liddle Syndrome.
+- **IDs:** PMID: 38265765 · PMCID: PMC11108250 · DOI: 10.2215/CJN.0000000000000430
+- **Autores:** Granhøj J, Nøhr TK, Hinrichs GR, Rasmussen M, Svenningsen P · **Revista:** Clinical Journal of the American Society of Nephrology · **Año:** 2024 · **Open Access:** no (manuscrito en PMC; texto completo no recuperable por la API)
+- **URL:** https://europepmc.org/article/MED/38265765
+- **Tipo de evidencia:** revisión sistemática con fenotipado inverso (268 pacientes con Liddle confirmado genéticamente)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "EXT_ID:38265765 AND SRC:MED") — solo resumen
+- **Hallazgo citado:** "Hypertension sensitive to ENaC inhibition was present in 97% of adults carrying Liddle syndrome variants while hypokalemia, metabolic alkalosis, and plasma renin and aldosterone suppression showed incomplete penetrance." · "95% and 55% of patients had a family history of hypertension or cerebrovascular events, respectively."
+- **Usado en:** [[16-causas-geneticas]]
+
+### [REF-260] Apparent mineralocorticoid excess: comprehensive overview of molecular genetics.
+- **IDs:** PMID: 36329487 · PMCID: PMC9632093 · DOI: 10.1186/s12967-022-03698-9
+- **Autores:** Lu YT, Zhang D, Zhang QY, Zhou ZM, Yang KQ, Zhou XL, Peng F · **Revista:** Journal of Translational Medicine · **Año:** 2022 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/36329487
+- **Tipo de evidencia:** revisión narrativa
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"apparent mineralocorticoid excess\" AND (HSD11B2 OR congenital) AND PUB_TYPE:\"review\"") + texto completo NCBI BioC PMC9632093
+- **Hallazgo citado:** "Apparent mineralocorticoid excess is an autosomal recessive form of monogenic disease characterized by juvenile resistant low-renin hypertension, marked hypokalemic alkalosis, low aldosterone levels, and high ratios of cortisol to cortisone metabolites." · "Classic AME usually starts in infancy to juvenile and typically manifests as low birth weight, refractory hypertension, delayed growth, polyuria and polydipsia, failure to thrive." · "In the literature, non-classic AME is commonly presented in adolescents or adults which develops much later than classic AME." · "Additionally, excessive ingestion of exogenous 11β-HSD2 inhibitors such as licorice and azole antifungals results in MR induced hypertension"
+- **Usado en:** [[16-causas-geneticas]]
+
+### [REF-261] Apparent mineralocorticoid excess in Israel: a case series and literature review.
+- **IDs:** PMID: 38652803 · DOI: 10.1093/ejendo/lvae049
+- **Autores:** Lebel A, Ben Shalom E, Mokatern R, Halevy R, Zehavi Y, Magen D · **Revista:** European Journal of Endocrinology · **Año:** 2024 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/38652803
+- **Tipo de evidencia:** serie de casos (7 pacientes) + revisión
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"apparent mineralocorticoid excess\" AND (HSD11B2 OR congenital) AND PUB_TYPE:\"review\"") — solo resumen
+- **Hallazgo citado:** "Apparent mineralocorticoid excess (AME) syndrome is an ultra-rare autosomal-recessive tubulopathy, caused by mutations in HSD11B2, leading to excessive activation of the kidney mineralocorticoid receptor, and characterized by early-onset low-renin hypertension, hypokalemia, and risk of chronic kidney disease (CKD)." · "Five patients presented at early childhood with normal estimated glomerular filtration rate (eGFR), while 2 patients presented during late childhood with CKD."
+- **Usado en:** [[16-causas-geneticas]]
+
+### [REF-262] Rare types of congenital adrenal hyperplasia: report of five children with 11β-hydroxylase deficiency including pathogenic and novel CYP11B1 variants.
+- **IDs:** PMID: 42429691 · PMCID: PMC13354034 · DOI: 10.20945/2359-4292-2026-0073
+- **Autores:** Bala A, Banerjee S, George A, Srivastava P, Kumar M, Kc N, Yadav J, Kumar R, et al. · **Revista:** Archives of Endocrinology and Metabolism · **Año:** 2026 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/42429691
+- **Tipo de evidencia:** serie de casos (5 niños)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"11beta-hydroxylase deficiency\" OR TITLE:\"11β-hydroxylase deficiency\" OR TITLE:\"17alpha-hydroxylase deficiency\" OR TITLE:\"17α-hydroxylase deficiency\"") — resumen
+- **Hallazgo citado:** "It leads to impaired cortisol synthesis, resulting in increased adrenocorticotropic hormone stimulation and consequent accumulation of steroid precursors, which are diverted to androgen synthesis. In addition, the accumulation of 11-deoxycorticosterone, which is a potent mineralocorticoid, causes hyporeninemic hypokalemic hypertension."
+- **Usado en:** [[16-causas-geneticas]]
+
+### [REF-263] [Clinical analysis of two cases of 11β-hydroxylase deficiency diagnosed after adrenal mass resection].
+- **IDs:** PMID: 42733267 · DOI: 10.3760/cma.j.cn112138-20260414-00217
+- **Autores:** Wang YJ, Yao XY, Wang XL, Lyu ZH · **Revista:** Zhonghua Nei Ke Za Zhi · **Año:** 2026 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/42733267
+- **Tipo de evidencia:** case report (2 casos)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"11beta-hydroxylase deficiency\" OR TITLE:\"11β-hydroxylase deficiency\" OR TITLE:\"17alpha-hydroxylase deficiency\" OR TITLE:\"17α-hydroxylase deficiency\"") — resumen en inglés
+- **Hallazgo citado:** "The two patients included one female (Patient 1, 37 years old) and one male (Patient 2, 22 years old); both presented with adrenal masses as a major manifestation accompanied by hypertension." · "For patients with adrenal masses accompanied by hypertension, hypokalemia, low renin and low aldosterone levels, precocious puberty, or female virilization, comprehensive endocrine hormonal evaluation and genetic testing should be performed to establish a definitive diagnosis before any treatment decisions are made, in order to avoid unnecessary adrenal surgery."
+- **Usado en:** [[16-causas-geneticas]]
+
+### [REF-264] Novel CYP17A1 variants and functional validation in a large Chinese cohort of complete 17α-hydroxylase deficiency.
+- **IDs:** PMID: 41860303 · DOI: 10.1210/clinem/dgag049
+- **Autores:** Cao Y, Lu L, Li M, Tong A, Chen S, Zhang X, Zhang W, Guo B, et al. · **Revista:** The Journal of Clinical Endocrinology and Metabolism · **Año:** 2026 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/41860303
+- **Tipo de evidencia:** cohorte (113 pacientes con confirmación genética)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"11beta-hydroxylase deficiency\" OR TITLE:\"11β-hydroxylase deficiency\" OR TITLE:\"17alpha-hydroxylase deficiency\" OR TITLE:\"17α-hydroxylase deficiency\"") — resumen
+- **Hallazgo citado:** "All patients presented as phenotypic females, with a median diagnostic age of 17 years. Hypertension (93.58%) and hypokalemia (74.31%) were the dominant clinical features, and 91.26% exhibited Tanner stage I breast development."
+- **Usado en:** [[16-causas-geneticas]]
+
+### [REF-265] Recurrent activating mutation in PRKACA in cortisol-producing adrenal tumors.
+- **IDs:** PMID: 24747643 · PMCID: PMC4074779 · DOI: 10.1038/ng.2956
+- **Autores:** Goh G, Scholl UI, Healy JM, Choi M, Prasad ML, Nelson-Williams C, Kunstman JW, Korah R, et al. · **Revista:** Nature Genetics · **Año:** 2014 · **Open Access:** sí (manuscrito de autor)
+- **URL:** https://europepmc.org/article/MED/24747643
+- **Tipo de evidencia:** estudio genómico (exoma de 25 pares tumor-normal; validación en 63 tumores)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:PRKACA AND TITLE:(cortisol OR Cushing) AND (somatic) AND PUB_YEAR:[2014 TO 2015]") — resumen
+- **Hallazgo citado:** "We performed exome sequencing of 25 tumor-normal pairs and identified 2 subgroups." · "Six others had somatic mutations in PRKACA (protein kinase A (PKA) catalytic subunit) resulting in a p.Leu206Arg substitution. Further sequencing identified this mutation in 13 of 63 tumors (35% of adenomas with overt Cushing's syndrome)." · "PRKACA, GNAS and CTNNB1 mutations were mutually exclusive."
+- **Usado en:** [[16-causas-geneticas]]
+
+### [REF-266] Germline PRKACA amplification leads to Cushing syndrome caused by 3 adrenocortical pathologic phenotypes.
+- **IDs:** PMID: 25449630 · PMCID: PMC6309372 · DOI: 10.1016/j.humpath.2014.09.005
+- **Autores:** Carney JA, Lyssikatos C, Lodish MB, Stratakis CA · **Revista:** Human Pathology · **Año:** 2015 · **Open Access:** no (manuscrito de autor en PMC)
+- **URL:** https://europepmc.org/article/MED/25449630
+- **Tipo de evidencia:** serie de casos (5 pacientes)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:PRKACA AND TITLE:(cortisol OR Cushing) AND (somatic) AND PUB_YEAR:[2014 TO 2015]") + efetch NCBI (resumen)
+- **Hallazgo citado:** "We describe the pathology of 5 patients with germline PRKACA copy number gain and Cushing syndrome: 4 males and 1 female, aged 2 to 43 years, including a mother and son. Imaging showed normal or slightly enlarged adrenal glands in 4 patients and a unilateral mass in the fifth."
+- **Usado en:** [[16-causas-geneticas]]
+
+### [REF-267] ARMC5 mutations in macronodular adrenal hyperplasia with Cushing's syndrome.
+- **IDs:** PMID: 24283224 · PMCID: PMC4727443 · DOI: 10.1056/NEJMoa1304603
+- **Autores:** Assié G, Libé R, Espiard S, Rizk-Rabin M, Guimier A, Luscap W, Barreau O, Lefèvre L, et al. · **Revista:** The New England Journal of Medicine · **Año:** 2013 · **Open Access:** no (manuscrito de autor en PMC)
+- **URL:** https://europepmc.org/article/MED/24283224
+- **Tipo de evidencia:** estudio genético (33 pacientes)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:ARMC5 AND TITLE:(macronodular OR hyperplasia) AND PUB_YEAR:[2013 TO 2014]") — resumen
+- **Hallazgo citado:** "We genotyped blood and tumor DNA obtained from 33 patients with corticotropin-independent macronodular adrenal hyperplasia (12 men and 21 women who were 30 to 73 years of age)" · "ARMC5 mutations were detected in tumors obtained from 18 of 33 patients (55%). In all cases, both alleles of ARMC5 carried mutations: one germline and the other somatic." · "Genetic testing for this condition, which often has a long and insidious prediagnostic course, might result in earlier identification and better management."
+- **Usado en:** [[16-causas-geneticas]]
+
+### [REF-268] Primary bilateral macronodular adrenal hyperplasia: definitely a genetic disease.
+- **IDs:** PMID: 35922573 · DOI: 10.1038/s41574-022-00718-y
+- **Autores:** Cavalcante IP, Berthon A, Fragoso MC, Reincke M, Stratakis CA, Ragazzon B, Bertherat J · **Revista:** Nature Reviews Endocrinology · **Año:** 2022 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/35922573
+- **Tipo de evidencia:** revisión
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "(TITLE:\"bilateral macronodular adrenal hyperplasia\" OR TITLE:\"bilateral macronodular adrenocortical\") AND PUB_TYPE:\"review\" AND PUB_YEAR:[2019 TO 2026]") — resumen
+- **Hallazgo citado:** "To date, pathogenic variants of ARMC5 are responsible for 20-25% of PBMAH, whereas germline KDM1A alterations have been identified in >90% of PBMAH causing food-dependent Cushing syndrome. The identification of pathogenic variants in ARMC5 and KDM1A demonstrated that PBMAH, despite mostly being diagnosed in adults aged 45-60 years, is a genetic disorder."
+- **Usado en:** [[16-causas-geneticas]]
+
+### [REF-269] Identification of predictive criteria for pathogenic variants of primary bilateral macronodular adrenal hyperplasia (PBMAH) gene ARMC5 in 352 unselected patients.
+- **IDs:** PMID: 35521700 · DOI: 10.1530/EJE-21-1032
+- **Autores:** Bouys L, Vaczlavik A, Jouinot A, Vaduva P, Espiard S, Assié G, Libé R, Perlemoine K, et al. · **Revista:** European Journal of Endocrinology · **Año:** 2022 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/35521700
+- **Tipo de evidencia:** cohorte retrospectiva multicéntrica (352 casos índice, 12 centros europeos)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:ARMC5 AND TITLE:\"predictive criteria\"") — resumen
+- **Hallazgo citado:** "ARMC5-mutated patients showed a constant, bilateral adrenal involvement and at least a possible autonomous cortisol secretion (defined by a plasma cortisol after 1 mg dexamethasone suppression above 50 nmol/L), while these criteria were not systematic in WT patients (78.3%). The association of these two criteria holds a 100% sensitivity and a 100% negative predictive value for ARMC5 pathogenic variant." · "To minimize negative ARMC5 screening, genotyping should be limited to clear bilateral adrenal involvement and autonomous cortisol secretion"
+- **Usado en:** [[16-causas-geneticas]]
+
+### [REF-270] The mutational landscape of ARMC5 in Primary Bilateral Macronodular Adrenal Hyperplasia: an update.
+- **IDs:** PMID: 39910635 · PMCID: PMC11796173 · DOI: 10.1186/s13023-025-03554-1
+- **Autores:** Bouys L, Vaczlavik A, Cavalcante IP, Violon F, Jouinot A, Berthon A, Vaduva P, Espiard S, et al. · **Revista:** Orphanet Journal of Rare Diseases · **Año:** 2025 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/39910635
+- **Tipo de evidencia:** revisión (actualización del espectro mutacional)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "(TITLE:\"bilateral macronodular adrenal hyperplasia\" OR TITLE:\"bilateral macronodular adrenocortical\") AND PUB_TYPE:\"review\" AND PUB_YEAR:[2019 TO 2026]") + texto completo fullTextXML PMC11796173
+- **Hallazgo citado:** "the study stated that ARMC5 genotyping should be offered to all index patients presenting clear bilateral adrenal macronodules associated with at least a mild autonomous cortisol secretion defined by a morning plasma cortisol after 1 mg DST above 50 nmol/L as previously proposed [ 48 , 49 ] and to all first-degree relatives of ARMC5 pathogenic variant carriers" · "In the case of associated clinical features suggesting a syndromic presentation such as MEN1, FAP or HLRCC, a complementary genotyping of MEN1 , APC or FH genes should be considered" · "Meningioma is, at present, the only other tumor type besides PBMAH, for which molecular studies suggest a causative role for ARMC5 ."
+- **Usado en:** [[16-causas-geneticas]]
+
+### [REF-271] Analysis of clinical and pathological features of primary bilateral macronodular adrenocortical hyperplasia compared with unilateral cortisol-secreting adrenal adenoma.
+- **IDs:** PMID: 33241022 · PMCID: PMC7576081 · DOI: 10.21037/atm-20-5963
+- **Autores:** Zhang Q, Xiao H, Zhao L, Li Y, Chen K, Zang L, Du J, Wang X, et al. · **Revista:** Annals of Translational Medicine · **Año:** 2020 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/33241022
+- **Tipo de evidencia:** cohorte (46 PBMAH frente a 205 adenomas unilaterales)
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch db=pubmed, query: "macronodular[ti] AND (hyperplasia[ti] OR disease[ti]) AND (asymmetric*[tiab] OR unilateral[ti])") + texto completo NCBI BioC PMC7576081
+- **Hallazgo citado:** "PBMAH patients usually present at their 50 to 60 years, often older than those with PPNAD, Cushing's disease, and UAA" · "hypercortisolism usually develops slowly, and the CS symptoms may take several years to unfold fully" · "The time from the first symptoms of PBMAH to the diagnosis can be about 7.8 years" · "In our PBMAH patients, the male to female ratio was 1.3:1 with a mean age of 52.1 years and a mean disease course of 6.5 years"
+- **Usado en:** [[16-causas-geneticas]]
+
+### [REF-272] The clinical characteristics and pathogenic variants of primary pigmented nodular adrenocortical disease in 210 patients: a systematic review.
+- **IDs:** PMID: 39006359 · PMCID: PMC11240189 · DOI: 10.3389/fendo.2024.1356870
+- **Autores:** Sun J, Ding L, He L, Fu H, Li R, Feng J, Dong J, Liao L · **Revista:** Frontiers in Endocrinology · **Año:** 2024 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/39006359
+- **Tipo de evidencia:** revisión sistemática (210 pacientes)
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "\"primary pigmented nodular adrenocortical disease\"[ti] AND (review[pt] OR series[ti] OR cohort[ti])")
+- **Hallazgo citado:** "A total of 210 patients in 86 articles were enrolled with a median age of 22 and a female-to-male ratio of 2:1." · "The most common mutation was PKAR1A, accounting for 79.47% (120/151)." · "For young patients with Cushing's syndrome, especially female patients with spotty skin pigmentation and osteoporosis/osteopenia, PPNAD should be considered."
+- **Usado en:** [[16-causas-geneticas]]
+
+### [REF-273] Cushing syndrome in the McCune-Albright syndrome.
+- **IDs:** PMID: 20157193 · PMCID: PMC2853983 · DOI: 10.1210/jc.2009-2321
+- **Autores:** Brown RJ, Kelly MH, Collins MT · **Revista:** The Journal of Clinical Endocrinology and Metabolism · **Año:** 2010 · **Open Access:** no (manuscrito en PMC)
+- **URL:** https://europepmc.org/article/MED/20157193
+- **Tipo de evidencia:** cohorte (112 pacientes del NIH) + revisión de 21 casos
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"Cushing syndrome in the McCune-Albright syndrome\"") — resumen
+- **Hallazgo citado:** "The prevalence of CS among NIH patients was 7.1%. The median age at diagnosis was 3 months."
+- **Usado en:** [[16-causas-geneticas]]
+
+### [REF-274] Adrenal involvement in multiple endocrine neoplasia type 1: results of 7 years prospective screening.
+- **IDs:** PMID: 17235589 · DOI: 10.1007/s00423-006-0124-7
+- **Autores:** Waldmann J, Bartsch DK, Kann PH, Fendrich V, Rothmund M, Langer P · **Revista:** Langenbeck's Archives of Surgery · **Año:** 2007 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/17235589
+- **Tipo de evidencia:** cohorte prospectiva (38 pacientes con MEN1)
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "(MEN1[ti] OR \"multiple endocrine neoplasia type 1\"[ti]) AND adrenal[ti]")
+- **Hallazgo citado:** "In 21 (55%) patients, adrenal involvement of the disease was detected." · "Median tumor size was 12 mm (5-40 mm)." · "Twelve patients had unilateral while nine had bilateral adrenal lesions." · "MEN-1-associated adrenal tumors are mostly small, benign, and nonfunctioning and much more common than previously reported."
+- **Usado en:** [[16-causas-geneticas]]
+
+### [REF-275] TP53 germline mutations in adult patients with adrenocortical carcinoma.
+- **IDs:** PMID: 22170717 · DOI: 10.1210/jc.2011-1982
+- **Autores:** Herrmann LJ, Heinze B, Fassnacht M, Willenberg HS, Quinkler M, Reisch N, Zink M, Allolio B, et al. · **Revista:** The Journal of Clinical Endocrinology and Metabolism · **Año:** 2012 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/22170717
+- **Tipo de evidencia:** cohorte (103 adultos con carcinoma adrenocortical)
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "(TP53[ti] OR \"Li-Fraumeni\"[ti]) AND \"adrenocortical carcinoma\"[ti] AND adult*[ti]")
+- **Hallazgo citado:** "According to the Chompret criteria for LFS, any patient with adrenocortical cancer (ACC), irrespective of age and family history, is at high risk for a TP53 germline mutation." · "In the 23 patients with ACC below the age of 40 yr, 13% (95% confidence interval, 3.7-32.9%) carried a TP53 germline mutation, whereas such mutations were rare in older patients with ACC." · "in younger adults (<40 yr old) with ACC, screening for TP53 germline mutations may be justified."
+- **Usado en:** [[16-causas-geneticas]]
+
+### [REF-276] Primary unilateral macronodular adrenal hyperplasia with concomitant glucocorticoid and androgen excess and KDM1A inactivation.
+- **IDs:** PMID: 39171930 · PMCID: PMC11378072 · DOI: 10.1093/ejendo/lvae106
+- **Autores:** Elhassan YS, Appenzeller S, Landwehr LS, Lippert J, Popat D, Gilligan LC, Abdi L, Goh E, et al. · **Revista:** European Journal of Endocrinology · **Año:** 2024 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/39171930
+- **Tipo de evidencia:** case report con estudio genómico
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "macronodular[ti] AND (hyperplasia[ti] OR disease[ti]) AND (asymmetric*[tiab] OR unilateral[ti])")
+- **Hallazgo citado:** "Primary unilateral macronodular adrenal hyperplasia (PUMAH) with concomitant glucocorticoid and androgen excess has never been encountered or studied." · "The patient presented during pregnancy (22nd week of gestation)" · "Imaging showed a persistently normal contralateral adrenal gland. Whole-exome sequencing of 4 representative nodules detected KDM1A germline variants"
+- **Usado en:** [[16-causas-geneticas]]
+
+### [REF-277] Exogenous Cushing's syndrome and glucocorticoid withdrawal.
+- **IDs:** PMID: 15850848 · PMCID: — · DOI: 10.1016/j.ecl.2005.01.013
+- **Autores:** Hopkins RL, Leinung MC · **Revista:** Endocrinology and Metabolism Clinics of North America · **Año:** 2005 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/15850848
+- **Tipo de evidencia:** revisión
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch `exogenous cushing*[ti] AND glucocorticoid withdrawal[ti]`, 2 hits; efetch abstract)
+- **Hallazgo citado:** "It is therefore important for the physician to be aware of the possibility of both iatrogenic and factitious Cushing's syndrome. Although most common with oral therapy, it is also important to be alert to the fact that all forms of glucocorticoid delivery have the potential to cause Cushing's syndrome."
+- **Usado en:** [[17-causas-farmacologicas]]
+
+### [REF-278] Inhaled corticosteroid use in HIV-positive individuals taking protease inhibitors: a review of pharmacokinetics, case reports and clinical management.
+- **IDs:** PMID: 23590676 · PMCID: PMC3758391 · DOI: 10.1111/hiv.12039
+- **Autores:** Saberi P, Phengrasamy T, Nguyen DP · **Revista:** HIV Medicine · **Año:** 2013 · **Open Access:** sí (manuscrito de autor en PMC)
+- **URL:** https://europepmc.org/article/MED/23590676
+- **Tipo de evidencia:** revisión (farmacocinética + casos)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"inhaled corticosteroid\" AND TITLE:\"protease inhibitors\"", 1 hit) + efetch abstract
+- **Hallazgo citado:** "As a consequence of inhibition of the hepatic cytochrome P450 3A4 isozyme, treatment with HIV protease inhibitors can result in significant drug-drug interactions. One noteworthy interaction is between protease inhibitors and inhaled or intranasal corticosteroids. This interaction can result in adrenal insufficiency and iatrogenic Cushing's syndrome"
+- **Usado en:** [[17-causas-farmacologicas]]
+
+### [REF-279] Iatrogenic cushing syndrome secondary to ritonavir-epidural triamcinolone interaction: an illustrative case and review.
+- **IDs:** PMID: 24895495 · PMCID: PMC4033556 · DOI: 10.1155/2014/849432
+- **Autores:** Sadarangani S, Berg ML, Mauck W, Rizza S · **Revista:** Interdisciplinary Perspectives on Infectious Diseases · **Año:** 2014 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/24895495
+- **Tipo de evidencia:** case report + revisión
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:(iatrogenic OR exogenous) AND TITLE:\"Cushing\" AND (inhaled OR ritonavir OR itraconazole) AND PUB_TYPE:\"review\"", 3 hits) + efetch abstract
+- **Hallazgo citado:** "HIV positive patients on ritonavir-containing antiretroviral therapy (ART) can develop iatrogenic Cushing syndrome (IACS) and adrenal insufficiency as a result of drug-drug interactions with inhaled or intranasal glucocorticoid therapy. Reports related to epidural triamcinolone injections are relatively uncommon but increasingly reported." · "Prevention of drug-drug interactions by taking a thorough medication history for patients on ritonavir-containing ART regimens before prescribing any form of corticosteroid is crucial"
+- **Usado en:** [[17-causas-farmacologicas]]
+
+### [REF-280] Measuring cortisol in Cushing syndrome: diagnosis, monitoring, and cortisol circadian rhythm improvement.
+- **IDs:** PMID: 41830485 · PMCID: PMC13183435 · DOI: 10.1210/clinem/dgag095
+- **Autores:** Hamidi O, St-Jean M, Lacroix A, Bancos I · **Revista:** The Journal of Clinical Endocrinology and Metabolism · **Año:** 2026 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/41830485
+- **Tipo de evidencia:** revisión
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "(synthetic glucocorticoid* OR exogenous glucocorticoid*) AND urine AND (\"mass spectrometry\" OR LC-MS) AND (Cushing OR screening)", 1360 hits) + texto completo NCBI BioC PMC13183435
+- **Hallazgo citado:** "Guidelines recommend first excluding exogenous CS due to glucocorticoid exposure through oral, rectal, inhaled, topical, or injected routes, as well as from other agents with glucocorticoid activity such as high-dose progestogens (eg, megestrol acetate), before performing biochemical screening for hypercortisolism in patients with clinical suspicion of endogenous CS." · "In contrast, immunoassays are less specific due to cross-reactivity with cortisol metabolites and synthetic glucocorticoids, a limitation that applies to any cortisol measurement using an immunoassay" · "False-positive LNSC is also seen in patients who smoke, use chewing tobacco, or eat licorice (due to 11β-hydroxysteroid dehydrogenase type 2 [11β-HSD2] inhibition)"
+- **Usado en:** [[17-causas-farmacologicas]]
+
+### [REF-281] Rare causes of exogenous Cushing's Syndrome: a challenge for endocrinologists.
+- **IDs:** PMID: 42371340 · PMCID: PMC13627164 · DOI: 10.1007/s40618-026-02970-9
+- **Autores:** Marino Picciola V, Medici M, Ambrosio MR, Zatelli MC · **Revista:** Journal of Endocrinological Investigation · **Año:** 2026 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/42371340
+- **Tipo de evidencia:** revisión narrativa
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch `(iatrogenic[ti] OR exogenous[ti]) AND cushing*[ti] AND review[pt] AND (diagnos*[tiab])`, 5 hits; efetch abstract) + texto completo Europe PMC fullTextXML PMC13627164
+- **Hallazgo citado:** "ACTH and cortisol production are suppressed in ExCS due to negative feedback on the HPA, which also distinguishes it from endogenous hypercortisolism" · "Conventional immunoassays may exhibit cross-reactivity with synthetic GC or their metabolites, potentially leading to misleadingly elevated cortisol concentrations depending on the specific GC, the timing of exposure, and the residual endogenous cortisol secretion" · "First, herbal or traditional remedies adulterated with undeclared GC." · "advanced analytical methods, including liquid chromatography-tandem mass spectrometry (LC-MS/MS) and liquid chromatography-high resolution mass spectrometry (LC-HRMS), are essential to detect synthetic or undeclared GC and differentiate these cases from endogenous hypercortisolism."
+- **Usado en:** [[17-causas-farmacologicas]]
+
+### [REF-282] Factitious, or iatrogenic but unexpected Cushing's syndrome.
+- **IDs:** PMID: 36963757 · PMCID: — · DOI: 10.1016/j.ando.2023.03.007
+- **Autores:** Cristante J, Chabre O · **Revista:** Annales d'Endocrinologie · **Año:** 2023 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/36963757
+- **Tipo de evidencia:** revisión
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch `(synthetic glucocorticoid*[tiab] OR exogenous glucocorticoid*[tiab] OR exogenous corticosteroid*[tiab]) AND (urine[tiab] OR urinary[tiab]) AND (mass spectrometry[tiab] OR LC-MS*[tiab]) AND (Cushing*[tiab] OR adrenal insufficiency[tiab] OR screen*[tiab])`, 15 hits; efetch abstract)
+- **Hallazgo citado:** "In some cases, however, iatrogenic Cushing's syndrome may be unexpected by the prescribing physician as the true exposure to corticoids may depend largely on the patient: this is the case for topical steroids used in inflammatory skin diseases such as psoriasis." · "The best evidence for FCS is the demonstration by LC-MS/MS of exogenous glucocorticoid in his urine or plasma but this requires that the patient has not stopped to take glucocorticoid at the time of exploration. FCS related to hydrocortisone can be difficult to prove and to distinguish from cyclical Cushing's syndrome."
+- **Usado en:** [[17-causas-farmacologicas]]
+
+### [REF-283] Detection of synthetic glucocorticoids by liquid chromatography-tandem mass spectrometry in patients being investigated for Cushing's syndrome.
+- **IDs:** PMID: 21846739 · PMCID: — · DOI: 10.1258/acb.2011.010250
+- **Autores:** Djedovic NK, Rainbow SJ · **Revista:** Annals of Clinical Biochemistry · **Año:** 2011 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/21846739
+- **Tipo de evidencia:** estudio de laboratorio (método + serie de 154 pacientes)
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (misma esearch que [[referencias#REF-282]]; efetch abstract)
+- **Hallazgo citado:** "We report a liquid chromatography-tandem mass spectrometry (LC-MS/MS) method for the detection of four commonly prescribed steroid drugs (prednisolone, dexamethasone, betamethasone and beclomethasone dipropionate) while simultaneously measuring 24-h urine free cortisol and cortisone in patients." · "Analysis of 219 samples collected from 154 patients (55 male and 99 female) revealed the presence of prednisolone in five samples from three patients. Dexamethasone was detected in samples from four patients, and betamethasone was detected in one sample."
+- **Usado en:** [[17-causas-farmacologicas]]
+
+### [REF-284] Factitious Cushing's Syndrome: A Diagnosis to Consider When Evaluating Hypercortisolism.
+- **IDs:** PMID: 30886602 · PMCID: PMC6409302 · DOI: 10.3389/fendo.2019.00129
+- **Autores:** Pineyro MM, Redes L, De Mattos S, Sanchez L, Brignardello E, Bianchi V, Ems V, Centurión D, Viola M · **Revista:** Frontiers in Endocrinology · **Año:** 2019 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/30886602
+- **Tipo de evidencia:** case report + revisión de la literatura
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (misma esearch que [[referencias#REF-282]]) + texto completo NCBI BioC PMC6409302
+- **Hallazgo citado:** "Laboratory features that suggest factitious Cushing's syndrome are erratic and fluctuating cortisol measurements as well as suppressed ACTH." · "Exogenous glucocorticoid ingestion may yield high cortisol levels depending on the degree of cross-reactivity, the timing of ingestion, and the patient's endogenous cortisol secretion." · "A synthetic glucocorticoid serum screen by liquid chromatography-tandem mass spectrometry (LC-MS/MS) sent to Mayo Clinic lab revealed high levels of serum prednisone and prednisolone." · "With the diagnosis of probable primary pigmented nodular adrenocortical disease a unilateral right adrenelectomy was performed. Histopathological examination revealed normal adrenal gland."
+- **Usado en:** [[17-causas-farmacologicas]]
+
+### [REF-285] Factitious Cushing syndrome.
+- **IDs:** PMID: 8855803 · PMCID: — · DOI: 10.1210/jcem.81.10.8855803
+- **Autores:** Cizza G, Nieman LK, Doppman JL, Passaro MD, Czerwiec FS, Chrousos GP, Cutler GB · **Revista:** The Journal of Clinical Endocrinology and Metabolism · **Año:** 1996 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/8855803
+- **Tipo de evidencia:** serie (6 pacientes entre 860 evaluados en el NIH)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"factitious\" AND TITLE:\"Cushing\"", 4 hits) + efetch abstract
+- **Hallazgo citado:** "Adrenal computed tomography, performed in two patients, showed small adrenal glands (n = 1) or a left-sided mass (n = 1)" · "To conserve time and resources, high pressure liquid chromatography analysis of urine steroids, the most definitive test for the factitious disorder, should be performed whenever there is clinical suspicion of glucocorticoid abuse."
+- **Usado en:** [[17-causas-farmacologicas]]
+
+### [REF-286] The association between consistent licorice ingestion, hypertension and hypokalaemia: a systematic review and meta-analysis.
+- **IDs:** PMID: 28660884 · PMCID: — · DOI: 10.1038/jhh.2017.45
+- **Autores:** Penninkilampi R, Eslick EM, Eslick GD · **Revista:** Journal of Human Hypertension · **Año:** 2017 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/28660884
+- **Tipo de evidencia:** revisión sistemática y metaanálisis (18 estudios, n = 337)
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch `(licorice[ti] OR liquorice[ti]) AND (hypokal*[ti] OR hypertension[ti]) AND (meta-analysis[pt] OR systematic review[ti])`, 1 hit; efetch abstract)
+- **Hallazgo citado:** "Trials that included a treatment group ingesting a product containing at least 100 mg of glycyrrhizic acid daily were selected." · "Plasma potassium (-0.33 mmol l-1, 95% CI -0.42 to 0.23), plasma renin activity (-0.82 ngml-1 per hour, 95% CI -1.27 to -0.37) and plasma aldosterone (-173.24 pmol l-1, 95% CI -231.65 to -114.83) were all significantly decreased." · "chronic licorice ingestion is associated with an increase in blood pressure and a drop in plasma potassium, even at modest doses. This is of particular relevance for individuals with existing cardiovascular disease."
+- **Usado en:** [[17-causas-farmacologicas]]
+
+### [REF-287] A low dose of daily licorice intake affects renin, aldosterone, and home blood pressure in a randomized crossover trial.
+- **IDs:** PMID: 38246526 · PMCID: — · DOI: 10.1016/j.ajcnut.2024.01.011
+- **Autores:** Af Geijerstam P, Joelsson A, Rådholm K, Nyström FH · **Revista:** The American Journal of Clinical Nutrition · **Año:** 2024 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/38246526
+- **Tipo de evidencia:** ensayo aleatorizado cruzado (n = 28, voluntarios jóvenes)
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch `(licorice[ti] OR liquorice[ti] OR glycyrrhizi*[ti]) AND (dose[tiab] OR "no effect level"[tiab]) AND (blood pressure[tiab] OR hypokal*[tiab]) AND (randomized[tiab] OR review[pt])`, 11 hits; efetch abstract)
+- **Hallazgo citado:** "The World Health Organization has suggested that 100 mg GA/d would be unlikely to cause adverse effects" · "We found licorice to be more potent than previously known, with significant increases in BP, after a daily intake of only 100 mg GA. Thus, the safe limit of intake of this substance might need to be reconsidered."
+- **Usado en:** [[17-causas-farmacologicas]]
+
+### [REF-288] Licorice raises urinary cortisol in man.
+- **IDs:** PMID: 233669 · PMCID: — · DOI: 10.1210/jcem-47-2-397
+- **Autores:** Epstein MT, Espiner EA, Donald RA, Hughes H, Cowles RJ, Lun S · **Revista:** The Journal of Clinical Endocrinology and Metabolism · **Año:** 1978 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/233669
+- **Tipo de evidencia:** estudio experimental en voluntarios (n = 13)
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch `(licorice[tiab] OR liquorice[tiab] OR glycyrrh*[tiab]) AND (ACTH[tiab] OR corticotropin[tiab]) AND (plasma cortisol[tiab]) AND (unchanged[tiab] OR normal[tiab])`, 1 hit; efetch abstract)
+- **Hallazgo citado:** "excretion rates similar to those observed in Cushing's syndrome were seen in 7 subjects" · "plasma cortisol and ACTH values were unchanged, and normal 0800-1600-h diurnal variation of plasma cortisol was maintained." · "It is concluded from these studies that the licorice-induced changes in cortisol excretion are not a result of adrenocoritcal stimulation but more likely represent a change in the renal handling of cortisol."
+- **Usado en:** [[17-causas-farmacologicas]]
+
+### [REF-289] Mineralocorticoid activity of liquorice: 11-beta-hydroxysteroid dehydrogenase deficiency comes of age.
+- **IDs:** PMID: 2889032 · PMCID: — · DOI: 10.1016/s0140-6736(87)91014-2
+- **Autores:** Stewart PM, Wallace AM, Valentino R, Burt D, Shackleton CH, Edwards CR · **Revista:** Lancet · **Año:** 1987 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/2889032
+- **Tipo de evidencia:** estudio experimental en voluntarios (n = 7)
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch `Stewart PM[au] AND (liquorice[ti] OR licorice[ti])`, 5 hits; efetch abstract)
+- **Hallazgo citado:** "It is suggested that in both conditions there is a defect in the renal conversion of cortisol to cortisone by 11 beta-OHSD which results in high intrarenal cortisol levels, acting on type 1 mineralocorticoid receptors to cause sodium retention."
+- **Usado en:** [[17-causas-farmacologicas]]
+
+### [REF-290] Severe metabolic alkalosis, hypokalemia, and respiratory acidosis induced by the Chinese herbal medicine yokukansan in an elderly patient with muscle weakness and drowsiness.
+- **IDs:** PMID: 28509214 · PMCID: PMC5413722 · DOI: 10.1007/s13730-012-0032-3
+- **Autores:** Yamada S, Tokumoto M, Kansui Y, Wakisaka Y, Uchizono Y, Tsuruya K, Ooboshi H · **Revista:** CEN Case Reports · **Año:** 2013 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/28509214
+- **Tipo de evidencia:** case report
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch `(licorice[tiab] OR glycyrrhiz*[tiab]) AND pseudoaldosteronism[tiab] AND (ACTH[tiab] OR cortisol[tiab]) AND (elderly[tiab] OR older[tiab] OR aged[tiab])`, 4 hits; efetch abstract)
+- **Hallazgo citado:** "Yokukansan is a Chinese herbal medicine containing licorice that has been shown to alleviate the behavioral and psychological symptoms of Alzheimer's disease" · "We present the case of an 88-year-old woman with a history of Alzheimer's disease who was transferred to our emergency department because of drowsiness, anorexia, and muscle weakness." · "Plasma renin activity and aldosterone concentration were suppressed" · "Medical interview disclosed that she had been treated with a Chinese herbal medicine (yokukansan) containing licorice."
+- **Usado en:** [[17-causas-farmacologicas]]
+
+### [REF-291] Fall-Risk-Increasing Drugs: A Systematic Review and Meta-Analysis: II. Psychotropics.
+- **IDs:** PMID: 29402652 · PMCID: — · DOI: 10.1016/j.jamda.2017.12.098
+- **Autores:** Seppala LJ, Wermelink AMAT, de Vries M, Ploegmakers KJ, van de Glind EMM, Daams JG, van der Velde N; EUGMS task and Finish group on fall-risk-increasing drugs · **Revista:** Journal of the American Medical Directors Association · **Año:** 2018 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/29402652
+- **Tipo de evidencia:** revisión sistemática y metaanálisis (248 estudios)
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch `(fall*[ti]) AND (psychotropic*[ti] OR benzodiazepine*[ti]) AND meta-analysis[pt] AND (older[tiab] OR elderly[tiab])`, 7 hits; efetch abstract)
+- **Hallazgo citado:** "Meta-analyses using adjusted data showed the following pooled ORs: antipsychotics 1.54 [95% confidence interval (CI) 1.28-1.85]" · "benzodiazepines 1.42 (95%, CI 1.22-1.65), long-acting benzodiazepines 1.81 (95%, CI 1.05-3.16)" · "Antipsychotics, antidepressants, and benzodiazepines are consistently associated with a higher risk of falls."
+- **Usado en:** [[17-causas-farmacologicas]]
+
+### [REF-292] Which medications to avoid in people at risk of delirium: a systematic review.
+- **IDs:** PMID: 21068014 · PMCID: — · DOI: 10.1093/ageing/afq140
+- **Autores:** Clegg A, Young JB · **Revista:** Age and Ageing · **Año:** 2011 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/21068014
+- **Tipo de evidencia:** revisión sistemática (14 estudios prospectivos)
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch `medications[ti] AND avoid[ti] AND delirium[ti] AND systematic review[ti]`, 1 hit; efetch abstract)
+- **Hallazgo citado:** "Delirium risk appears to be increased with opioids (odds ratio [OR] 2.5, 95% CI 1.2-5.2), benzodiazepines (3.0, 1.3-6.8)" · "There appears to be no increased risk with neuroleptics (0.9, 0.6-1.3)" · "for people at risk of delirium, avoid new prescriptions of benzodiazepines or consider reducing or stopping these medications where possible."
+- **Usado en:** [[17-causas-farmacologicas]]
+
+### [REF-293] Persistence of cognitive effects after withdrawal from long-term benzodiazepine use: a meta-analysis.
+- **IDs:** PMID: 15033227 · PMCID: — · DOI: 10.1016/S0887-6177(03)00096-9
+- **Autores:** Barker MJ, Greenwood KM, Jackson M, Crowe SF · **Revista:** Archives of Clinical Neuropsychology · **Año:** 2004 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/15033227
+- **Tipo de evidencia:** metaanálisis
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch `benzodiazepine*[ti] AND cognitive[ti] AND withdrawal[ti] AND meta-analysis[ti]`, 1 hit; efetch abstract)
+- **Hallazgo citado:** "Results of the meta-analyses indicated that long-term benzodiazepine users do show recovery of function in many areas after withdrawal. However, there remains a significant impairment in most areas of cognition in comparison to controls or normative data."
+- **Usado en:** [[17-causas-farmacologicas]]
+
+### [REF-294] Association of Low-Dose Quetiapine and Diabetes.
+- **IDs:** PMID: 33961038 · PMCID: PMC8105749 · DOI: 10.1001/jamanetworkopen.2021.3209
+- **Autores:** Højlund M, Lund LC, Andersen K, Correll CU, Hallas J · **Revista:** JAMA Network Open · **Año:** 2021 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/33961038
+- **Tipo de evidencia:** cohorte poblacional (Dinamarca; 57 701 iniciadores de quetiapina a dosis baja)
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch `low-dose[tiab] AND quetiapine[ti] AND (diabetes[ti] OR glucose[ti] OR metabolic[ti])`, 6 hits; efetch abstract)
+- **Hallazgo citado:** "Quetiapine prescriptions were limited to tablet strengths of 25 mg and 50 mg to focus on low-dose use." · "However, the between-group difference was nonsignificant in the hdPS-matched cohort (IR, 9.49 vs IR, 9.58; IRR, 0.99; 95% CI, 0.87-1.13)." · "In this cohort study, use of low-dose quetiapine was not associated with excess risk of type 2 diabetes in comparison with SSRIs."
+- **Usado en:** [[17-causas-farmacologicas]]
+
+### [REF-295] Antipsychotic drugs and the risk of hyperglycemia in older adults without diabetes: a population-based observational study.
+- **IDs:** PMID: 22123274 · PMCID: — · DOI: 10.1097/JGP.0b013e318209dd24
+- **Autores:** Lipscombe LL, Lévesque LE, Gruneir A, Fischer HD, Juurlink DN, Gill SS, Herrmann N, Hux JE, Anderson GM, Rochon PA · **Revista:** The American Journal of Geriatric Psychiatry · **Año:** 2011 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/22123274
+- **Tipo de evidencia:** casos y controles anidado en cohorte poblacional (n = 44 121; edad media 78,3)
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch `antipsychotic*[ti] AND (hyperglycemia[ti] OR diabetes[ti]) AND (older[ti] OR elderly[ti])`, 14 hits; efetch abstract)
+- **Hallazgo citado:** "Compared to remote antipsychotic use, current treatment with any antipsychotic was associated with a significantly increased risk of hospital visits for hyperglycemia (adjusted odds ratio [aOR]: 1.52; 95% confidence interval [CI]: 1.07-2.17). The risk was elevated for both atypical (aOR: 1.44; 95% CI: 1.01-2.07) and typical (aOR: 2.86; 95% CI: 1.46-5.59) antipsychotic agents."
+- **Usado en:** [[17-causas-farmacologicas]]
+
+### [REF-296] Antipsychotic drugs and hyperglycemia in older patients with diabetes.
+- **IDs:** PMID: 19636029 · PMCID: — · DOI: 10.1001/archinternmed.2009.207
+- **Autores:** Lipscombe LL, Lévesque L, Gruneir A, Fischer HD, Juurlink DN, Gill SS, Herrmann N, Hux JE, Anderson GM, Rochon PA · **Revista:** Archives of Internal Medicine · **Año:** 2009 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/19636029
+- **Tipo de evidencia:** casos y controles anidado en cohorte poblacional (n = 13 817; ≥66 años con DM)
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (misma esearch que [[referencias#REF-295]]; efetch abstract)
+- **Hallazgo citado:** "Among older patients with diabetes, the initiation of treatment with antipsychotic drugs was associated with a significantly increased risk of hospitalization for hyperglycemia (P < .001). The risk was particularly high during the initial course of treatment and was increased with the use of all antipsychotic agents."
+- **Usado en:** [[17-causas-farmacologicas]]
+
+### [REF-297] Metabolic Adverse Effects of Low-Dose Quetiapine: A Systematic Review and Meta-Analysis.
+- **IDs:** PMID: 40772433 · PMCID: — · DOI: 10.1111/acps.70023
+- **Autores:** Sonim P, Ferreira RM, Lourenço I, Fernandes L, Ferreira AR · **Revista:** Acta Psychiatrica Scandinavica · **Año:** 2025 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/40772433
+- **Tipo de evidencia:** revisión sistemática y metaanálisis de ensayos (8 estudios, n = 3085)
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (misma esearch que [[referencias#REF-294]]; efetch abstract)
+- **Hallazgo citado:** "Low doses of quetiapine led to significant weight gain (mean difference [MD] = 0.58 kg, 95% CI: 0.32-0.83) and HDL cholesterol reduction (MD = -1.25 mg/dL, 95% CI: -1.86 to -0.65)." · "Despite limited generalizability, these findings suggest that, even at low doses, quetiapine has an impact on metabolism."
+- **Usado en:** [[17-causas-farmacologicas]]
+
+### [REF-298] Risk of death with atypical antipsychotic drug treatment for dementia: meta-analysis of randomized placebo-controlled trials.
+- **IDs:** PMID: 16234500 · PMCID: — · DOI: 10.1001/jama.294.15.1934
+- **Autores:** Schneider LS, Dagerman KS, Insel P · **Revista:** JAMA · **Año:** 2005 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/16234500
+- **Tipo de evidencia:** metaanálisis de ensayos aleatorizados (15 ensayos)
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch `atypical antipsychotic*[ti] AND death[ti] AND dementia[ti] AND meta-analysis[ti]`, 1 hit; efetch abstract)
+- **Hallazgo citado:** "Death occurred more often among patients randomized to drugs (118 [3.5%] vs 40 [2.3%]. The OR by meta-analysis was 1.54; 95% confidence interval [CI], 1.06-2.23; P = .02" · "Sensitivity analyses did not show evidence for differential risks for individual drugs, severity, sample selection, or diagnosis."
+- **Usado en:** [[17-causas-farmacologicas]]
+
+### [REF-299] Current antipsychotic agent use and risk of venous thromboembolism and pulmonary embolism: a systematic review and meta-analysis of observational studies.
+- **IDs:** PMID: 33505665 · PMCID: PMC7812411 · DOI: 10.1177/2045125320982720
+- **Autores:** Liu Y, Xu J, Fang K, Xu Y, Gao J, Zhou C, Tang X, Fang X, Chen J, Xie C, Zhang F, Zhang X, Wang C · **Revista:** Therapeutic Advances in Psychopharmacology · **Año:** 2021 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/33505665
+- **Tipo de evidencia:** revisión sistemática y metaanálisis (28 estudios observacionales)
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch `antipsychotic*[ti] AND venous thromboembolism[ti] AND meta-analysis[ti]`, 5 hits; efetch abstract)
+- **Hallazgo citado:** "current APS users have significantly increased risks of VTE [OR 1.55 95% confidence interval (CI) 1.36, 1.76] and PE (OR 3.68, 95% CI 1.23, 11.05)" · "For individual drugs, increased risk of VTE and PE was observed in taking haloperidol, risperidone, olanzapine, prochlorperazine but not in chlorpromazine, quetiapine or aripiprazole. However, careful interpretation is needed because of high heterogeneity among studies and scarce data."
+- **Usado en:** [[17-causas-farmacologicas]]
+
+### [REF-300] Prevalence, characteristics, and survival of frontotemporal lobar degeneration syndromes.
+- **IDs:** PMID: 27037234 · PMCID: PMC4854589 · DOI: 10.1212/WNL.0000000000002638
+- **Autores:** Coyle-Gilchrist IT, Dick KM, Patterson K, Vázquez Rodríquez P, Wehmann E, Wilcox A, Lansdall CJ, Dawson KE, Wiggins J, Mead S, Brayne C, Rowe JB · **Revista:** Neurology · **Año:** 2016 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/27037234
+- **Tipo de evidencia:** estudio poblacional de prevalencia e incidencia (2 condados del Reino Unido, 1,69 millones de habitantes)
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (efetch db=pubmed, id: 27037234; identificado en la ronda 1 con la query de Europe PMC "EXT_ID:27037234")
+- **Hallazgo citado:** "Age-adjusted prevalence peaked between 65 and 69 years at 42.6/100,000: the age-adjusted prevalence for persons older than 65 years is double the prevalence for those between 40 and 64 years." · "A high index of suspicion for FTLD syndromes is required by clinicians, even for older patients." · "Survival following diagnosis varied widely: from PSP 2.9 years to semantic variant FTD 9.1 years."
+- **Usado en:** [[18-causas-neurologicas-funcionales]]
+
+### [REF-301] Clinical and metabolic profiles in behavioural frontotemporal dementia: Impact of age at onset.
+- **IDs:** PMID: 39999654 · DOI: 10.1016/j.cortex.2025.01.011
+- **Autores:** Losa M, Garbarino S, Cirone A, Argenti L, Lombardo L, Calizzano F, et al. · **Revista:** Cortex · **Año:** 2025 · **Open Access:** no consta en PMC (solo abstract)
+- **URL:** https://europepmc.org/article/MED/39999654
+- **Tipo de evidencia:** cohorte retrospectiva (101 DFT conductual con PET-FDG)
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "(frontotemporal[ti]) AND (late-onset[ti] OR elderly[ti] OR \"older adults\"[ti] OR \"older people\"[ti] OR \"oldest old\"[ti] OR \"age at onset\"[ti] OR \"very late\"[ti])")
+- **Hallazgo citado:** "very late onset-bvFTD (vLO-bvFTD, age>75)" · "Greater verbal memory deficit was evident in LO-bvFTD and vLO-bvFTD compared to EO-bvFTD" · "LO-bvFTD and vLO-bvFTD showed more widespread relative hypometabolism, with a greater involvement of posterior, subcortical and temporo-limbic regions compared with EO-bvFTD."
+- **Usado en:** [[18-causas-neurologicas-funcionales]]
+
+### [REF-302] Diagnostic Accuracy of MRI and Additional [18F]FDG-PET for Behavioral Variant Frontotemporal Dementia in Patients with Late Onset Behavioral Changes.
+- **IDs:** PMID: 27372646 · DOI: 10.3233/JAD-160285
+- **Autores:** Vijverberg EG, Wattjes MP, Dols A, Krudop WA, Möller C, Peters A, Kerssens CJ, Gossink F, Prins ND, Stek ML, Scheltens P, van Berckel BN, Barkhof F, Pijnenburg YA · **Revista:** Journal of Alzheimer's Disease · **Año:** 2016 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/27372646
+- **Tipo de evidencia:** cohorte prospectiva de precisión diagnóstica (111 pacientes; referencia: diagnóstico de consenso a los 2 años)
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "(frontotemporal[ti] OR bvFTD[ti]) AND (MRI[ti] OR \"FDG-PET\"[ti] OR PET[ti] OR neuroimaging[ti] OR imaging[ti]) AND (diagnostic[ti] OR accuracy[ti] OR sensitivity[ti] OR value[ti])")
+- **Hallazgo citado:** "MRI had a sensitivity of 70% (95% CI 52-85%) with a specificity of 93% (95% CI 86-97%)." · "Additional [18F]FDG-PET had a sensitivity of 90% (95% CI 66-100%) with a specificity of 68% (95% CI 56-79%)." · "In 66% of the genetic FTD cases, MRI lacked typical frontotemporal atrophy." · "40% of cases with a false positive [18F]FDG-PET scan had a primary psychiatric diagnosis."
+- **Usado en:** [[18-causas-neurologicas-funcionales]]
+
+### [REF-303] Phenocopy syndrome of behavioral variant frontotemporal dementia: a systematic review.
+- **IDs:** PMID: 30935398 · PMCID: PMC6444822 · DOI: 10.1186/s13195-019-0483-2
+- **Autores:** Valente ES, Caramelli P, Gambogi LB, Mariano LI, Guimarães HC, Teixeira AL, de Souza LC · **Revista:** Alzheimer's Research & Therapy · **Año:** 2019 · **Open Access:** sí (texto completo consultado)
+- **URL:** https://europepmc.org/article/MED/30935398
+- **Tipo de evidencia:** revisión sistemática (31 estudios, 292 pacientes)
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "(frontotemporal[ti] OR bvFTD[ti]) AND phenocop*[ti]") + texto completo NCBI BioC PMC6444822
+- **Hallazgo citado:** "The phenocopy syndrome of behavioral variant of frontotemporal dementia (phFTD) refers to patients presenting with neuropsychiatric symptoms mimicking the behavioral variant frontotemporal dementia (bvFTD), but lacking frontotemporal atrophy/hypometabolism on neuroimaging and not evolving to dementia during the follow-up." · "FTD is the second most frequent cause of early-onset dementia, also affecting older subjects." · "Diagnosis of probable bvFTD additionally requires functional impairment and prominent signs of focal frontotemporal involvement in either structural or functional neuroimaging exams."
+- **Usado en:** [[18-causas-neurologicas-funcionales]]
+
+### [REF-304] Differentiating sporadic frontotemporal dementia from late-onset primary psychiatric disorders.
+- **IDs:** PMID: 40488179 · PMCID: PMC12141780 · DOI: 10.1093/braincomms/fcaf199
+- **Autores:** de Boer SCM, Riedl L, Braak S, Fenoglio C, Foxe D, Carrick J, et al. · **Revista:** Brain Communications · **Año:** 2025 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/40488179
+- **Tipo de evidencia:** cohorte multicéntrica retrospectiva (508 DFT conductual esporádica, 152 trastornos psiquiátricos primarios de inicio tardío)
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "(frontotemporal[ti]) AND (late-onset[ti] OR elderly[ti] OR \"older adults\"[ti] OR \"older people\"[ti] OR \"oldest old\"[ti] OR \"age at onset\"[ti] OR \"very late\"[ti])")
+- **Hallazgo citado:** "Sporadic behavioural variant frontotemporal dementia (bvFTD) is often misdiagnosed as late-onset primary psychiatric disorder (PPD) due to overlapping symptoms and lack of biomarkers." · "depressive symptoms (OR: 7.41) were significantly associated with PPD"
+- **Usado en:** [[18-causas-neurologicas-funcionales]]
+
+### [REF-305] Accuracy of FDG-PET brain scan to differentiate sporadic bvFTD of mild severity from late onset psychiatric disorders.
+- **IDs:** PMID: 41136663 · DOI: 10.1007/s00415-025-13467-5
+- **Autores:** Rue I, Jones SL, de Boer SCM, Soltaninejad M, Diehl-Schmid J, Galimberti D, Arighi A, Halliday G, Landin-Romero R, Piguet O, Riedl L, Pijnenburg Y, Ducharme S · **Revista:** Journal of Neurology · **Año:** 2025 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/41136663
+- **Tipo de evidencia:** cohorte retrospectiva de precisión diagnóstica (226 pacientes con PET-FDG basal)
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "(frontotemporal[ti] OR bvFTD[ti]) AND (MRI[ti] OR \"FDG-PET\"[ti] OR PET[ti] OR neuroimaging[ti] OR imaging[ti]) AND (diagnostic[ti] OR accuracy[ti] OR sensitivity[ti] OR value[ti])")
+- **Hallazgo citado:** "FDG-PET had a sensitivity of 87% and a specificity of 93% to identify bvFTD cases, with a diagnostic accuracy of 88%." · "Rates of false negatives (normal or ambiguous PET) in bvFTD were 13.1% and were 2.6 times more common in males."
+- **Usado en:** [[18-causas-neurologicas-funcionales]]
+
+### [REF-306] Rapidly progressive Alzheimer disease.
+- **IDs:** PMID: 21911694 · DOI: 10.1001/archneurol.2011.189
+- **Autores:** Schmidt C, Wolff M, Weitz M, Bartlau T, Korth C, Zerr I · **Revista:** Archives of Neurology · **Año:** 2011 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/21911694
+- **Tipo de evidencia:** revisión
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "Schmidt C[au] AND \"rapidly progressive\"[ti] AND alzheimer*[ti]")
+- **Hallazgo citado:** "Progressive forms of Alzheimer disease have been reported with rapid cognitive decline and disease duration of only a few years." · "we suggest that rapid, in this context, should be defined as a Mini-Mental State Examination score decrease of 6 points per year."
+- **Usado en:** [[18-causas-neurologicas-funcionales]]
+
+### [REF-307] Comparative evaluation of clinical and cerebrospinal fluid biomarker characteristics in rapidly and non-rapidly progressive Alzheimer's disease.
+- **IDs:** PMID: 37291640 · PMCID: PMC10249304 · DOI: 10.1186/s13195-023-01249-y
+- **Autores:** Herden JM, Hermann P, Schmidt I, Dittmar K, Canaslan S, Weglage L, et al. · **Revista:** Alzheimer's Research & Therapy · **Año:** 2023 · **Open Access:** sí (texto completo consultado)
+- **URL:** https://europepmc.org/article/MED/37291640
+- **Tipo de evidencia:** cohorte prospectiva observacional (228 Alzheimer: 67 rápidos, 161 no rápidos)
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "\"rapidly progressive\"[ti] AND alzheimer*[ti]") + texto completo NCBI BioC PMC10249304
+- **Hallazgo citado:** "Rapidly progressive forms of Alzheimer's disease (rpAD) are increasingly recognized and may have a prevalence of up to 30% of patients among all patients with Alzheimer's disease (AD)." · "A drop of ≥ MMSE 6 points within 12 months defined rapid progressors." · "Lower CSF Amyloid beta 1-42 concentrations (p = 0.048), lower Amyloid beta 42/40 ratio (p = 0.038), and higher Tau/Amyloid-beta 1-42 ratio, as well as pTau/Amyloid-beta 1-42 ratio (each p = 0.004) were associated with rpAD." · "rpAD showed earlier impairment of functional abilities (p < 0.001)" · "the median age of onset in the rpAD group was 68.4 (IQR = 11.94) years and 72.6 (IQR = 13.15) years in the non-rpAD group"
+- **Usado en:** [[18-causas-neurologicas-funcionales]]
+
+### [REF-308] Rapidly Progressive Alzheimer's Disease in Two Distinct Autopsy Cohorts.
+- **IDs:** PMID: 29966195 · PMCID: PMC6487475 · DOI: 10.3233/JAD-180155
+- **Autores:** Pillai JA, Appleby BS, Safar J, Leverenz JB · **Revista:** Journal of Alzheimer's Disease · **Año:** 2018 · **Open Access:** sí (manuscrito de autor en PMC)
+- **URL:** https://europepmc.org/article/MED/29966195
+- **Tipo de evidencia:** dos cohortes con confirmación neuropatológica (NACC y NPDPSC)
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "\"rapidly progressive\"[ti] AND alzheimer*[ti]")
+- **Hallazgo citado:** "rpAD from the NPDPSC had a shorter mean symptom duration than the NACC identified rpAD cases (11.6 months versus 62.4 months) and were also younger at the time of their death (60.0 versus 81.8 years)." · "rpAD was best characterized by survival time (≤3 years)"
+- **Usado en:** [[18-causas-neurologicas-funcionales]]
+
+### [REF-309] The prevalence and biomarkers' characteristic of rapidly progressive Alzheimer's disease from the Alzheimer's Disease Neuroimaging Initiative database.
+- **IDs:** PMID: 29067322 · PMCID: PMC5651370 · DOI: 10.1016/j.trci.2016.12.005
+- **Autores:** Ba M, Li X, Ng KP, Pascoal TA, Mathotaarachchi S, Rosa-Neto P, Gauthier S; Alzheimer's Disease Neuroimaging Initiative · **Revista:** Alzheimer's & Dementia (New York, N. Y.) · **Año:** 2017 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/29067322
+- **Tipo de evidencia:** cohorte (312 Alzheimer leves de ADNI)
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "\"rapidly progressive\"[ti] AND alzheimer*[ti]")
+- **Hallazgo citado:** "The prevalence of rpAD was 17.6% in mild AD." · "rpAD showed region-specific hypometabolism ([18F]fluorodeoxyglucose-positron emission tomography [FDG-PET]) (P = .001)."
+- **Usado en:** [[18-causas-neurologicas-funcionales]]
+
+### [REF-310] Rapidly Progressive Alzheimer's Disease: Candidate Mechanisms and Diagnostic Challenges.
+- **IDs:** PMID: 42965095 · PMCID: PMC13721788 · DOI: 10.2147/CIA.S638910
+- **Autores:** Cao M, Leng L, Liu P, Fan Z, Peng G · **Revista:** Clinical Interventions in Aging · **Año:** 2026 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/42965095
+- **Tipo de evidencia:** revisión narrativa
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "\"rapidly progressive\"[ti] AND alzheimer*[ti]")
+- **Hallazgo citado:** "This clinical phenotype, commonly termed rapidly progressive Alzheimer's disease (rpAD), has no consensus definition" · "In practice, evaluation should confirm AD pathology while promptly excluding treatable causes and rapidly progressive mimics, particularly Creutzfeldt-Jakob disease (CJD), using established tools such as cerebrospinal fluid biomarkers, MRI, and PrP RT-QuIC." · "no biomarker profile has been prospectively validated as an rpAD-specific diagnostic rule."
+- **Usado en:** [[18-causas-neurologicas-funcionales]]
+
+### [REF-311] DIAGNOSIS OF ENDOCRINE DISEASE: Differentiation of pathologic/neoplastic hypercortisolism (Cushing's syndrome) from physiologic/non-neoplastic hypercortisolism (formerly known as pseudo-Cushing's syndrome).
+- **IDs:** PMID: 28179447 · DOI: 10.1530/EJE-16-0946
+- **Autores:** Findling JW, Raff H · **Revista:** European Journal of Endocrinology · **Año:** 2017 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/28179447
+- **Tipo de evidencia:** revisión
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "pseudo-Cushing[ti] OR \"non-neoplastic hypercortisolism\"[ti]")
+- **Hallazgo citado:** "sustained or intermittent hypercortisolism may also accompany many medical disorders that stimulate physiologic/non-neoplastic activation of the HPA axis (formerly known as pseudo-Cushing's syndrome); these two entities may share indistinguishable clinical and biochemical features." · "The presence of alcoholism, renal failure, poorly controlled diabetes and severe neuropsychiatric disorders should always raise suspicion that the presence of hypercortisolism may be related to physiologic/non-neoplastic Cushing's syndrome." · "When there is persistent diagnostic uncertainty, secondary tests such as the DDAVP stimulation test and the dexamethasone-CRH test may provide evidence for the presence or absence of an ACTH-secreting tumor."
+- **Usado en:** [[18-causas-neurologicas-funcionales]]
+
+### [REF-312] Approach to patients with pseudo-Cushing's states.
+- **IDs:** PMID: 31846432 · PMCID: PMC6993268 · DOI: 10.1530/EC-19-0435
+- **Autores:** Scaroni C, Albiger NM, Palmieri S, Iacuaniello D, Graziadio C, Damiani L, Zilio M, Stigliano A, Colao A, Pivonello R; ABC study group · **Revista:** Endocrine Connections · **Año:** 2020 · **Open Access:** sí (texto completo consultado)
+- **URL:** https://europepmc.org/article/MED/31846432
+- **Tipo de evidencia:** revisión
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "pseudo-Cushing[ti] OR \"non-neoplastic hypercortisolism\"[ti]") + texto completo NCBI BioC PMC6993268
+- **Hallazgo citado:** "Some common endocrine diseases including obesity, polycystic ovary syndrome (PCOS), poorly controlled diabetes mellitus (DM), chronic alcoholism, and psychiatric disorders may also coincide with HPA axis activation." · "most patients with CS lose their normal cortisol diurnal pattern and have persistently elevated cortisol levels throughout the day, whereas PCS patients retain their normal secretion rhythm, albeit on a higher setting, with a cortisol nadir at midnight." · "about one in two patients with MDD have high evening cortisol levels indicative of disrupted diurnal cortisol rhythms." · "The defect that induces HPA axis overactivity seems to be localized in the upper part of the hypothalamus, and there have been reports of increased levels of corticotropin-releasing hormone (CRH) in depression" · (Dex-CRH) "based on the observation that patients with PCS are thought to have a decreased ACTH response to exogenous CRH stimulation, while the ability to suppress cortisol after exogenous administration of dexamethasone persists." · "Appropriate treatment of underlying conditions is essential as it can reverse the hormonal abnormalities associated with PCS."
+- **Usado en:** [[18-causas-neurologicas-funcionales]]
+
+### [REF-313] The conundrum of differentiating Cushing's syndrome from non-neoplastic hypercortisolism: a systematic review and meta-analysis.
+- **IDs:** PMID: 38888685 · DOI: 10.1007/s11102-024-01408-w
+- **Autores:** Hinojosa-Amaya JM, González-Colmenero FD, Alvarez-Villalobos NA, Salcido-Montenegro A, Quintanilla-Sánchez C, et al., Fleseriu M · **Revista:** Pituitary · **Año:** 2024 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/38888685
+- **Tipo de evidencia:** revisión sistemática y metaanálisis (24 artículos, 1900 pacientes)
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "pseudo-Cushing[ti] OR \"non-neoplastic hypercortisolism\"[ti]")
+- **Hallazgo citado:** "Dex-CRH had a pooled sensitivity and specificity of 91% (95%CI 87-94%; I2 0%) and 82% (73-88%; I2 50%), desmopressin test 86% (81-90%; I2 28%) and 90% (84-94%; I2 15%), MSC 91% (85-94%; I2 66%) and 81% (70-89%; I2 71%), and LNSC 80% (67-89%; I2 57%) and 90% (84-93%; I2 21%), respectively."
+- **Usado en:** [[18-causas-neurologicas-funcionales]]
+
+### [REF-314] Hypokalemia associated with pseudo-Cushing's syndrome and magnesium deficiency induced by chronic alcohol abuse.
+- **IDs:** PMID: 29450857 · PMCID: PMC5886946 · DOI: 10.1007/s13730-018-0315-4
+- **Autores:** Kurajoh M, Ohsugi K, Kakutani-Hatayama M, Shoji T, Koyama H · **Revista:** CEN Case Reports · **Año:** 2018 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/29450857
+- **Tipo de evidencia:** case report
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "pseudo-Cushing[ti] OR \"non-neoplastic hypercortisolism\"[ti]")
+- **Hallazgo citado:** "A dexamethasone suppression test and urinary cortisol level showed corticotropin-dependent hypercortisolemia." · "The patient recovered from hypokalemia following an administration of magnesium in addition to potassium" · "pseudo-Cushing's syndrome in conjunction with hypomagnesemia may be involved in development of hypokalemia in patients with chronic alcoholism."
+- **Usado en:** [[18-causas-neurologicas-funcionales]]
+
+### [REF-315] Psychiatric symptoms as a clinical presentation of Cushing's syndrome.
+- **IDs:** PMID: 23866099 · PMCID: PMC3718650 · DOI: 10.1186/1744-859X-12-23
+- **Autores:** Tang A, O'Sullivan AJ, Diamond T, Gerard A, Campbell P · **Revista:** Annals of General Psychiatry · **Año:** 2013 · **Open Access:** sí (texto completo consultado)
+- **URL:** https://europepmc.org/article/MED/23866099
+- **Tipo de evidencia:** case report (2 casos) con revisión
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "Cushing*[ti] AND (depression[ti] OR anxiety[ti] OR psychiatric[ti]) AND (onset[ti] OR presenting[ti] OR presentation[ti] OR precede*[ti] OR misdiagnos*[ti] OR elderly[ti] OR \"older\"[ti])") + texto completo NCBI BioC PMC3718650
+- **Hallazgo citado:** "Other associated features include anxiety in 12%–79% of the cases" · "Serum ACTH was suppressed on both occasions (<5 pg/mL) indicating a primary adrenal cause." · "we present a case of acute-on-chronic psychotic depression associated with Cushing's syndrome from an adrenal adenoma and another case of psychosis secondary to Cushing's syndrome from a metastatic adrenal carcinoma."
+- **Usado en:** [[18-causas-neurologicas-funcionales]]
+
+### [REF-316] Cushing's Syndrome Presenting with Depression as the Initial Manifestation: A Case Report and Literature Review.
+- **IDs:** PMID: 40814891 · PMCID: PMC13563427 · DOI: 10.2174/0118715303397972250811050815
+- **Autores:** Xu X, Guo B, Chi X · **Revista:** Endocrine, Metabolic & Immune Disorders Drug Targets · **Año:** 2026 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/40814891
+- **Tipo de evidencia:** case report con revisión de la literatura
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "Cushing*[ti] AND (depression[ti] OR anxiety[ti] OR psychiatric[ti]) AND (onset[ti] OR presenting[ti] OR presentation[ti] OR precede*[ti] OR misdiagnos*[ti] OR elderly[ti] OR \"older\"[ti])")
+- **Hallazgo citado:** "In approximately 12% of Cushing's syndrome (CS) cases, psychiatric symptoms, such as depression and anxiety, are the initial manifestation, obscuring the diagnosis and leading to delayed treatment." · "In patients presenting with low mood or depression but no typical CS features, clinicians should consider CS as a potential underlying cause."
+- **Usado en:** [[18-causas-neurologicas-funcionales]]
+
+### [REF-317] Psychiatric disorders associated with Cushing's syndrome. Epidemiology, pathophysiology and treatment.
+- **IDs:** PMID: 11475942 · DOI: 10.2165/00023210-200115050-00003
+- **Autores:** Sonino N, Fava GA · **Revista:** CNS Drugs · **Año:** 2001 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/11475942
+- **Tipo de evidencia:** revisión
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "Sonino N[au] AND Cushing*[ti] AND (depression[ti] OR psychiatric[ti] OR psychological[ti])")
+- **Hallazgo citado:** "Major depression is the most common comorbid disorder. Other psychopathological aspects of Cushing's syndrome in adults include mania, anxiety disorders and cognitive dysfunction." · "Inhibitors of corticosteroid production (e.g. ketoconazole, metyrapone, aminoglutethimide), rather than antidepressant drugs, are generally successful in relieving depressive symptoms"
+- **Usado en:** [[18-causas-neurologicas-funcionales]]
+
+### [REF-318] Lesson of the month 2: An unusual cause of depression in an older man: Cushing's syndrome resulting from metastatic small cell cancer of the prostate.
+- **IDs:** PMID: 30287444 · PMCID: PMC6334104 · DOI: 10.7861/clinmedicine.18-5-432
+- **Autores:** Kleinig P, Russell P · **Revista:** Clinical Medicine (London) · **Año:** 2018 · **Open Access:** sí (solo se recuperó el abstract)
+- **URL:** https://europepmc.org/article/MED/30287444
+- **Tipo de evidencia:** case report
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "Cushing*[ti] AND (depression[ti] OR anxiety[ti] OR psychiatric[ti]) AND (onset[ti] OR presenting[ti] OR presentation[ti] OR precede*[ti] OR misdiagnos*[ti] OR elderly[ti] OR \"older\"[ti])")
+- **Hallazgo citado:** "This article describes the case of an older patient whose main presenting problem was depression. A constellation of clinical and biochemical features led to a search for medical causes of his low mood, which uncovered ectopic adrenocorticotropic hormone (ACTH) secretion."
+- **Usado en:** [[18-causas-neurologicas-funcionales]]

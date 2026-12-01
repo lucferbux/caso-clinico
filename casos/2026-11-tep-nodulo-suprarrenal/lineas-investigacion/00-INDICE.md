@@ -2,6 +2,8 @@
 
 > Una fila por línea de investigación, agrupadas por **categoría etiológica**. Estados: `abierta` → `en investigación` → `reforzada` / `debilitada` / `descartada`. Se sincroniza en cada ejecución de `/clinic-diagnose`.
 >
+> **Ronda 5 (2026-12-01):** siete líneas nuevas (12–18) que documentan con literatura las diapositivas «a favor / en contra» de las causas alternativas, con una sección «Revisión de la diapositiva» en cada una. 318 referencias.
+>
 > **Ronda 4 (2026-11-30) — Cushing confirmado por el equipo responsable `[clínico]`:** síndrome validado contra los datos (sin fenotipo clásico, como es habitual en el anciano; grave por complicaciones), adenoma **reforzado** como sustrato más probable, carcinoma a excluir, ectópico y causa farmacológica **descartados**, manejo reordenado. 198 referencias.
 >
 > **Ronda 3 (2026-11-26):** auditoría final de las citas del diagnóstico, el manejo y la prueba diagnóstica (14 hallazgos ampliados, 12 frases corregidas). El estrés agudo **puede** contribuir a la ACTH baja; el argumento fuerte es la cronología.
@@ -62,29 +64,41 @@ _Verde: reforzada · azul: en investigación · ámbar: debilitada · rojo: desc
 | Nº | Línea | Estado | Confianza | Clave |
 |----|-------|--------|-----------|-------|
 | 09 | [Tromboembolismo e hipercoagulabilidad](09-tromboembolismo-hipercoagulabilidad.md) | reforzada | alta-media | TEV multifactorial; el Cushing obliga a anticoagular hasta curarlo y 3 meses después |
+| 15 | [Causas vasculares: demencia vascular y hemorragia suprarrenal](15-causas-vasculares.md) | descartada | media-alta / alta | El TC no excluye pequeño vaso (falta RM); la hemorragia daría insuficiencia y solo si es bilateral |
 
 ### 💊 Farmacológica / tóxica
 
 | Nº | Línea | Estado | Confianza | Clave |
 |----|-------|--------|-----------|-------|
 | 08 | [Hipopotasemia farmacológica](08-hipopotasemia-farmacologica.md) | descartada | alta (descarte) | La hipoK la explica el Cushing; excluir corticoides exógenos sigue siendo obligatorio |
+| 17 | [Causas farmacológicas: corticoides exógenos, regaliz, psicofármacos](17-causas-farmacologicas.md) | descartada | media-alta | Los corticoides exógenos suprimen también el cortisol; regaliz no cambia la ACTH; psicofármacos como cofactor |
 
 ### 🧠 Neurológica / funcional
 
 | Nº | Línea | Estado | Confianza | Clave |
 |----|-------|--------|-----------|-------|
 | 10 | [Demencia rápidamente progresiva](10-demencia-rapidamente-progresiva.md) | debilitada | media-alta | DFT «probable» a revisar tras tratar el Cushing; mejoría probable pero parcial |
+| 18 | [Causas neurológicas y funcionales: DFT, Alzheimer rápido, pseudo-Cushing](18-causas-neurologicas-funcionales.md) | debilitada | alta (no explican el cuadro) | DFT y Alzheimer, posibles comorbilidades; el pseudo-Cushing es ACTH-dependiente: descartado |
 
 ### 🦠 Infecciosa
 
 | Nº | Línea | Estado | Confianza | Clave |
 |----|-------|--------|-----------|-------|
 | 11 | [Infección granulomatosa e inmunosupresión](11-infeccion-granulomatosa-inmunosupresion.md) | reforzada | alta | Inmunosupresión por el Cushing: cotrimoxazol antes de bajar el cortisol. Infección del nódulo: no |
+| 12 | [Encefalopatía por ITU / sepsis y delirium](12-encefalopatia-septica-itu.md) | descartada | alta | El deterioro empieza antes de la ITU; sin sepsis. Posible delirium sobreañadido |
+| 13 | [Enfermedad priónica (ECJ)](13-enfermedad-prionica.md) | debilitada | baja | El ritmo cabe, pero a los 4 meses estaba orientado y sin focalidad; falta RM, EEG y LCR |
 
-### 🛡️ Autoinmune y 🧬 genética — sin línea propia
+### 🛡️ Autoinmune
 
-- **Autoinmune:** la TSH 0,44 está dentro de la normalidad y no aporta `[razonamiento clínico — no verificado]`; la encefalitis autoinmune se aplaza hasta tener RM y LCR. Justificación en [[11-infeccion-granulomatosa-inmunosupresion]].
-- **Genética:** Liddle y exceso aparente de mineralocorticoides congénito, implausibles a los 87 años ([[04-exceso-mineralocorticoide-no-aldosteronico]]); síndromes suprarrenales hereditarios, rendimiento muy bajo con un nódulo unilateral ([[11-infeccion-granulomatosa-inmunosupresion]]).
+| Nº | Línea | Estado | Confianza | Clave |
+|----|-------|--------|-----------|-------|
+| 14 | [Causas autoinmunes: encefalitis, tiroides, SAF, adrenalitis](14-causas-autoinmunes.md) | debilitada | alta (no explican el cuadro) | Encefalitis sin criterios de Graus; tiroides normal; SAF no unifica (pero la ASH sugiere estudiarlo); adrenalitis da insuficiencia |
+
+### 🧬 Genética
+
+| Nº | Línea | Estado | Confianza | Clave |
+|----|-------|--------|-----------|-------|
+| 16 | [Causas genéticas: Liddle/AME/HSC y Cushing hereditario](16-causas-geneticas.md) | descartada | alta / media-alta | Debut en la juventud; en la HSC la ACTH estaría alta; las formas hereditarias son bilaterales |
 
 ## Datos del caso que condicionan todas las líneas
 

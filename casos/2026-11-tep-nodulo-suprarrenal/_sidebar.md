@@ -23,15 +23,26 @@
 
 * **🩸 Vascular / trombótica**
   * [09 · TEP e hipercoagulabilidad](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/09-tromboembolismo-hipercoagulabilidad.md)
+  * [15 · Demencia vascular / hemorragia suprarrenal](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/15-causas-vasculares.md)
 
 * **💊 Farmacológica / tóxica**
   * [08 · Hipopotasemia farmacológica](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/08-hipopotasemia-farmacologica.md)
+  * [17 · Corticoides, regaliz, psicofármacos](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/17-causas-farmacologicas.md)
 
 * **🧠 Neurológica / funcional**
   * [10 · Demencia rápidamente progresiva](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/10-demencia-rapidamente-progresiva.md)
+  * [18 · DFT, Alzheimer, pseudo-Cushing](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/18-causas-neurologicas-funcionales.md)
 
 * **🦠 Infecciosa**
   * [11 · Infección granulomatosa / inmunosupresión](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/11-infeccion-granulomatosa-inmunosupresion.md)
+  * [12 · Encefalopatía por ITU / delirium](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/12-encefalopatia-septica-itu.md)
+  * [13 · Enfermedad priónica (ECJ)](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/13-enfermedad-prionica.md)
+
+* **🛡️ Autoinmune**
+  * [14 · Encefalitis, tiroides, SAF, adrenalitis](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/14-causas-autoinmunes.md)
+
+* **🧬 Genética**
+  * [16 · Liddle/AME/HSC y Cushing hereditario](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/16-causas-geneticas.md)
 
 * **📚 Evidencia y método**
   * [Registro de referencias](/casos/2026-11-tep-nodulo-suprarrenal/referencias/referencias.md)

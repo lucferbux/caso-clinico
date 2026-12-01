@@ -2,6 +2,8 @@
 
 > Una fila por línea de investigación, agrupadas por **categoría etiológica**. Estados: `abierta` → `en investigación` → `reforzada` / `debilitada` / `descartada`. Se sincroniza en cada ejecución de `/clinic-diagnose`.
 >
+> **Ronda 6 (2026-12-01):** líneas 19 (tumorales) y 20 (endocrino-metabólicas) y [revisión de la presentación en el orden del PPT](../revision-presentacion.md).
+>
 > **Ronda 5 (2026-12-01):** siete líneas nuevas (12–18) que documentan con literatura las diapositivas «a favor / en contra» de las causas alternativas, con una sección «Revisión de la diapositiva» en cada una. 318 referencias.
 >
 > **Ronda 4 (2026-11-30) — Cushing confirmado por el equipo responsable `[clínico]`:** síndrome validado contra los datos (sin fenotipo clásico, como es habitual en el anciano; grave por complicaciones), adenoma **reforzado** como sustrato más probable, carcinoma a excluir, ectópico y causa farmacológica **descartados**, manejo reordenado. 198 referencias.
@@ -49,6 +51,7 @@ _Verde: reforzada · azul: en investigación · ámbar: debilitada · rojo: desc
 | 01 | [Síndrome de Cushing ACTH-independiente](01-cushing-acth-independiente.md) | reforzada | alta | Cushing ACTH-independiente suprarrenal, confirmado por el clínico; grado (manifiesto o MACS) por documentar |
 | 04 | [Exceso mineralocorticoide no aldosterónico](04-exceso-mineralocorticoide-no-aldosteronico.md) | reforzada | alta (mecanismo) | El cortisol satura la 11β-HSD2; DOC solo como cofactor si es un carcinoma |
 | 07 | [Hiperaldosteronismo primario](07-hiperaldosteronismo-primario.md) | descartada | alta | Aldosterona 1 con renina baja: lo contrario de un HAP (reserva: unidades) |
+| 20 | [Revisión de las diapositivas endocrino-metabólicas](20-causas-endocrino-metabolicas.md) | reforzada | alta | Cushing confirmado; pseudohiperaldosteronismo como mecanismo; DM de debut como pista del Cushing |
 
 ### 🎗️ Tumoral / neoplásica
 
@@ -58,6 +61,7 @@ _Verde: reforzada · azul: en investigación · ámbar: debilitada · rojo: desc
 | 02 | [Carcinoma adrenocortical](02-carcinoma-adrenocortical.md) | en investigación | media-baja | 4–25 % de los Cushing suprarrenales, pero raro a los 87 años y con 3,3 cm. Lo decide la TC sin contraste |
 | 05 | [Cushing ectópico (ACTH)](05-cushing-ectopico-acth.md) | descartada | muy baja | Cushing confirmado + ACTH suprimida; solo reabre si la ACTH estuviera en pmol/L |
 | 06 | [Metástasis, feocromocitoma y otras masas](06-metastasis-feocromocitoma-otras-masas.md) | debilitada | muy baja | Solo como colisión o coexistencia (PSA 0,38) |
+| 19 | [Revisión de las diapositivas tumorales](19-causas-tumorales.md) | reforzada | alta | El nódulo es la fuente del cortisol; metástasis, feocromocitoma, otras masas y TEV paraneoplásico no lo explican |
 
 ### 🩸 Vascular / trombótica
 

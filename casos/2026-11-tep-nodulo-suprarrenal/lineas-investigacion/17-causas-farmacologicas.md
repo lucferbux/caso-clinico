@@ -46,7 +46,7 @@ El cuadro (o una parte relevante de él) se debe a un **fármaco o tóxico**: (A
 
 ---
 
-## A · Glucocorticoides exógenos (Cushing yatrógeno o facticio)
+## A · Glucocorticoides exógenos (Cushing yatrógeno o facticio) :id=h17-1
 
 ### Por qué (a favor)
 
@@ -76,7 +76,7 @@ Hipótesis **descartada como causa del cuadro, con reserva documental**. Reprodu
 
 ---
 
-## B · Hipopotasemia por fármacos
+## B · Hipopotasemia por fármacos :id=h17-2
 
 Trabajada a fondo en [[08-hipopotasemia-farmacologica]] (descartada, confianza alta). Resumen para la diapositiva:
 
@@ -86,7 +86,7 @@ Trabajada a fondo en [[08-hipopotasemia-farmacologica]] (descartada, confianza a
 
 ---
 
-## C · Regaliz y fitoterapia con glicirricina
+## C · Regaliz y fitoterapia con glicirricina :id=h17-3
 
 ### Por qué (a favor)
 
@@ -114,7 +114,7 @@ Trabajada a fondo en [[08-hipopotasemia-farmacologica]] (descartada, confianza a
 
 ---
 
-## D · Psicofármacos: clonazepam y quetiapina
+## D · Psicofármacos: clonazepam y quetiapina :id=h17-4
 
 ### Por qué (a favor, como cofactores)
 
@@ -195,7 +195,7 @@ Trabajada a fondo en [[08-hipopotasemia-farmacologica]] (descartada, confianza a
 3. **Los psicofármacos son cofactores relevantes para el manejo:** caídas, delirium y peor rendimiento cognitivo `[ref: REF-291, REF-292, REF-293]`. Deprescribir y reevaluar la cognición tras tratar el Cushing ([[10-demencia-rapidamente-progresiva]]).
 4. **Lección para la defensa:** atribuir la hipoK a fármacos en abril y mayo, y la conducta a «ansiedad», fueron cierres prematuros; la propia guía pone la exclusión del Cushing exógeno como **primer** paso, no como explicación por defecto `[ref: REF-001, REF-280]`.
 
-## Revisión de la diapositiva
+## Revisión de la diapositiva :id=r17
 
 **1. Glucocorticoides exógenos (EXCLUIR)** — el rótulo es correcto.
 

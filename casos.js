@@ -12,6 +12,7 @@ window.CASOS = [
     estado: 'listo para defender',
     acento: '#7C3AED',
     tabs: [
+      { ruta: 'revision-presentacion', titulo: 'Revisar PPT', icono: '✅' },
       { ruta: 'prueba-diagnostica', titulo: 'Prueba diagnóstica', icono: '🧪' },
       { ruta: 'manejo', titulo: 'Manejo', icono: '💊' },
       { ruta: 'revision-adversarial', titulo: 'Abogado del diablo', icono: '⚔️' },

@@ -2871,3 +2871,192 @@
 - **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "Cushing*[ti] AND (depression[ti] OR anxiety[ti] OR psychiatric[ti]) AND (onset[ti] OR presenting[ti] OR presentation[ti] OR precede*[ti] OR misdiagnos*[ti] OR elderly[ti] OR \"older\"[ti])")
 - **Hallazgo citado:** "This article describes the case of an older patient whose main presenting problem was depression. A constellation of clinical and biochemical features led to a search for medical causes of his low mood, which uncovered ectopic adrenocorticotropic hormone (ACTH) secretion."
 - **Usado en:** [[18-causas-neurologicas-funcionales]]
+
+### [REF-319] Primary adrenal lymphoma: a systematic review.
+- **IDs:** PMID: 23771429 · DOI: 10.1007/s00277-013-1812-3
+- **Autores:** Rashidi A, Fisher SI · **Revista:** Annals of Hematology · **Año:** 2013 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/23771429
+- **Tipo de evidencia:** revisión sistemática (187 casos)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"primary adrenal lymphoma\" AND (TITLE:\"systematic review\" OR TITLE:review OR TITLE:\"meta-analysis\")"); abstract
+- **Hallazgo citado:** "PAL is typically a highly symptomatic and aggressive, metabolically hyperactive, hypovascular, hypoechoic (and heterogeneous on ultrasound), hypodense (with slight to moderate enhancement on computed tomography), high-grade lymphoma, primarily affecting elderly males and presenting with large bilateral adrenal masses. Most cases have adrenal insufficiency, B-symptoms, and elevated lactate dehydrogenase."
+- **Usado en:** [[19-causas-tumorales]]
+
+### [REF-320] SAT-154 Clinical Presentations and Outcomes of Adrenal Metastases Vary Based on Etiology
+- **IDs:** PMCID: PMC7208579 · (resumen de congreso, sin PMID)
+- **Autores:** Mao J, Bancos I · **Revista:** Journal of the Endocrine Society · **Año:** 2020 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/PMC/PMC7208579
+- **Tipo de evidencia:** cohorte retrospectiva (327 pacientes), publicada como resumen de congreso (análisis parcial)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"adrenal metastases\" AND (bilateral OR unilateral) AND (TITLE:\"clinical\" OR TITLE:\"characteristics\" OR TITLE:\"outcomes\" OR TITLE:\"presentation\")"); abstract
+- **Hallazgo citado:** "median tumor size was 2.7 cm (range 0.5–15), and 99 (30%) had bilateral tumors." · "Patients with GI and lung metastases were diagnosed with smaller tumors (median 2.1 and 2.6 cm, respectively) compared to those with GU (median 3.5 cm) and other (median 4 cm) metastases" · "Bilateral metastases were more frequently found in patients with lung (37%) and other (38%) metastases compared to those with GI (17%) and GU (24%) metastases, p=0.01. Of 99 (30%) patients with bilateral metastases, 23% developed primary adrenal insufficiency (PAI)"
+- **Usado en:** [[19-causas-tumorales]]
+
+### [REF-321] Radiation of bilateral adrenal metastases is associated with a high risk of primary adrenal insufficiency.
+- **IDs:** PMID: 36905107 · PMCID: PMC10247529 · DOI: 10.1111/cen.14911
+- **Autores:** Herndon J, Hallemeier C, Jethwa K, Shariff A, Bancos I · **Revista:** Clinical Endocrinology · **Año:** 2023 · **Open Access:** no (manuscrito en PMC)
+- **URL:** https://europepmc.org/article/MED/36905107
+- **Tipo de evidencia:** cohorte retrospectiva (56 pacientes); la cifra citada procede de la introducción del resumen
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"adrenal metastases\" AND AUTH:\"Bancos I\""); abstract
+- **Hallazgo citado:** "Adrenal metastasis is the most common adrenal malignancy and can be bilateral in up to 43% of patients."
+- **Usado en:** [[19-causas-tumorales]]
+
+### [REF-322] Variation in the definition of biochemical recurrence in patients treated for localized prostate cancer: the American Urological Association Prostate Guidelines for Localized Prostate Cancer Update Panel report and recommendations for a standard in the reporting of surgical outcomes.
+- **IDs:** PMID: 17222629 · DOI: 10.1016/j.juro.2006.10.097
+- **Autores:** Cookson MS, Aus G, Burnett AL, Canby-Hagino ED, D'Amico AV, Dmochowski RR, Eton DT, et al. · **Revista:** The Journal of Urology · **Año:** 2007 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/17222629
+- **Tipo de evidencia:** revisión sistemática con recomendación de panel (AUA)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"Variation in the definition of biochemical recurrence in patients treated for localized prostate cancer\""); abstract
+- **Hallazgo citado:** "Following radical prostatectomy, the Panel recommends defining biochemical recurrence as an initial serum prostate specific antigen of > or =0.2 ng/mL, with a second confirmatory level of prostate specific antigen of >0.2 ng/mL."
+- **Usado en:** [[19-causas-tumorales]]
+
+### [REF-323] Pheochromocytoma and paraganglioma: an endocrine society clinical practice guideline.
+- **IDs:** PMID: 24893135 · DOI: 10.1210/jc.2014-1498
+- **Autores:** Lenders JW, Duh QY, Eisenhofer G, Gimenez-Roqueplo AP, Grebe SK, Murad MH, Naruse M, et al. · **Revista:** The Journal of Clinical Endocrinology and Metabolism · **Año:** 2014 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/24893135
+- **Tipo de evidencia:** guía (GRADE, Endocrine Society)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"Pheochromocytoma and paraganglioma: an endocrine society clinical practice guideline\""); abstract
+- **Hallazgo citado:** "The Task Force recommends that initial biochemical testing for PPGLs should include measurements of plasma free or urinary fractionated metanephrines. Consideration should be given to preanalytical factors leading to false-positive or false-negative results."
+- **Usado en:** [[19-causas-tumorales]]
+
+### [REF-324] Unenhanced CT imaging is highly sensitive to exclude pheochromocytoma: a multicenter study.
+- **IDs:** PMID: 29467230 · DOI: 10.1530/eje-18-0006
+- **Autores:** Buitenwerf E, Korteweg T, Visser A, Haag CMSC, Feelders RA, Timmers HJLM, Canu L, et al. · **Revista:** European Journal of Endocrinology · **Año:** 2018 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/29467230
+- **Tipo de evidencia:** cohorte retrospectiva multicéntrica (214 pacientes, 222 feocromocitomas)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"Unenhanced CT imaging is highly sensitive to exclude pheochromocytoma\""); abstract
+- **Hallazgo citado:** "Only one pheochromocytoma demonstrated an attenuation value ≤10 HU, resulting in a sensitivity of 99.6% (95% CI: 97.5-99.9)." · "The likelihood of a pheochromocytoma with an unenhanced attenuation value ≤10 HU on CT is very low."
+- **Usado en:** [[19-causas-tumorales]]
+
+### [REF-325] Ectopic ACTH Syndrome Caused by Pheochromocytoma: A Case Report and Systematic Review.
+- **IDs:** PMID: 40641027 · PMCID: PMC13631853 · DOI: 10.2174/0118715303372676250628161600
+- **Autores:** Huang J, Lin C, Fang L, Gu L, Cai X, Zeng H, Chen K, Mu Y, Liu J · **Revista:** Endocrine, Metabolic & Immune Disorders Drug Targets · **Año:** 2026 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/40641027
+- **Tipo de evidencia:** case report con revisión sistemática
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "(TITLE:pheochromocytoma OR TITLE:phaeochromocytoma) AND (TITLE:ACTH OR TITLE:\"Cushing\") AND (TITLE:\"systematic review\" OR ...)") + texto completo (fullTextXML PMC13631853)
+- **Hallazgo citado:** "Laboratory testing showed hypokalemia with metabolic alkalosis, high levels of cortisol and ACTH" · "we recommend that all patients with an elevated ACTH level and adrenal mass be screened for ectopic ACTH syndrome caused by pheochromocytoma." · (introducción, texto completo) "pheochromocytoma, as the origin of EAS is rare (3%-5% of EAS cases)."
+- **Usado en:** [[19-causas-tumorales]]
+
+### [REF-326] Adrenal myelolipoma: a comprehensive review.
+- **IDs:** PMID: 29164520 · DOI: 10.1007/s12020-017-1473-4
+- **Autores:** Decmann Á, Perge P, Tóth M, Igaz P · **Revista:** Endocrine · **Año:** 2018 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/29164520
+- **Tipo de evidencia:** revisión (420 casos publicados + 20 propios)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:myelolipoma AND (TITLE:\"comprehensive review\" OR TITLE:\"systematic review\" OR ...) AND (cortisol OR hormonal OR Cushing)"); abstract
+- **Hallazgo citado:** "Congenital adrenal hyperplasia was associated to 10% of all cases analyzed, while other adrenal hypersecretory disorders (cortisol, aldosterone) were found in 7.5% of cases. Computed tomography and magnetic resonance imaging can be reliably used for its differential diagnosis."
+- **Usado en:** [[19-causas-tumorales]]
+
+### [REF-327] Functional Adrenal Collision Tumor in a Patient with Cushing's Syndrome.
+- **IDs:** PMID: 33414970 · PMCID: PMC7752288 · DOI: 10.1155/2020/7415762
+- **Autores:** Zhou C, Fananapazir G, Campbell MJ · **Revista:** Case Reports in Endocrinology · **Año:** 2020 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/33414970
+- **Tipo de evidencia:** case report
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "(collision[ti] OR \"tumor-to-tumor\"[ti] OR \"tumour-to-tumour\"[ti] OR metastasis within[ti]) AND adrenal[ti] AND (adenoma[tiab]) AND (prostat*[tiab] OR cortisol[tiab] OR Cushing[tiab])")
+- **Hallazgo citado:** "an incidentally-discovered adrenal mass containing macroscopic fat, thought to be a myelolipoma. A functional workup confirmed adrenocorticotropic hormone- (ACTH-) independent Cushing's syndrome." · "pathology showing an adrenal collision tumor consisting of an adrenocortical adenoma and a myelolipoma."
+- **Usado en:** [[19-causas-tumorales]]
+
+### [REF-328] Screening for Occult Cancer in Patients With Unprovoked Venous Thromboembolism: A Systematic Review and Meta-analysis of Individual Patient Data.
+- **IDs:** PMID: 28828492 · DOI: 10.7326/m17-0868
+- **Autores:** van Es N, Le Gal G, Otten HM, Robin P, Piccioli A, Lecumberri R, Jara-Palomares L, et al. · **Revista:** Annals of Internal Medicine · **Año:** 2017 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/28828492
+- **Tipo de evidencia:** revisión sistemática y metaanálisis de datos individuales (10 estudios, 2316 pacientes)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"occult cancer\" AND TITLE:\"venous thromboembolism\" AND (TITLE:guidance OR TITLE:\"meta-analysis\" OR TITLE:\"individual patient\")"); abstract
+- **Hallazgo citado:** "The 12-month period prevalence of cancer after VTE diagnosis was 5.2% (95% CI, 4.1% to 6.5%). The point prevalence of cancer was higher in patients who had extensive screening than in those who had more limited screening initially (odds ratio [OR], 2.0 [CI, 1.2 to 3.4]) but not at 12 months (OR, 1.4 [CI, 0.89 to 2.1]). Cancer prevalence increased linearly with age and was 7-fold higher in patients aged 50 years or older than in younger patients" · "Although an extensive screening strategy initially may detect more cancer cases than limited screening, whether this translates into improved patient outcomes remains unclear."
+- **Usado en:** [[19-causas-tumorales]]
+
+### [REF-329] Malignancies, prothrombotic mutations, and the risk of venous thrombosis.
+- **IDs:** PMID: 15701913 · DOI: 10.1001/jama.293.6.715
+- **Autores:** Blom JW, Doggen CJ, Osanto S, Rosendaal FR · **Revista:** JAMA · **Año:** 2005 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/15701913
+- **Tipo de evidencia:** casos y controles poblacional (MEGA; 3220 casos, 2131 controles)
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "Blom JW[au] AND malignancies prothrombotic mutations[ti] AND JAMA[ta]")
+- **Hallazgo citado:** "The overall risk of venous thrombosis was increased 7-fold in patients with a malignancy (odds ratio [OR], 6.7; 95% confidence interval [CI], 5.2-8.6)" · "The risk of venous thrombosis was highest in the first few months after the diagnosis of malignancy (adjusted OR, 53.5; 95% CI, 8.6-334.3). Patients with cancer with distant metastases had a higher risk vs patients without distant metastases (adjusted OR, 19.8; 95% CI, 2.6-149.1)."
+- **Usado en:** [[19-causas-tumorales]]
+
+### [REF-330] Risk of thromboembolic diseases in men with prostate cancer: results from the population-based PCBaSe Sweden.
+- **IDs:** PMID: 20395174 · PMCID: PMC2861771 · DOI: 10.1016/S1470-2045(10)70038-3
+- **Autores:** Van Hemelrijck M, Adolfsson J, Garmo H, Bill-Axelson A, Bratt O, Ingelsson E, Lambe M, Stattin P, Holmberg L · **Revista:** The Lancet Oncology · **Año:** 2010 · **Open Access:** no (manuscrito en PMC)
+- **URL:** https://europepmc.org/article/MED/20395174
+- **Tipo de evidencia:** cohorte poblacional (76 600 varones con cáncer de próstata)
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "prostate cancer[ti] AND (thromboembolism[ti] OR thromboembolic[ti] OR venous thrombosis[ti]) AND risk[ti] AND Sweden")
+- **Hallazgo citado:** "Similar patterns were seen for men who received curative treatment (DVT: 1.73, 1.47-2.01; pulmonary embolism: 2.03, 1.79-2.30; arterial embolism: 0.95, 0.69-1.27) and men who were on surveillance (DVT: 1.27, 1.08-1.47; pulmonary embolism: 1.57, 1.38-1.78" · "All men with prostate cancer were at higher risk of thromboembolic diseases, with the highest risk for those on endocrine therapy."
+- **Usado en:** [[19-causas-tumorales]]
+
+### [REF-331] Risk of venous thromboembolism in men with prostate cancer compared with men in the general population: a nationwide population-based cohort study in Sweden.
+- **IDs:** PMID: 35606159 · PMCID: PMC9150160 · DOI: 10.1136/bmjopen-2021-055485
+- **Autores:** Balabanova Y, Farahmand B, Garmo H, Stattin P, Brobert G · **Revista:** BMJ Open · **Año:** 2022 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/35606159
+- **Tipo de evidencia:** cohorte poblacional nacional (92 105 varones con cáncer de próstata y 466 241 controles)
+- **Recuperado:** 2026-12-01 vía NCBI E-utilities (esearch + efetch db=pubmed, query: "prostate cancer[ti] AND (thromboembolism[ti] OR thromboembolic[ti] OR venous thrombosis[ti]) AND risk[ti] AND Sweden")
+- **Hallazgo citado:** "The IPR decreased from 2.53 (95% CI 2.26 to 2.83) at 6 months to 1.59 (95% CI 1.52 to 1.67) at 5 years' follow-up." · "Swedish men with prostate cancer had a mean 50% increased risk of VTE during the 5 years following their cancer diagnosis compared with matched men free of prostate cancer."
+- **Usado en:** [[19-causas-tumorales]]
+
+### [REF-332] Prevalence of Hypercortisolism in Difficult-to-Control Type 2 Diabetes.
+- **IDs:** PMID: 40249765 · PMCID: PMC12635953 · DOI: 10.2337/dc24-2841
+- **Autores:** Buse JB, Kahn SE, Aroda VR, Auchus RJ, Bailey T, Bancos I, et al.; CATALYST Investigators · **Revista:** Diabetes Care · **Año:** 2025 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/40249765
+- **Tipo de evidencia:** estudio prospectivo observacional multicéntrico (CATALYST, n = 1057)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"hypercortisolism\" AND TITLE:\"type 2 diabetes\" AND (prevalence OR CATALYST)") + NCBI efetch (abstract)
+- **Hallazgo citado:** "Individuals with type 2 diabetes and HbA1c 7.5%-11.5% (58-102 mmol/mol) on two or more glucose-lowering medications ... were screened with a 1-mg dexamethasone suppression test." · "Post-DST cortisol was unsuppressed in 252 of 1,057 participants (prevalence 23.8%; 95% CI 21.3, 26.5)." · "Adrenal imaging abnormalities were reported in 34.7% of participants with hypercortisolism." · "older age (1.316)" · "Hypercortisolism was associated with hyperglycemia in approximately one-quarter of individuals with inadequately controlled type 2 diabetes despite multiple medications."
+- **Usado en:** [[20-causas-endocrino-metabolicas]]
+
+### [REF-333] The Low-Renin Hypertension Phenotype: Genetics and the Role of the Mineralocorticoid Receptor.
+- **IDs:** PMID: 29439489 · PMCID: PMC5855768 · DOI: 10.3390/ijms19020546
+- **Autores:** Baudrand R, Vaidya A · **Revista:** International Journal of Molecular Sciences · **Año:** 2018 · **Open Access:** sí (texto completo consultado)
+- **URL:** https://europepmc.org/article/MED/29439489
+- **Tipo de evidencia:** revisión narrativa
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "(TITLE:pseudohyperaldosteronism OR TITLE:pseudoaldosteronism OR TITLE:\"mineralocorticoid excess\" OR TITLE:\"low-renin\") AND (fludrocortisone OR \"9alpha-fluoro\" OR \"9α-fluoro\") AND (review OR PUB_TYPE:\"review\")"; fullTextXML PMC5855768)
+- **Hallazgo citado:** "These disease states include primary aldosteronism (PA), as well as conditions that manifest with low aldosterone levels, such as endogenous hypercortisolism, the syndrome of apparent mineralocorticoid excess (AME), atypical forms of congenital adrenal hyperplasia, and alterations in the activity of the mineralocorticoid receptor or epithelial sodium channel (Liddle syndrome)." · "However, in states of severe hypercortisolism, excess cortisol can overwhelm 11βHSD2 activity and result in direct cortisol-mediated MR activation and subsequent intravascular volume expansion with suppression of renin and aldosterone" · "Thus, the LRH phenotype with hypercortisolism is unique from PA in that it is a hyporeninemic hypoaldosteronism manifesting with Cushing syndrome and apparent MR overactivation (i.e., hypertension, hypokalemia and increased kaliuresis)" · "Thus, from a clinical perspective, deficiency of 11β-hydroxylase, results in low levels of cortisol and high levels of 11-deoxycortisol and 11-deoxycorticosterone (DOC)" · "The 17α-hydroxylase deficiency phenotype is explained by impaired steroidogenesis in both the adrenals and the gonads: abnormal cortisol synthesis, elevation of DOC and resultant MR-mediated LRH, and impaired sex-steroid synthesis." · "milder phenotypes of AME may be explained by less severe inactivating mutations or heterozygosity with partial activity of 11βHSD2, but also by consumption of exogenous inhibitors of 11βHSD2such as licorice or grapefruit"
+- **Usado en:** [[20-causas-endocrino-metabolicas]]
+
+### [REF-334] DIAGNOSIS OF ENDOCRINE DISEASE: Prevalence of hypercortisolism in type 2 diabetes patients: a systematic review and meta-analysis.
+- **IDs:** PMID: 27354298 · PMCID: — · DOI: 10.1530/EJE-16-0434
+- **Autores:** Steffensen C, Pereira AM, Dekkers OM, Jørgensen JO · **Revista:** European Journal of Endocrinology · **Año:** 2016 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/27354298
+- **Tipo de evidencia:** revisión sistemática y metaanálisis (14 estudios, 2827 pacientes)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"hypercortisolism\" AND TITLE:\"type 2 diabetes\" AND (prevalence OR CATALYST)") + NCBI efetch (abstract)
+- **Hallazgo citado:** "The pooled prevalence of hypercortisolism and CS was 3.4% (95% CI: 1.5-5.9) and 1.4% (95 CI: 0.4-2.9) respectively." · "Imaging in patients with hypercortisolism (n = 102) revealed adrenal tumors and pituitary tumors in 52 and 14% respectively."
+- **Usado en:** [[20-causas-endocrino-metabolicas]]
+
+### [REF-335] Hypercortisolism in Newly Diagnosed Type 2 Diabetes: A Prospective Study of 384 Newly Diagnosed Patients.
+- **IDs:** PMID: 30522146 · PMCID: — · DOI: 10.1055/a-0809-3647
+- **Autores:** Steffensen C, Dekkers OM, Lyhne J, Pedersen BG, Rasmussen F, Rungby J, Poulsen PL, Jørgensen JOL · **Revista:** Hormone and Metabolic Research · **Año:** 2019 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/30522146
+- **Tipo de evidencia:** cohorte prospectiva (384 DM2 de diagnóstico reciente; edad media 60 años)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"hypercortisolism\" AND TITLE:\"type 2 diabetes\" AND (prevalence OR CATALYST)") + NCBI efetch (abstract)
+- **Hallazgo citado:** "Eighty-five (22%) patients suppressed incompletely to OD of whom 20 (5%) failed to suppress after LDDST and/or had elevated UFC (=hypercortisolism)." · "Imaging revealed adrenal adenoma(s) in 9 cases and a pituitary macroadenoma in 1 case." · "We found a 5% prevalence of hypercortisolism in unselected, recently diagnosed T2D, which was not associated with a persuasive cushingoid phenotype."
+- **Usado en:** [[20-causas-endocrino-metabolicas]]
+
+### [REF-336] When to Suspect Hidden Hypercortisolism in Type 2 Diabetes: A Meta-Analysis.
+- **IDs:** PMID: 34325041 · PMCID: — · DOI: 10.1016/j.eprac.2021.07.014
+- **Autores:** Aresta C, Soranna D, Giovanelli L, Favero V, Parazzoli C, Gennari L, et al. · **Revista:** Endocrine Practice · **Año:** 2021 · **Open Access:** no
+- **URL:** https://europepmc.org/article/MED/34325041
+- **Tipo de evidencia:** metaanálisis (6 estudios con datos utilizables)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:\"hypercortisolism\" AND TITLE:\"type 2 diabetes\" AND (prevalence OR CATALYST)") + NCBI efetch (abstract)
+- **Hallazgo citado:** "HidHyCo was associated with advanced T2D as assessed by both the DSL (odds ratio [OR], 3.4; 95% confidence interval [95% CI], 2.12-5.67) and HKSJ (OR, 3.60; 95% CI, 2.03-6.41) methods" · "Patients with advanced T2D have a higher prevalence of HidHyCo."
+- **Usado en:** [[20-causas-endocrino-metabolicas]]
+
+### [REF-337] Prevalence of diabetes mellitus and impaired glucose regulation in Spain: the Di@bet.es Study.
+- **IDs:** PMID: 21987347 · PMCID: PMC3228950 · DOI: 10.1007/s00125-011-2336-9
+- **Autores:** Soriguer F, Goday A, Bosch-Comas A, Bordiú E, Calle-Pascual A, Carmena R, et al. · **Revista:** Diabetologia · **Año:** 2012 · **Open Access:** sí (texto completo consultado)
+- **URL:** https://europepmc.org/article/MED/21987347
+- **Tipo de evidencia:** estudio poblacional transversal (n = 5072, muestra representativa de España)
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "AUTH:\"Soriguer F\" AND TITLE:\"prevalence of diabetes mellitus\""; fullTextXML PMC3228950, tabla 1)
+- **Hallazgo citado:** "The prevalence of diabetes mellitus and IGR increased significantly with age ( p < 0.0001), and was greater in men than women ( p < 0.001)" · Tabla 1, varones de >76 años (n = 193): "UKDM ... 16.7 (11.4, 22.0)" · "KDM ... 20.7 (15.0, 26.4)" · "were excluded by protocol (institutionalised, severe disease, pregnancy or recent delivery)"
+- **Usado en:** [[20-causas-endocrino-metabolicas]]
+
+### [REF-338] When Treatment Becomes the Trigger: Fludrocortisone-Associated Hypokalaemia in an Older Adult.
+- **IDs:** PMID: 42558803 · PMCID: PMC13438251 · DOI: 10.7759/cureus.112116
+- **Autores:** Phyo KC, Kyaw Z, Pyone ZM, Aung LPP, Thyn T · **Revista:** Cureus · **Año:** 2026 · **Open Access:** sí
+- **URL:** https://europepmc.org/article/MED/42558803
+- **Tipo de evidencia:** case report
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "TITLE:(fludrocortisone OR \"9-alpha-fluoroprednisolone\" OR \"9alpha-fluoroprednisolone\") AND (hypokalemia OR hypokalaemia OR \"mineralocorticoid excess\" OR pseudohyperaldosteronism)") + NCBI efetch (abstract)
+- **Hallazgo citado:** "We present the case of an 85-year-old woman who presented with generalised weakness, muscle cramps, reduced mobility, and a fall, and was found to have significant hypokalaemia in the context of long-term fludrocortisone therapy prescribed for postural hypotension." · "This case highlights the importance of medication review and regular electrolyte monitoring in older adults, particularly those receiving mineralocorticoid therapy."
+- **Usado en:** [[20-causas-endocrino-metabolicas]]
+
+### [REF-339] Hypertension and Cushing's syndrome: hunt for the red flag.
+- **IDs:** PMID: 40100572 · PMCID: PMC12313784 · DOI: 10.1007/s40618-024-02453-9
+- **Autores:** De Martino MC, Canu L, Bonaventura I, Vitiello C, Sparano C, Cozzolino A, et al. · **Revista:** Journal of Endocrinological Investigation · **Año:** 2025 · **Open Access:** sí (texto completo consultado vía NCBI BioC)
+- **URL:** https://europepmc.org/article/MED/40100572
+- **Tipo de evidencia:** revisión
+- **Recuperado:** 2026-12-01 vía Europe PMC (endpoint: search, query: "(hypokalemia OR hypokalaemia) AND (\"adrenal Cushing\" OR \"cortisol-producing adenoma\" OR \"adrenal adenoma\") AND (prevalence OR frequency) AND (\"Cushing's disease\" OR ectopic) AND (cohort OR registry OR series)"; texto completo NCBI BioC PMC12313784)
+- **Hallazgo citado:** "This activation leads to sodium and water retention, an increase in plasma volume, and a simultaneous rise in potassium excretion, potentially causing hypokalemia, similarly to primary aldosteronism, being cortisol to cortisone ratio a marker of CS." · "Moreover, in selected cases, the concomitant presence of hypokalemia could be suggestive of CS, especially ectopic CS or cortisol-secreting adrenocortical carcinoma." · "Furthermore, in patients with unexplained hypokalemia, in addition to excluding CS, the aldosterone/renin ratio should be assessed to evaluate the possibility of primary aldosteronism."
+- **Usado en:** [[20-causas-endocrino-metabolicas]]

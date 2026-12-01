@@ -117,7 +117,7 @@ _Criterios de [[referencias#REF-269]], [[referencias#REF-270]], [[referencias#RE
 
 ## Evidencia de literatura
 
-### Hipótesis A — Liddle, AME congénito y HSC hipertensivas
+### Hipótesis A — Liddle, AME congénito y HSC hipertensivas :id=h16-1
 
 - **Liddle: genética, presentación y prueba terapéutica.** Es autosómico dominante por variantes de ganancia de función de las subunidades de ENaC `[ref: REF-047]`, y su presentación más común es «early onset hypertension, hypokalemia, metabolic alkalosis, suppressed plasma renin activity and low plasma aldosterone» `[ref: REF-258]`. Se trata con amilorida o triamtereno; con espironolactona no mejoran ni la HTA ni la hipopotasemia, y eso «might represent an additional clinical criterion to suspect Liddle syndrome» ([[referencias#REF-258]]).
 - **Liddle: la variabilidad existe, pero en torno a una HTA familiar.** Hay «great variability in clinical features (hypertension severity, age at onset, plasma potassium concentration…)» `[ref: REF-258]`. En 268 portadores confirmados, «Hypertension sensitive to ENaC inhibition was present in 97% of adults […] while hypokalemia, metabolic alkalosis, and plasma renin and aldosterone suppression showed incomplete penetrance», y el 95 % tenía historia familiar de HTA ([[referencias#REF-259]]).
@@ -126,7 +126,7 @@ _Criterios de [[referencias#REF-269]], [[referencias#REF-270]], [[referencias#RE
 - **HSC por déficit de 11β-hidroxilasa.** «impaired cortisol synthesis, resulting in increased adrenocorticotropic hormone stimulation», y la DOC acumulada «causes hyporeninemic hypokalemic hypertension» ([[referencias#REF-262]]). Puede presentarse con masas suprarrenales e hipertensión en adultos jóvenes (22 y 37 años), y se recomienda estudio hormonal y genético antes de operar ([[referencias#REF-263]]).
 - **HSC por déficit de 17α-hidroxilasa.** En 113 pacientes, «All patients presented as phenotypic females, with a median diagnostic age of 17 years. Hypertension (93.58%) and hypokalemia (74.31%)» ([[referencias#REF-264]]).
 
-### Hipótesis B — Cushing suprarrenal hereditario
+### Hipótesis B — Cushing suprarrenal hereditario :id=h16-2
 
 - **Panorama.** El Cushing suprarrenal es el 20 % del hipercortisolismo endógeno, y el adenoma unilateral y el carcinoma «are more frequent than bilateral adrenal nodular diseases (primary bilateral macronodular adrenal hyperplasia (PBMAH) and primary pigmented nodular adrenal disease (PPNAD))» `[ref: REF-072]` (resumen completo recuperado en NCBI el 2026-12-01). Los adenomas portan sobre todo alteraciones **somáticas** de *PRKACA* y *CTNNB1*; la PBMAH aislada se debe a *ARMC5* en el 20–25 %, y la sindrómica a *MEN1*, *APC* o *FH*; la PPNAD, a *PRKAR1A* ([[referencias#REF-072]]).
 - **Somático en el adenoma unilateral.** En el exoma de pares tumor-normal, *PRKACA* p.Leu206Arg es somática y aparece en el «35% of adenomas with overt Cushing's syndrome»; es mutuamente excluyente con *GNAS* y *CTNNB1* ([[referencias#REF-265]]).
@@ -145,7 +145,7 @@ _Criterios de [[referencias#REF-269]], [[referencias#REF-270]], [[referencias#RE
 
 **(B) Cushing suprarrenal hereditario: descartado, confianza media-alta.** Lo que lo descarta es la combinación de un nódulo **unilateral, nuevo desde 2016 y de evolución rápida** (meses), sin rasgos sindrómicos. **La edad no es un buen argumento contra la PBMAH**, que es justamente la forma hereditaria del adulto mayor (45–60 años, con casos en ancianos); sí lo es contra las demás formas (PPNAD, McCune-Albright, *PRKACA* germinal, *TP53*). El sustrato más probable sigue siendo un adenoma con un motor genético **somático** ([[03-adenoma-productor-cortisol]]), o un carcinoma ([[02-carcinoma-adrenocortical]]), en el que la predisposición germinal a los 87 años sería excepcional. **Para cerrar:** conviene que conste por escrito la normalidad de la suprarrenal izquierda en una imagen dedicada. Si fuera nodular, cambiaría el debate (PBMAH asimétrica) y, con cortisol post-DXM >50 nmol/L, se abriría la indicación de *ARMC5* `[ref: REF-269, REF-270]`.
 
-## Revisión de la diapositiva
+## Revisión de la diapositiva :id=r16
 
 | Diapositiva | Afirmación | Veredicto | Redacción propuesta |
 |---|---|---|---|

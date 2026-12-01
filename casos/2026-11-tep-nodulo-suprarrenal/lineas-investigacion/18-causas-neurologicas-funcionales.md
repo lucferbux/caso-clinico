@@ -46,7 +46,7 @@ Tres alternativas que intentan explicar el deterioro conductual, cognitivo y fun
 
 ---
 
-## 1. Demencia frontotemporal (variante conductual)
+## 1. Demencia frontotemporal (variante conductual) :id=h18-1
 
 > Resumen de [[10-demencia-rapidamente-progresiva]], con literatura nueva sobre la edad de debut y la sensibilidad de la imagen.
 
@@ -74,7 +74,7 @@ RM 3D-T1 con escalas visuales y, si es dudosa, PET-FDG `[ref: REF-191, REF-302, 
 
 ---
 
-## 2. Alzheimer de evolución rápida
+## 2. Alzheimer de evolución rápida :id=h18-2
 
 ### Definición y frecuencia
 - **No hay una definición de consenso.** La más usada es la **pérdida de 6 o más puntos de MMSE al año** `[ref: REF-306]`, criterio que usa también la cohorte alemana de referencia `[ref: REF-307]`. Otra opción es la supervivencia: el Alzheimer rápido «was best characterized by survival time (≤3 years)» `[ref: REF-308]`. Una revisión de 2026 insiste en que «has no consensus definition» `[ref: REF-310]`.
@@ -100,7 +100,7 @@ RM 3D-T1 con escalas visuales y, si es dudosa, PET-FDG `[ref: REF-191, REF-302, 
 
 ---
 
-## 3. Ansiedad/depresión con hipercortisolismo no neoplásico («pseudo-Cushing»)
+## 3. Ansiedad/depresión con hipercortisolismo no neoplásico («pseudo-Cushing») :id=h18-3
 
 ### Qué es y qué perfil hormonal tiene
 - **Definición:** un hipercortisolismo reversible por **activación persistente del eje** por una causa no tumoral; las causas frecuentes son la depresión mayor, el alcoholismo crónico, la obesidad y los trastornos de la conducta alimentaria `[ref: REF-015]`. Findling y Raff añaden la insuficiencia renal y la **diabetes mal controlada**, y advierten que puede ser clínica y bioquímicamente indistinguible del Cushing `[ref: REF-311]`. Scaroni incluye los trastornos psiquiátricos, la obesidad, el SOP, la DM mal controlada y el alcohol `[ref: REF-312]`.
@@ -179,7 +179,7 @@ Hay que distinguir las dos neurodegenerativas de la funcional:
 
 ## Revisión de la diapositiva
 
-### Diapositiva 1 — Demencia frontotemporal (DEBILITADA: correcto)
+### Diapositiva 1 — Demencia frontotemporal (DEBILITADA: correcto) :id=r18-1
 
 | Afirmación | Veredicto | Comentario y redacción propuesta |
 |---|---|---|
@@ -188,7 +188,7 @@ Hay que distinguir las dos neurodegenerativas de la funcional:
 | En contra: «No explica hipoK, DM, TEV ni nódulo» | **Se sostiene** | `[razonamiento clínico — no verificado]` (no requiere cita). Se puede añadir «ni la ACTH suprimida». Propuesta: «No explica hipoK, DM, TEV, nódulo ni ACTH suprimida» |
 | (Falta) | **Añadir si cabe** | «El Cushing imita un síndrome frontal; la DFT se confunde a menudo con otros cuadros [REF-006, REF-191]» |
 
-### Diapositiva 2 — Alzheimer de evolución rápida (DEBILITADA: correcto)
+### Diapositiva 2 — Alzheimer de evolución rápida (DEBILITADA: correcto) :id=r18-2
 
 | Afirmación | Veredicto | Comentario y redacción propuesta |
 |---|---|---|
@@ -197,7 +197,7 @@ Hay que distinguir las dos neurodegenerativas de la funcional:
 | En contra: «Puede coexistir: Hickam parcial» | **Se sostiene** | Es más un matiz que un argumento en contra. Hay un caso de Alzheimer con Cushing suprarrenal en el que la cirugía frenó el deterioro [REF-010]. Propuesta: «Puede coexistir (Hickam): el cortisol puede acelerar una neurodegeneración de base [REF-010]» |
 | (Falta) | **Añadir si cabe** | «Sin MMSE seriados, LCR ni PET no se puede afirmar ni descartar (definición: pérdida ≥ 6 puntos de MMSE al año) [REF-306, REF-307]» |
 
-### Diapositiva 3 — Ansiedad/depresión (pseudo-Cushing) (DESCARTADA: correcto)
+### Diapositiva 3 — Ansiedad/depresión (pseudo-Cushing) (DESCARTADA: correcto) :id=r18-3
 
 | Afirmación | Veredicto | Comentario y redacción propuesta |
 |---|---|---|

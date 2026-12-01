@@ -8,7 +8,7 @@
 - **Confianza:** **alta** en el descarte como causa global: el deterioro empezó en abril, antes de la ITU; no hay datos de sepsis; no explica la hipoK, la DM ni el nódulo. **Baja-media** en que un delirium sobreañadido en mayo (ITU, hospitalización, benzodiacepinas) haya **contribuido** al deterioro funcional y a la etiqueta de demencia rápida: es plausible por la literatura, pero el caso no documenta delirium, fiebre, cultivos ni criterios de ITU.
 - **Última actualización:** 2026-12-01
 
-## Lo que dice la presentación
+## Lo que dice la presentación :id=h12-1
 
 > **INFECCIOSAS: ENCEFALOPATÍA SÉPTICA (ITU)** — estado: **DESCARTADA**
 >
@@ -108,7 +108,7 @@ Las alteraciones conductuales y el deterioro funcional del paciente serían una 
 3. **Como factor contribuyente: plausible, confianza baja-media.** Un delirium sobreañadido en mayo (ITU, hospitalización, clonazepam, quetiapina) pudo **acelerar** el deterioro y contribuir a la etiqueta de «demencia rápidamente progresiva» `[ref: REF-201, REF-202, REF-203]`. No está documentado y hay que buscarlo en la historia de Neurología. Refuerza lo que dice [[10-demencia-rapidamente-progresiva]]: la etiqueta de DFT debe revisarse tras tratar el Cushing y lejos de cualquier proceso agudo.
 4. **Implicación práctica:** no tratar bacteriurias asintomáticas como causa de confusión; si reaparece un cuadro confusional, aplicar CAM/4AT y buscar causas (hipoK, hipercortisolismo, fármacos, hipoxemia) antes de atribuirlo a la orina `[ref: REF-210, REF-211]` `[razonamiento clínico — no verificado]`.
 
-## Revisión de la diapositiva
+## Revisión de la diapositiva :id=r12-1
 
 | Afirmación de la diapositiva | Veredicto | Por qué | Redacción propuesta |
 |---|---|---|---|

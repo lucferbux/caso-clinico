@@ -1,6 +1,7 @@
 * [🩺 Inicio del caso](/casos/2026-11-tep-nodulo-suprarrenal/)
 * [📋 El caso clínico](/casos/2026-11-tep-nodulo-suprarrenal/case-clinic.md)
 * [🎯 Diagnóstico final](/casos/2026-11-tep-nodulo-suprarrenal/diagnostico-final.md)
+* [✅ Revisar la presentación (orden del PPT)](/casos/2026-11-tep-nodulo-suprarrenal/revision-presentacion.md)
 * [🧪 Prueba diagnóstica](/casos/2026-11-tep-nodulo-suprarrenal/prueba-diagnostica.md)
 * [💊 Manejo](/casos/2026-11-tep-nodulo-suprarrenal/manejo.md)
 * [⚔️ Abogado del diablo](/casos/2026-11-tep-nodulo-suprarrenal/revision-adversarial.md)
@@ -14,12 +15,14 @@
   * [01 · Cushing ACTH-independiente](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/01-cushing-acth-independiente.md)
   * [04 · Exceso mineralocorticoide no aldosterónico](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/04-exceso-mineralocorticoide-no-aldosteronico.md)
   * [07 · Hiperaldosteronismo primario](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/07-hiperaldosteronismo-primario.md)
+  * [20 · Revisión diapositivas endocrinas](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/20-causas-endocrino-metabolicas.md)
 
 * **🎗️ Tumoral / neoplásica**
   * [03 · Adenoma productor de cortisol](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/03-adenoma-productor-cortisol.md)
   * [02 · Carcinoma adrenocortical](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/02-carcinoma-adrenocortical.md)
   * [05 · Cushing ectópico (ACTH)](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/05-cushing-ectopico-acth.md)
   * [06 · Metástasis / feocromocitoma / otras](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/06-metastasis-feocromocitoma-otras-masas.md)
+  * [19 · Revisión diapositivas tumorales](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/19-causas-tumorales.md)
 
 * **🩸 Vascular / trombótica**
   * [09 · TEP e hipercoagulabilidad](/casos/2026-11-tep-nodulo-suprarrenal/lineas-investigacion/09-tromboembolismo-hipercoagulabilidad.md)

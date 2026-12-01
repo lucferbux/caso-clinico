@@ -14,7 +14,7 @@ Varón de 87 años, independiente hasta hace meses, con **deterioro conductual y
 | **Confianza** | alta para el síndrome; media para el adenoma; media-baja para el carcinoma |
 | **Debate abierto** | el sustrato: adenoma («probable por tamaño») vs carcinoma («su comportamiento obliga a excluirlo») |
 | **Prueba diagnóstica** | supresión con 1 mg de dexametasona + TC suprarrenal sin contraste |
-| **Evidencia** | 18 líneas · 318 referencias · 5 rondas + revisión adversarial |
+| **Evidencia** | 20 líneas · 339 referencias · 6 rondas + revisión adversarial |
 
 → [Diagnóstico final y defensa](diagnostico-final.md) · [Índice del diferencial](lineas-investigacion/00-INDICE.md) · [Prueba diagnóstica](prueba-diagnostica.md)
 
@@ -23,6 +23,7 @@ Varón de 87 años, independiente hasta hace meses, con **deterioro conductual y
 - **[📋 El caso clínico](case-clinic.md)** — la fuente de verdad (datos, pruebas, hallazgos pivote).
 - **[🧭 Índice del diferencial](lineas-investigacion/00-INDICE.md)** — las líneas, por categoría etiológica, con estado y confianza.
 - **[🎯 Diagnóstico final](diagnostico-final.md)** — síntesis viva y respuesta defendible.
+- **[✅ Revisar la presentación](revision-presentacion.md)** — diapositiva a diapositiva, en el orden del PPT, con enlace a cada hipótesis.
 - **[🧪 Prueba diagnóstica](prueba-diagnostica.md)** — qué pedir y por qué, con el algoritmo.
 - **[💊 Manejo](manejo.md)** — qué haría según el resultado.
 - **[⚔️ Abogado del diablo](revision-adversarial.md)** — hipótesis rivales, auditoría de citas y preguntas del tribunal.

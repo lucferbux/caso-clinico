@@ -8,7 +8,7 @@
 - **Confianza:** baja (muy baja como explicación del cuadro completo; baja como enfermedad coexistente). Dos razones: la ECJ no explica nada de lo sistémico, y el estado neurológico a los ~4 meses («consciente y orientado, habla conservada, fuerza conservada, sin focalidad») encaja mal con la historia natural de la ECJ en un paciente de 87 años.
 - **Última actualización:** 2026-12-01
 
-## Lo que dice la presentación
+## Lo que dice la presentación :id=h13-1
 
 Diapositiva **«INFECCIOSAS: ENFERMEDAD PRIÓNICA (ECJ)»** (estado: DEBILITADA):
 
@@ -112,7 +112,7 @@ No se puede decir que esté **descartada**, porque no hay RM con difusión, EEG 
 
 Relación con otras líneas: [[10-demencia-rapidamente-progresiva]] (marco de la DRP; la ECJ es su primera causa en las series), [[01-cushing-acth-independiente]] (explicación unificadora), [[04-exceso-mineralocorticoide-no-aldosteronico]] (mecanismo de la hipopotasemia), [[09-tromboembolismo-hipercoagulabilidad]] (el TEP), [[11-infeccion-granulomatosa-inmunosupresion]] (otras causas «infecciosas» del bloque).
 
-## Revisión de la diapositiva
+## Revisión de la diapositiva :id=r13-1
 
 | Afirmación de la diapositiva | Veredicto | Comentario y redacción propuesta |
 |---|---|---|

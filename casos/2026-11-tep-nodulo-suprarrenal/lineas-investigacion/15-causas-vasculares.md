@@ -22,7 +22,7 @@
 
 ---
 
-## 15A · Demencia vascular / ictus
+## 15A · Demencia vascular / ictus :id=h15-1
 
 ### Hipótesis
 
@@ -71,7 +71,7 @@ Descartada como **causa principal**: no hay ictus, focalidad ni curso escalonado
 
 ---
 
-## 15B · Hemorragia o infarto suprarrenal
+## 15B · Hemorragia o infarto suprarrenal :id=h15-2
 
 ### Hipótesis
 
@@ -154,7 +154,7 @@ Ninguna de las dos compite con el diagnóstico de Cushing ACTH-independiente ([[
 
 ## Revisión de la diapositiva
 
-### Diapositiva 1 — Demencia vascular / ictus
+### Diapositiva 1 — Demencia vascular / ictus :id=r15-1
 
 | Afirmación | Veredicto | Comentario | Redacción propuesta |
 |---|---|---|---|
@@ -162,7 +162,7 @@ Ninguna de las dos compite con el diagnóstico de Cushing ACTH-independiente ([[
 | En contra: «TC sin lesiones agudas; retracción acorde con la edad» | **Se matiza** | Cierto como dato `[caso]`, pero el TC es poco sensible para lagunas y leucoaraiosis `[ref: REF-250, REF-251]`, y la demencia vascular de pequeño vaso no da lesiones «agudas». Un TC sin lesiones agudas **no descarta** una demencia vascular; lo que pesa es la ausencia de ictus, de focalidad y de curso escalonado | «Sin ictus, focalidad ni curso escalonado; 2 TC sin infartos (la RM sería más sensible)» `[ref: REF-250]` |
 | En contra: «No explica hipoK, DM ni nódulo» | **Se sostiene** | Ninguna forma de enfermedad cerebrovascular explica el cuadro endocrino `[razonamiento clínico — no verificado]`; además, VASCOG exige excluir causas metabólicas `[ref: REF-250]` | Mantener; opcional: «… ni el cortisol con ACTH suprimida» |
 
-### Diapositiva 2 — Hemorragia / infarto suprarrenal
+### Diapositiva 2 — Hemorragia / infarto suprarrenal :id=r15-2
 
 | Afirmación | Veredicto | Comentario | Redacción propuesta |
 |---|---|---|---|

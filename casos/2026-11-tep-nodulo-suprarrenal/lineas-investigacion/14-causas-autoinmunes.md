@@ -34,7 +34,7 @@ Una enfermedad autoinmune explicaría todo o parte del cuadro: (A) el deterioro 
 
 ---
 
-## A. Encefalitis autoinmune / paraneoplásica
+## A. Encefalitis autoinmune / paraneoplásica :id=h14-1
 
 ### Por qué (datos del caso a favor)
 
@@ -72,7 +72,7 @@ Una enfermedad autoinmune explicaría todo o parte del cuadro: (A) el deterioro 
 
 ---
 
-## B. Disfunción tiroidea
+## B. Disfunción tiroidea :id=h14-2
 
 ### Por qué (datos del caso a favor)
 
@@ -109,7 +109,7 @@ Una enfermedad autoinmune explicaría todo o parte del cuadro: (A) el deterioro 
 
 ---
 
-## C. Síndrome antifosfolípido
+## C. Síndrome antifosfolípido :id=h14-3
 
 ### Por qué (datos del caso a favor)
 
@@ -145,7 +145,7 @@ Una enfermedad autoinmune explicaría todo o parte del cuadro: (A) el deterioro 
 
 ---
 
-## D. Adrenalitis autoinmune
+## D. Adrenalitis autoinmune :id=h14-4
 
 ### Por qué (datos del caso a favor)
 
@@ -259,7 +259,7 @@ Lo que queda abierto no compite con el diagnóstico; son **comorbilidades posibl
 
 Relación con otras líneas: [[01-cushing-acth-independiente]] (diagnóstico), [[05-cushing-ectopico-acth]] (síndrome paraneoplásico prostático más probable, excluido por la ACTH), [[09-tromboembolismo-hipercoagulabilidad]] (SAF), [[10-demencia-rapidamente-progresiva]] (encefalitis), [[11-infeccion-granulomatosa-inmunosupresion]] (donde se aplazó la encefalitis autoinmune en rondas previas).
 
-## Revisión de la diapositiva
+## Revisión de la diapositiva :id=r14
 
 | Diapositiva | Afirmación | Veredicto | Redacción propuesta (con cita) |
 |---|---|---|---|

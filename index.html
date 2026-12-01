@@ -414,10 +414,21 @@
         while ((n = walker.nextNode())) nodes.push(n);
         nodes.forEach(function (node) { var f = buildFragment(node.nodeValue); if (f) node.parentNode.replaceChild(f, node); });
 
-        var mm = (location.hash || '').match(/[?&]id=(ref-\d+)/i);
+        // Salto a la sección enlazada (?id=…): auto2top sube la página al cambiar de ruta,
+        // así que se baja aquí, después del render, dejando sitio a la barra de pestañas fija.
+        var mm = (location.hash || '').match(/[?&]id=([^&]+)/i);
         if (mm) {
-          var el = document.getElementById(mm[1].toLowerCase());
-          if (el) { el.classList.add('ref-target-highlight'); setTimeout(function () { el.classList.remove('ref-target-highlight'); }, 2200); }
+          var id = decodeURIComponent(mm[1]);
+          var el = document.getElementById(id) || document.getElementById(id.toLowerCase());
+          if (el) {
+            var bajar = function () {
+              var bar = document.querySelector('.case-bar');
+              var off = (bar ? bar.offsetHeight : 0) + 16;
+              window.scrollTo({ top: el.getBoundingClientRect().top + window.pageYOffset - off });
+            };
+            setTimeout(bajar, 60); setTimeout(bajar, 450);
+            el.classList.add('ref-target-highlight'); setTimeout(function () { el.classList.remove('ref-target-highlight'); }, 2200);
+          }
         }
       });
     }

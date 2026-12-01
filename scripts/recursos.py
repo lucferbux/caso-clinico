@@ -149,7 +149,7 @@ def r_cronologia():
 
 def r_sintomas_guia():
     fig, ax = lienzo()
-    items = ['Deterioro conductual y\ncognitivo en 4 meses', 'Alcalosis hipopotasémica\ncon renina y aldosterona bajas',
+    items = ['Deterioro conductual y\ncognitivo en 4 meses', 'Hipercortisolismo,\nalcalosis hipopotasémica\ncon renina y aldosterona bajas',
              'Diabetes de novo', 'TEP bilateral + TVP', 'Nódulo suprarrenal\nderecho de 3,3 cm, nuevo']
     pos = [(0.4, 3.3), (3.55, 3.3), (6.7, 3.3), (1.95, 1.0), (5.15, 1.0)]
     for (x, y), t in zip(pos, items):

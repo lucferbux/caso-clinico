@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-11-30T11:55:09.830459</dc:date>
+    <dc:date>2026-12-01T13:18:33.392135</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ Q 28.8 73.8 28.8 82.44
 L 28.8 158.76 
 Q 28.8 167.4 37.44 167.4 
 z
-" clip-path="url(#p6b7d7a70e6)" style="fill: #ffffff; stroke: #66b1ce; stroke-width: 1.5; stroke-linejoin: miter"/>
+" clip-path="url(#p28df9163ff)" style="fill: #ffffff; stroke: #66b1ce; stroke-width: 1.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 264.24 167.4 
@@ -53,7 +53,7 @@ Q 255.6 73.8 255.6 82.44
 L 255.6 158.76 
 Q 255.6 167.4 264.24 167.4 
 z
-" clip-path="url(#p6b7d7a70e6)" style="fill: #ffffff; stroke: #66b1ce; stroke-width: 1.5; stroke-linejoin: miter"/>
+" clip-path="url(#p28df9163ff)" style="fill: #ffffff; stroke: #66b1ce; stroke-width: 1.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 491.04 167.4 
@@ -66,7 +66,7 @@ Q 482.4 73.8 482.4 82.44
 L 482.4 158.76 
 Q 482.4 167.4 491.04 167.4 
 z
-" clip-path="url(#p6b7d7a70e6)" style="fill: #ffffff; stroke: #66b1ce; stroke-width: 1.5; stroke-linejoin: miter"/>
+" clip-path="url(#p28df9163ff)" style="fill: #ffffff; stroke: #66b1ce; stroke-width: 1.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 149.04 333 
@@ -79,7 +79,7 @@ Q 140.4 239.4 140.4 248.04
 L 140.4 324.36 
 Q 140.4 333 149.04 333 
 z
-" clip-path="url(#p6b7d7a70e6)" style="fill: #ffffff; stroke: #66b1ce; stroke-width: 1.5; stroke-linejoin: miter"/>
+" clip-path="url(#p28df9163ff)" style="fill: #ffffff; stroke: #66b1ce; stroke-width: 1.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
     <path d="M 379.44 333 
@@ -92,15 +92,16 @@ Q 370.8 239.4 370.8 248.04
 L 370.8 324.36 
 Q 370.8 333 379.44 333 
 z
-" clip-path="url(#p6b7d7a70e6)" style="fill: #ffffff; stroke: #66b1ce; stroke-width: 1.5; stroke-linejoin: miter"/>
+" clip-path="url(#p28df9163ff)" style="fill: #ffffff; stroke: #66b1ce; stroke-width: 1.5; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
     <text style="fill: #3d3d3d; font: 13px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(71.023438 116.442539)">Deterioro conductual y</text>
     <text style="fill: #3d3d3d; font: 13px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(78.023125 130.648086)">cognitivo en 4 meses</text>
    </g>
    <g id="text_2">
-    <text style="fill: #3d3d3d; font: 13px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(294.417031 116.582695)">Alcalosis hipopotasémica</text>
-    <text style="fill: #3d3d3d; font: 13px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(280.075391 130.646055)">con renina y aldosterona bajas</text>
+    <text style="fill: #3d3d3d; font: 13px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(310.841719 109.395625)">Hipercortisolismo,</text>
+    <text style="fill: #3d3d3d; font: 13px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(295.979062 123.631641)">alcalosis hipopotasémica</text>
+    <text style="fill: #3d3d3d; font: 13px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'" transform="translate(280.075391 137.695)">con renina y aldosterona bajas</text>
    </g>
    <g id="text_3">
     <text style="fill: #3d3d3d; font: 13px 'Gill Sans', 'Arial Unicode MS', 'DejaVu Sans'; text-anchor: middle" x="586.8" y="123.545313" transform="rotate(-0 586.8 123.545313)">Diabetes de novo</text>
@@ -130,7 +131,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p6b7d7a70e6">
+  <clipPath id="p28df9163ff">
    <rect x="0" y="0" width="720" height="405"/>
   </clipPath>
  </defs>
